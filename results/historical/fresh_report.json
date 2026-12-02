@@ -1,0 +1,197 @@
+{
+  "protocol": {
+    "source": "ethz/food101",
+    "revision": "83488de741c1bd1ce27aa6a2b33e19c7bdf92ca9",
+    "source_split": "validation",
+    "known": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ],
+    "unknown": [
+      "cheesecake",
+      "chocolate_cake",
+      "club_sandwich",
+      "cup_cakes",
+      "fried_rice",
+      "grilled_salmon",
+      "hot_dog",
+      "lasagna",
+      "nachos",
+      "pancakes"
+    ],
+    "quota_per_class": 50,
+    "sampling_seed": 20261007,
+    "shuffle_buffer": 512,
+    "dhash_max_distance": 4,
+    "methods": [
+      "full",
+      "average"
+    ],
+    "center_fraction": 0.8,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "frozen_policy_sha256": "bb221b08260b4688354c4ac8d680e9007045fd030dbb1b7ba9dc7be774302210",
+    "exclusions": {
+      "pilot_manifest": "5e6cc019b799454df8589d5046b347f886f15aa40a0acb2b9ad56a38aca93e20",
+      "earlier_manifest": "3ba861d0773585cb89dac5f473725274c4e11d0184c00f24c39af9f76c5d0f89"
+    },
+    "primary": "mean per-seed accepted-ID error difference, average minus full",
+    "bootstrap": "5000 paired class-stratified image replicates; seeds kept together; thresholds fixed",
+    "decision": "directional support if primary 95% interval upper < 0; no all-metric superiority claim",
+    "sample_size": "fixed 500 known and 500 unknown; no prospective power guarantee",
+    "group_review": "optional, frozen before predictions; unreviewed not scored as no-side",
+    "threshold_refit": false,
+    "test_selection": false
+  },
+  "aggregate": {
+    "full": {
+      "accepted_error_id": 0.04418762186236003,
+      "acceptance_ood": 0.36000000000000004,
+      "coverage_id": 0.7840000000000001,
+      "accuracy_id": 0.8753333333333333
+    },
+    "average": {
+      "accepted_error_id": 0.04228835709561405,
+      "acceptance_ood": 0.37200000000000005,
+      "coverage_id": 0.7879999999999999,
+      "accuracy_id": 0.884
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 42,
+      "method": "full",
+      "threshold": 0.7028331765828343,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 389,
+      "n_wrong_accepted_id": 14,
+      "n_accepted_ood": 190,
+      "accuracy_id": 0.874,
+      "coverage_id": 0.778,
+      "accepted_error_id": 0.03598971722365039,
+      "acceptance_ood": 0.38
+    },
+    {
+      "seed": 42,
+      "method": "average",
+      "threshold": 0.679008452888558,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 397,
+      "n_wrong_accepted_id": 16,
+      "n_accepted_ood": 193,
+      "accuracy_id": 0.886,
+      "coverage_id": 0.794,
+      "accepted_error_id": 0.04030226700251889,
+      "acceptance_ood": 0.386
+    },
+    {
+      "seed": 43,
+      "method": "full",
+      "threshold": 0.7098061448719364,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 391,
+      "n_wrong_accepted_id": 19,
+      "n_accepted_ood": 178,
+      "accuracy_id": 0.878,
+      "coverage_id": 0.782,
+      "accepted_error_id": 0.04859335038363171,
+      "acceptance_ood": 0.356
+    },
+    {
+      "seed": 43,
+      "method": "average",
+      "threshold": 0.680995401744867,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 395,
+      "n_wrong_accepted_id": 19,
+      "n_accepted_ood": 186,
+      "accuracy_id": 0.88,
+      "coverage_id": 0.79,
+      "accepted_error_id": 0.04810126582278481,
+      "acceptance_ood": 0.372
+    },
+    {
+      "seed": 44,
+      "method": "full",
+      "threshold": 0.7611808021705685,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 396,
+      "n_wrong_accepted_id": 19,
+      "n_accepted_ood": 172,
+      "accuracy_id": 0.874,
+      "coverage_id": 0.792,
+      "accepted_error_id": 0.047979797979797977,
+      "acceptance_ood": 0.344
+    },
+    {
+      "seed": 44,
+      "method": "average",
+      "threshold": 0.74439238819626,
+      "n_id": 500,
+      "n_ood": 500,
+      "n_accepted_id": 390,
+      "n_wrong_accepted_id": 15,
+      "n_accepted_ood": 179,
+      "accuracy_id": 0.886,
+      "coverage_id": 0.78,
+      "accepted_error_id": 0.038461538461538464,
+      "acceptance_ood": 0.358
+    }
+  ],
+  "paired_bootstrap": {
+    "accepted_error_id": {
+      "candidate_minus_full": -0.00189926476674597,
+      "ci95_low": -0.009269583150147311,
+      "ci95_high": 0.004902499762331673,
+      "valid_bootstrap_replicates": 5000
+    },
+    "acceptance_ood": {
+      "candidate_minus_full": 0.01200000000000001,
+      "ci95_low": -0.006666666666666672,
+      "ci95_high": 0.03000000000000001,
+      "valid_bootstrap_replicates": 5000
+    },
+    "coverage_id": {
+      "candidate_minus_full": 0.0040000000000000036,
+      "ci95_low": -0.011333333333333343,
+      "ci95_high": 0.018666666666666682,
+      "valid_bootstrap_replicates": 5000
+    },
+    "accuracy_id": {
+      "candidate_minus_full": 0.008666666666666675,
+      "ci95_low": -0.0020000000000000018,
+      "ci95_high": 0.020000000000000018,
+      "valid_bootstrap_replicates": 5000
+    }
+  },
+  "primary_directional_support": false,
+  "conclusion": "Fresh evaluation does not establish lower accepted-ID error",
+  "input_freeze_sha256": "04a2c9b36621f1da848be15a97c7a32034d6a92a07bb77b6a47ad58a9c934170",
+  "prediction_hashes": {
+    "fresh_seed42.npz": "3820b7bc17fb3792ce5e35a436c5a3b0752ad1c08e4ecc4293ddf5a197953183",
+    "fresh_seed43.npz": "c1ee6e47c116bd9bf32dbf192a2bda675dd4dda1f26bd8bb9530cdbce1cc3b04",
+    "fresh_seed44.npz": "478fc0acf3980da2629b7af035367912ca9f86a2e10da8038c4d72d1c05c798a"
+  },
+  "software": {
+    "python": "3.14.8",
+    "tensorflow": "2.22.0-rc0",
+    "numpy": "2.4.4"
+  },
+  "limitations": "Conditional on these fixed classes, selected images and three models. No threshold refit, power guarantee, class-population inference or pretraining-overlap audit. Secondary endpoint intervals are descriptive; inspect coverage and unknown-acceptance tradeoffs. Bootstrap does not model method selection or model-training uncertainty."
+}
