@@ -1,0 +1,12 @@
+data
+runs
+var
+.venv
+.training-venv
+__pycache__
+*.pyc
+tests
+build
+dist
+*.egg-info
+.git

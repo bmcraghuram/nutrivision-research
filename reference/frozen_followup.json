@@ -1,0 +1,76 @@
+{
+  "protocol": {
+    "methods": [
+      "full",
+      "center80",
+      "average"
+    ],
+    "center_fraction": 0.8,
+    "target": 0.8,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "threshold": "descending rank ceil(target*n); accept >= threshold",
+    "candidate_eligibility": "OOD acceptance <= full in every seed",
+    "selection": "minimum mean accepted-ID error; ties prefer full",
+    "temperature": "saved per-seed temperature for both views",
+    "composition_routing": false,
+    "test_used": false
+  },
+  "selected_method": "average",
+  "eligible_methods": [
+    "full",
+    "average"
+  ],
+  "mean_accepted_id_error": {
+    "full": 0.052083333333333336,
+    "center80": 0.041666666666666664,
+    "average": 0.041666666666666664
+  },
+  "policies": {
+    "42": {
+      "full": 0.7028331765828343,
+      "center80": 0.675703191450549,
+      "average": 0.679008452888558
+    },
+    "43": {
+      "full": 0.7098061448719364,
+      "center80": 0.6570872087483468,
+      "average": 0.680995401744867
+    },
+    "44": {
+      "full": 0.7611808021705685,
+      "center80": 0.6920604636210307,
+      "average": 0.74439238819626
+    }
+  },
+  "manifest_sha256": "3ba861d0773585cb89dac5f473725274c4e11d0184c00f24c39af9f76c5d0f89",
+  "annotations_sha256": "ada4ea07fed749446141440814c9f6da776d6c948356074835a024aaa426a1db",
+  "model_hashes": {
+    "42": "3c675f5b8a6f4b7e2121635098dc46d346187f119189a999b8c33d18e7091d41",
+    "43": "cbf9f698963cb948079dc4291706e985716ec54e71fcea33f0c4f22fed65a8de",
+    "44": "976b6e4e7db002df1f4a4ce1955b1a1dd6a47262c59f3ce4cf6293c3f6c555e5"
+  },
+  "calibration_hashes": {
+    "42": "dd8675574e488d776d68f56bdcd618de5fded2e151dc6880ae1e9b8f3a28a2d2",
+    "43": "fdaa8ae9a82b425639eb3fd1d40b5a4f641900a7eb885b5c8c68f3b06b669f2b",
+    "44": "9c1397450e08a9c08b8a7c05af5bc884c53a1ce99219c76a119c6bd4ded6138a"
+  },
+  "result_hashes": {
+    "composition_results.csv": "a78ece6303cd5c800b2605ccbbd4d2c6d789796f12439b798cedb2f997a3ffb9",
+    "development_views_seed42.npz": "af889e03388005c223685dc594b77080452405a6d0dc8794d6baa2c2b60d6acd",
+    "development_views_seed43.npz": "37f2cb85db00801bb352c9719bbee113e6bb401a2baa2a58f21d2fe1b01f7dfe",
+    "development_views_seed44.npz": "a1ddeb824300d6b2f373a8bff8b13ba1b699c1a5b2830d3807218b055cff7d72",
+    "development_view_results.csv": "280e221e247270367a55bad3548fe0a6505fffd7eab61fc605c82e2bfee34902",
+    "paired_accuracy_diagnostics.csv": "2e6a3c003a3eb1cb7e44c19cd46ccd7af4055aea70523f6be68fa6690bbc9db3",
+    "protocol.json": "debc7e112c8292755360f205db6bc8e25760ea08d046f08c0a162962ff6f477d"
+  },
+  "software": {
+    "python": "3.14.8",
+    "tensorflow": "2.22.0-rc0",
+    "numpy": "2.4.4"
+  },
+  "interpretation": "Development-selected; no confirmatory test performed. Shared images across seeds."
+}

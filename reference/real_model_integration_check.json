@@ -1,0 +1,7 @@
+{
+  "check": "Real recovered model load, API inference, Grad-CAM, evaluator parity",
+  "status": "passed",
+  "model_sha256": "53f04a3b76583f9ae528d001703a41e42ca60ff8fb89f4389702a7833bada45b",
+  "policy_sha256": "28109b04110158f43d83729e0f61e99c2b6b7fbfffd204896b4818508e59bc9f",
+  "performance_claim": false
+}

@@ -1,0 +1,1314 @@
+{
+  "status": "exploratory retrospective development-only analysis; no untouched test confirmation",
+  "aggregation": "pooled counts over folds and seeds, not independent observations; AUROC averaged over seed-folds",
+  "limitations": "Fixed already trained models; 15 seed-folds share model training and the same 450 images. Class holdout applies to threshold fitting, not classifier training. No confidence interval or superiority claim. No test-based method selection.",
+  "summary": {
+    "agreement_penalty": {
+      "known_coverage": 0.7983333333333333,
+      "unknown_acceptance": 0.296,
+      "accepted_known_error": 0.04801670146137787,
+      "mean_fold_auroc": 0.8321999999999999
+    },
+    "average_msp": {
+      "known_coverage": 0.7933333333333333,
+      "unknown_acceptance": 0.296,
+      "accepted_known_error": 0.04201680672268908,
+      "mean_fold_auroc": 0.8296333333333333
+    },
+    "full_entropy": {
+      "known_coverage": 0.795,
+      "unknown_acceptance": 0.2866666666666667,
+      "accepted_known_error": 0.05241090146750524,
+      "mean_fold_auroc": 0.8320333333333333
+    },
+    "full_margin": {
+      "known_coverage": 0.795,
+      "unknown_acceptance": 0.31466666666666665,
+      "accepted_known_error": 0.05241090146750524,
+      "mean_fold_auroc": 0.8137333333333331
+    },
+    "full_msp": {
+      "known_coverage": 0.7866666666666666,
+      "unknown_acceptance": 0.2986666666666667,
+      "accepted_known_error": 0.05084745762711865,
+      "mean_fold_auroc": 0.8242666666666666
+    }
+  },
+  "folds": [
+    {
+      "seed": 42,
+      "fold": 0,
+      "method": "full_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.7136568646104473,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 0,
+      "accepted_unknown": 11,
+      "auroc": 0.818
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "method": "average_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.7182542888192409,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.833
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "method": "full_margin",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.5371819206425831,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 0,
+      "accepted_unknown": 12,
+      "auroc": 0.8035
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "method": "full_entropy",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.6278159418573552,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 28,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.828
+    },
+    {
+      "seed": 42,
+      "fold": 0,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.5571714485140903,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.8285
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "method": "full_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.6721553803001387,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 35,
+      "wrong_accepted": 3,
+      "accepted_unknown": 17,
+      "auroc": 0.8685
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "method": "average_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.6518495305729168,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 2,
+      "accepted_unknown": 12,
+      "auroc": 0.8825
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "method": "full_margin",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.48130414680743183,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 35,
+      "wrong_accepted": 3,
+      "accepted_unknown": 18,
+      "auroc": 0.8684999999999999
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "method": "full_entropy",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.6043297172147263,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 35,
+      "wrong_accepted": 2,
+      "accepted_unknown": 11,
+      "auroc": 0.865
+    },
+    {
+      "seed": 42,
+      "fold": 1,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.5340128618086178,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 1,
+      "accepted_unknown": 15,
+      "auroc": 0.894
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "method": "full_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.7030701165466777,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 3,
+      "accepted_unknown": 14,
+      "auroc": 0.825
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "method": "average_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.679008452888558,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 3,
+      "accepted_unknown": 16,
+      "auroc": 0.816
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "method": "full_margin",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.5371819206425831,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 3,
+      "accepted_unknown": 15,
+      "auroc": 0.8035
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "method": "full_entropy",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.6043297172147263,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 35,
+      "wrong_accepted": 5,
+      "accepted_unknown": 15,
+      "auroc": 0.8440000000000001
+    },
+    {
+      "seed": 42,
+      "fold": 2,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.5340128618086178,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 4,
+      "accepted_unknown": 17,
+      "auroc": 0.8240000000000001
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "method": "full_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.7136568646104473,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 20,
+      "auroc": 0.7925000000000001
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "method": "average_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.679008452888558,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 24,
+      "auroc": 0.7835000000000001
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "method": "full_margin",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.541515010289277,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 24,
+      "auroc": 0.7909999999999999
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "method": "full_entropy",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.6166586016751092,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 1,
+      "accepted_unknown": 19,
+      "auroc": 0.7955
+    },
+    {
+      "seed": 42,
+      "fold": 3,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.5665280299523707,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 19,
+      "auroc": 0.7905
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "method": "full_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.7028331765828343,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 13,
+      "auroc": 0.8755000000000001
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "method": "average_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6840158887711489,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 1,
+      "accepted_unknown": 12,
+      "auroc": 0.8735
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "method": "full_margin",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.4971830008472864,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 2,
+      "accepted_unknown": 14,
+      "auroc": 0.8584999999999999
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "method": "full_entropy",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6136058782850008,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 13,
+      "auroc": 0.882
+    },
+    {
+      "seed": 42,
+      "fold": 4,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.5417998351232385,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 12,
+      "auroc": 0.885
+    },
+    {
+      "seed": 43,
+      "fold": 0,
+      "method": "full_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.718745607831921,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 0,
+      "accepted_unknown": 18,
+      "auroc": 0.7505000000000001
+    },
+    {
+      "seed": 43,
+      "fold": 0,
+      "method": "average_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.6985066476852524,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 0,
+      "accepted_unknown": 16,
+      "auroc": 0.7825
+    },
+    {
+      "seed": 43,
+      "fold": 0,
+      "method": "full_margin",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.5155839978036045,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 19,
+      "auroc": 0.7445
+    },
+    {
+      "seed": 43,
+      "fold": 0,
+      "method": "full_entropy",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.5975329635671018,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 21,
+      "auroc": 0.7515000000000001
+    },
+    {
+      "seed": 43,
+      "fold": 0,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.5835219578362738,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 28,
+      "wrong_accepted": 0,
+      "accepted_unknown": 17,
+      "auroc": 0.77
+    },
+    {
+      "seed": 43,
+      "fold": 1,
+      "method": "full_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.7034362618209578,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 2,
+      "accepted_unknown": 11,
+      "auroc": 0.8424999999999999
+    },
+    {
+      "seed": 43,
+      "fold": 1,
+      "method": "average_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.680995401744867,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 10,
+      "auroc": 0.8355
+    },
+    {
+      "seed": 43,
+      "fold": 1,
+      "method": "full_margin",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.49537805959044656,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 2,
+      "accepted_unknown": 13,
+      "auroc": 0.8474999999999999
+    },
+    {
+      "seed": 43,
+      "fold": 1,
+      "method": "full_entropy",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.5863787446693791,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 2,
+      "accepted_unknown": 10,
+      "auroc": 0.847
+    },
+    {
+      "seed": 43,
+      "fold": 1,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.5244798528342791,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 1,
+      "accepted_unknown": 10,
+      "auroc": 0.8485
+    },
+    {
+      "seed": 43,
+      "fold": 2,
+      "method": "full_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.7034362618209578,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 2,
+      "accepted_unknown": 15,
+      "auroc": 0.864
+    },
+    {
+      "seed": 43,
+      "fold": 2,
+      "method": "average_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.680995401744867,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 15,
+      "auroc": 0.85
+    },
+    {
+      "seed": 43,
+      "fold": 2,
+      "method": "full_margin",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.5083115481362905,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 15,
+      "auroc": 0.8514999999999999
+    },
+    {
+      "seed": 43,
+      "fold": 2,
+      "method": "full_entropy",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.5863787446693791,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.867
+    },
+    {
+      "seed": 43,
+      "fold": 2,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.5347889742732229,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 14,
+      "auroc": 0.851
+    },
+    {
+      "seed": 43,
+      "fold": 3,
+      "method": "full_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.7098061448719364,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.7825
+    },
+    {
+      "seed": 43,
+      "fold": 3,
+      "method": "average_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.6733487415568,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 2,
+      "accepted_unknown": 21,
+      "auroc": 0.793
+    },
+    {
+      "seed": 43,
+      "fold": 3,
+      "method": "full_margin",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.5155839978036045,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 18,
+      "auroc": 0.784
+    },
+    {
+      "seed": 43,
+      "fold": 3,
+      "method": "full_entropy",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.5975329635671018,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.7785
+    },
+    {
+      "seed": 43,
+      "fold": 3,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.5347889742732229,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.7815000000000001
+    },
+    {
+      "seed": 43,
+      "fold": 4,
+      "method": "full_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.7165287085075309,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 1,
+      "accepted_unknown": 10,
+      "auroc": 0.8775
+    },
+    {
+      "seed": 43,
+      "fold": 4,
+      "method": "average_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6896998846029512,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 1,
+      "accepted_unknown": 9,
+      "auroc": 0.8775000000000001
+    },
+    {
+      "seed": 43,
+      "fold": 4,
+      "method": "full_margin",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.5083115481362905,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 11,
+      "auroc": 0.851
+    },
+    {
+      "seed": 43,
+      "fold": 4,
+      "method": "full_entropy",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6105732667462132,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 28,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.8985
+    },
+    {
+      "seed": 43,
+      "fold": 4,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.5120282732893434,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 1,
+      "accepted_unknown": 12,
+      "auroc": 0.887
+    },
+    {
+      "seed": 44,
+      "fold": 0,
+      "method": "full_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.767510837837715,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 2,
+      "accepted_unknown": 15,
+      "auroc": 0.7745
+    },
+    {
+      "seed": 44,
+      "fold": 0,
+      "method": "average_msp",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.74439238819626,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 0,
+      "accepted_unknown": 15,
+      "auroc": 0.8235
+    },
+    {
+      "seed": 44,
+      "fold": 0,
+      "method": "full_margin",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.6356227107842211,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 2,
+      "accepted_unknown": 14,
+      "auroc": 0.7769999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 0,
+      "method": "full_entropy",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.67854647484534,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 0,
+      "accepted_unknown": 14,
+      "auroc": 0.777
+    },
+    {
+      "seed": 44,
+      "fold": 0,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "apple_pie",
+        "caesar_salad"
+      ],
+      "unknown_class": "beignets",
+      "threshold": 0.602386858567695,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 1,
+      "accepted_unknown": 17,
+      "auroc": 0.8054999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 1,
+      "method": "full_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.755613872603078,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 4,
+      "accepted_unknown": 19,
+      "auroc": 0.844
+    },
+    {
+      "seed": 44,
+      "fold": 1,
+      "method": "average_msp",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.7430049914334241,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 4,
+      "accepted_unknown": 15,
+      "auroc": 0.8530000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 1,
+      "method": "full_margin",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.6365899914052615,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 4,
+      "accepted_unknown": 17,
+      "auroc": 0.8260000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 1,
+      "method": "full_entropy",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.6540981420424645,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 34,
+      "wrong_accepted": 3,
+      "accepted_unknown": 19,
+      "auroc": 0.8495
+    },
+    {
+      "seed": 44,
+      "fold": 1,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "chicken_curry",
+        "french_fries"
+      ],
+      "unknown_class": "caprese_salad",
+      "threshold": 0.5675161808953705,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 36,
+      "wrong_accepted": 4,
+      "accepted_unknown": 19,
+      "auroc": 0.8555
+    },
+    {
+      "seed": 44,
+      "fold": 2,
+      "method": "full_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.7987589761722894,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 2,
+      "accepted_unknown": 13,
+      "auroc": 0.7745
+    },
+    {
+      "seed": 44,
+      "fold": 2,
+      "method": "average_msp",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.7508335729518592,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 31,
+      "wrong_accepted": 2,
+      "accepted_unknown": 19,
+      "auroc": 0.7774999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 2,
+      "method": "full_margin",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.6460945498798644,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 2,
+      "accepted_unknown": 15,
+      "auroc": 0.7404999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 2,
+      "method": "full_entropy",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.6758120497581916,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 2,
+      "accepted_unknown": 14,
+      "auroc": 0.8039999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 2,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "hamburger",
+        "ice_cream"
+      ],
+      "unknown_class": "churros",
+      "threshold": 0.6248956657634945,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.769
+    },
+    {
+      "seed": 44,
+      "fold": 3,
+      "method": "full_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.757629094989535,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 1,
+      "accepted_unknown": 19,
+      "auroc": 0.8240000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 3,
+      "method": "average_msp",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.74439238819626,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 2,
+      "accepted_unknown": 22,
+      "auroc": 0.81
+    },
+    {
+      "seed": 44,
+      "fold": 3,
+      "method": "full_margin",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.6356227107842211,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 1,
+      "accepted_unknown": 20,
+      "auroc": 0.8280000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 3,
+      "method": "full_entropy",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.6530394659484756,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 35,
+      "wrong_accepted": 3,
+      "accepted_unknown": 18,
+      "auroc": 0.8215000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 3,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "omelette",
+        "pizza"
+      ],
+      "unknown_class": "dumplings",
+      "threshold": 0.602386858567695,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 33,
+      "wrong_accepted": 2,
+      "accepted_unknown": 18,
+      "auroc": 0.8215
+    },
+    {
+      "seed": 44,
+      "fold": 4,
+      "method": "full_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.790009913456264,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 0,
+      "accepted_unknown": 11,
+      "auroc": 0.8504999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 4,
+      "method": "average_msp",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.7526791117199483,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 30,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.8534999999999999
+    },
+    {
+      "seed": 44,
+      "fold": 4,
+      "method": "full_margin",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6365899914052615,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 0,
+      "accepted_unknown": 11,
+      "auroc": 0.8310000000000001
+    },
+    {
+      "seed": 44,
+      "fold": 4,
+      "method": "full_entropy",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6738957734860508,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 32,
+      "wrong_accepted": 1,
+      "accepted_unknown": 9,
+      "auroc": 0.8715
+    },
+    {
+      "seed": 44,
+      "fold": 4,
+      "method": "agreement_penalty",
+      "known_classes": [
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "unknown_class": "falafel",
+      "threshold": 0.6389650036057124,
+      "known_n": 40,
+      "unknown_n": 50,
+      "accepted_known": 29,
+      "wrong_accepted": 0,
+      "accepted_unknown": 8,
+      "auroc": 0.8714999999999999
+    }
+  ]
+}

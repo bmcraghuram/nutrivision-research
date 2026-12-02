@@ -1,0 +1,7 @@
+# Faculty discussion guide
+
+Start with the research question, not the web UI. Explain how an image classifier can be accurate on familiar classes yet unreliable on unfamiliar inputs, why softmax scores need calibration, and why abstention has a coverage cost. Distinguish unknown acceptance from known classification error. Describe the fixed development thresholds, the held-out unfamiliar classes and the use of the same images across three seeds. Explain why a paired image bootstrap preserves the comparison and why it cannot quantify model-training uncertainty.
+
+The historical visual review suggested mixed plates were difficult; it was post hoc and therefore motivated, but did not prove, a center-crop hypothesis. The fresh interval crossed zero, so full-image inference remained the default. A new retrospective development-only study compared maximum probability, margin, inverse entropy and a disagreement penalty. It is exploratory and AI-assisted, not a new independent result. The next meaningful experiment would freeze one decision rule on development data and use previously untouched food classes and images, with an explicit coverage constraint and uncertainty design. Avoid repeatedly tuning on the existing test.
+
+Before an interview, independently inspect and run the notebooks, derive the confidence scores, reproduce the numerical evidence, explain which decisions you personally made, and describe AI assistance accurately. Do not claim sole authorship, a publication, a novel algorithm, clinical reliability or a completed external validation.

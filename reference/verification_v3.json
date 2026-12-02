@@ -1,0 +1,18 @@
+{
+  "unit_api_data_contract_tests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "synthetic_training_integration": "passed both training stages, calibration, serialization, API, Grad-CAM, hash rejection",
+  "real_historical_model_integration": "passed actual model load, API Grad-CAM, exact probability and decision parity with evaluator",
+  "javascript_syntax": "passed",
+  "python_notebook_syntax": "passed",
+  "not_checked": [
+    "Windows execution",
+    "real optical barcode decoding",
+    "live Open Food Facts requests",
+    "browser layout",
+    "Docker build"
+  ],
+  "performance_claim": "No new held-out model performance result is asserted by these technical checks."
+}

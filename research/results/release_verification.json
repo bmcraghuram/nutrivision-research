@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "fastapi": "0.128.2",
+  "unit_tests_passed": 20,
+  "javascript_syntax": "passed",
+  "rejection_audit": "executed",
+  "development_study": "executed",
+  "tensorflow": "not installed; no fresh inference or training"
+}
