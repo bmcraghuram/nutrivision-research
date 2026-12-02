@@ -1,0 +1,8 @@
+{
+  "seed": 44,
+  "architecture": "convnext_tiny",
+  "pretrained": true,
+  "initial_head_sha256": "6452558a0fe63c57592166aff45519a329b9f1f85148aca451f3283ded5db864",
+  "optimizer": "fresh AdamW per phase",
+  "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+}

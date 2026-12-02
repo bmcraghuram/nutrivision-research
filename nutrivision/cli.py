@@ -9,7 +9,7 @@ from pathlib import Path
 
 def doctor():
     packages = {}
-    for name in ('fastapi', 'uvicorn', 'numpy', 'Pillow', 'tensorflow', 'tensorflow-cpu'):
+    for name in ('fastapi', 'uvicorn', 'numpy', 'Pillow', 'tensorflow', 'tensorflow-cpu', 'torch', 'torchvision'):
         try:
             packages[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
@@ -17,8 +17,8 @@ def doctor():
     run = Path(os.getenv('NUTRIVISION_RUN', 'runs/historical_seed42')).resolve()
     web = Path(__file__).parent / 'web'
     print(json.dumps({'packages': packages, 'run_directory': str(run),
-                      'model_file_present': (run / 'model.keras').is_file(),
-                      'calibration_file_present': (run / 'calibration.json').is_file(),
+                      'model_file_present': (run / 'model.keras').is_file() or (run / 'model.pt').is_file(),
+                      'calibration_file_present': (run / 'calibration.json').is_file() or (run / 'deployment.json').is_file(),
                       'web_assets_present': all((web / name).is_file() for name in ('index.html', 'app.js', 'style.css')),
                       'nutrition_contact_configured': bool(os.getenv('OFF_USER_AGENT'))}, indent=2))
 

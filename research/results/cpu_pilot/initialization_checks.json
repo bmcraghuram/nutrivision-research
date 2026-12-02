@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "scope": "Baseline seeds have distinct fresh heads; each ablation matches its paired baseline initial head exactly",
+  "runs": [
+    {
+      "experiment": "baseline",
+      "seed": 42,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "794d3a4bac59a87bb56ab4c55217d86f1c922067f8158fc1f59ada7f4b214bab",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 43,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "caa84853c589f0385045372030e35501cf4430b27cc55ce2b049289767cfaa3a",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 44,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "cbb3fd9349f0ad2484ce44cf7a7ff9cdfe4ab930206f6328f8192d61473d0af7",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 42,
+      "architecture": "convnext_tiny",
+      "pretrained": true,
+      "initial_head_sha256": "66b9b9f4e7ca215ac35f248ab859b278ba0811eec1c41e13431e0b9748eab02c",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 43,
+      "architecture": "convnext_tiny",
+      "pretrained": true,
+      "initial_head_sha256": "21504a3d486927244c21ef0dceb6f7e0a51ec3408ce1e2c9d8cbcbd486cfc715",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 44,
+      "architecture": "convnext_tiny",
+      "pretrained": true,
+      "initial_head_sha256": "6452558a0fe63c57592166aff45519a329b9f1f85148aca451f3283ded5db864",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 42,
+      "architecture": "swin_t",
+      "pretrained": true,
+      "initial_head_sha256": "ac88e507124061008eeb505b387c96ae1f7f5db9e57f3c6ee17223eab758669a",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 43,
+      "architecture": "swin_t",
+      "pretrained": true,
+      "initial_head_sha256": "02c34e0753a69c131d3accac313bcf923bfc435858f75afc9011611f506815d4",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 44,
+      "architecture": "swin_t",
+      "pretrained": true,
+      "initial_head_sha256": "f09c05a8a21c2d833a8e2c92c73938c79e6f945dc1f8b8981406b47cd7cb2e5a",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 42,
+      "architecture": "dinov2_vits14",
+      "pretrained": true,
+      "initial_head_sha256": "7710eee13e7f9299645f9691cba0f80351593320b2688d809a250a39e001c750",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 43,
+      "architecture": "dinov2_vits14",
+      "pretrained": true,
+      "initial_head_sha256": "484db66fe1179503f0b5a152ad52dc6f2513a3feef00dadf6ae2f78794a2dfb6",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "baseline",
+      "seed": 44,
+      "architecture": "dinov2_vits14",
+      "pretrained": true,
+      "initial_head_sha256": "8f1a8229b4b04d05733ecdf52b85a1c9f01b2ebbf06bdc884f6dec063706d815",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "no_augmentation",
+      "seed": 42,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "794d3a4bac59a87bb56ab4c55217d86f1c922067f8158fc1f59ada7f4b214bab",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "no_augmentation",
+      "seed": 43,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "caa84853c589f0385045372030e35501cf4430b27cc55ce2b049289767cfaa3a",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "no_augmentation",
+      "seed": 44,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "cbb3fd9349f0ad2484ce44cf7a7ff9cdfe4ab930206f6328f8192d61473d0af7",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "seed": 42,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "794d3a4bac59a87bb56ab4c55217d86f1c922067f8158fc1f59ada7f4b214bab",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "seed": 43,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "caa84853c589f0385045372030e35501cf4430b27cc55ce2b049289767cfaa3a",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "seed": 44,
+      "architecture": "efficientnet_v2_s",
+      "pretrained": true,
+      "initial_head_sha256": "cbb3fd9349f0ad2484ce44cf7a7ff9cdfe4ab930206f6328f8192d61473d0af7",
+      "optimizer": "fresh AdamW per phase",
+      "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+    }
+  ]
+}

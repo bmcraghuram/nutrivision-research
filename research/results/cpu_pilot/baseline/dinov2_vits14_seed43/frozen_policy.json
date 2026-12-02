@@ -1,0 +1,39 @@
+{
+  "architecture": "dinov2_vits14",
+  "seed": 43,
+  "pretrained": true,
+  "checkpoint_sha256": "fe90245daa83296fb2765a7ef02fa4abe1343de86deba42ffa627ac1ac7e8309",
+  "temperature": 0.8744313641816908,
+  "threshold": 0.3640199601650238,
+  "validation": {
+    "n_known": 100,
+    "n_unknown": 50,
+    "accuracy": 0.69,
+    "macro_f1": 0.6450915960469736,
+    "nll": 1.127630352973938,
+    "brier": 0.4561553394675251,
+    "ece": 0.13472975343465804,
+    "known_coverage": 0.87,
+    "accepted_known_error": 0.28735632183908044,
+    "unknown_acceptance": 0.74,
+    "ood_auroc": 0.7182
+  },
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "loss": 2.4440166759490967,
+      "val_macro_f1": 0.6450915960469736,
+      "training_images": 100,
+      "optimization_steps": 13
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "loss": 1.9141348552703858,
+      "val_macro_f1": 0.4741701251292044,
+      "training_images": 100,
+      "optimization_steps": 13
+    }
+  ]
+}

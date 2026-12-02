@@ -1,0 +1,40 @@
+Reverified selected image bytes and official metadata against the completed baseline audit.
+efficientnet_v2_s 42 {'phase': 'head', 'epoch': 1, 'loss': 2.183785629272461, 'val_macro_f1': 0.6387783406823655, 'training_images': 100, 'optimization_steps': 13} seconds 19.48
+efficientnet_v2_s 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.2056202125549316, 'val_macro_f1': 0.4121989593095952, 'training_images': 100, 'optimization_steps': 13} seconds 47.64
+efficientnet_v2_s 43 {'phase': 'head', 'epoch': 1, 'loss': 2.205619707107544, 'val_macro_f1': 0.4800406112733107, 'training_images': 100, 'optimization_steps': 13} seconds 18.3
+efficientnet_v2_s 43 {'phase': 'finetune', 'epoch': 1, 'loss': 2.2559689044952393, 'val_macro_f1': 0.5209569757727652, 'training_images': 100, 'optimization_steps': 13} seconds 47.66
+efficientnet_v2_s 44 {'phase': 'head', 'epoch': 1, 'loss': 2.1646619510650633, 'val_macro_f1': 0.6535038516694863, 'training_images': 100, 'optimization_steps': 13} seconds 18.4
+efficientnet_v2_s 44 {'phase': 'finetune', 'epoch': 1, 'loss': 2.2172712516784667, 'val_macro_f1': 0.4681384532220445, 'training_images': 100, 'optimization_steps': 13} seconds 51.26
+Completed development ablation: noaug
+efficientnet_v2_s 42 {'phase': 'head', 'epoch': 1, 'loss': 2.2009833812713624, 'val_macro_f1': 0.5867729529859022, 'training_images': 100, 'optimization_steps': 13} seconds 18.4
+efficientnet_v2_s 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.189162654876709, 'val_macro_f1': 0.41086343721637836, 'training_images': 100, 'optimization_steps': 13} seconds 45.43
+efficientnet_v2_s 43 {'phase': 'head', 'epoch': 1, 'loss': 2.195792007446289, 'val_macro_f1': 0.502255538579068, 'training_images': 100, 'optimization_steps': 13} seconds 17.87
+efficientnet_v2_s 43 {'phase': 'finetune', 'epoch': 1, 'loss': 2.2318758392333984, 'val_macro_f1': 0.4554342444048326, 'training_images': 100, 'optimization_steps': 13} seconds 46.96
+efficientnet_v2_s 44 {'phase': 'head', 'epoch': 1, 'loss': 2.119967041015625, 'val_macro_f1': 0.6584240079777837, 'training_images': 100, 'optimization_steps': 13} seconds 18.26
+efficientnet_v2_s 44 {'phase': 'finetune', 'epoch': 1, 'loss': 2.219851884841919, 'val_macro_f1': 0.4279955682432462, 'training_images': 100, 'optimization_steps': 13} seconds 47.0
+Completed development ablation: nols
+Analyzed development predictions: efficientnet_v2_s_seed42
+Analyzed development predictions: efficientnet_v2_s_seed43
+Analyzed development predictions: efficientnet_v2_s_seed44
+Analyzed development predictions: convnext_tiny_seed42
+Analyzed development predictions: convnext_tiny_seed43
+Analyzed development predictions: convnext_tiny_seed44
+Analyzed development predictions: swin_t_seed42
+Analyzed development predictions: swin_t_seed43
+Analyzed development predictions: swin_t_seed44
+Analyzed development predictions: dinov2_vits14_seed42
+Analyzed development predictions: dinov2_vits14_seed43
+Analyzed development predictions: dinov2_vits14_seed44
+Analyzed development predictions: efficientnet_v2_s_seed42
+Analyzed development predictions: efficientnet_v2_s_seed43
+Analyzed development predictions: efficientnet_v2_s_seed44
+Analyzed development predictions: efficientnet_v2_s_seed42
+Analyzed development predictions: efficientnet_v2_s_seed43
+Analyzed development predictions: efficientnet_v2_s_seed44
+Using cache found in <workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")

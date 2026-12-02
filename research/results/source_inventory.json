@@ -1,0 +1,1341 @@
+{
+  "base_commit": "f1b9ba00a01df61c191548b71c667efcfc4cc13c",
+  "note": "Nonignored working-tree bytes captured before the final commit. base_commit is the starting HEAD. Syntax/inventory is not proof of scientific validity.",
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "bytes": 586,
+      "sha256": "0809cdfad4fe8fdb8ce2361096781b28a19c68209565b114560f7e84df34c439"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 326,
+      "sha256": "a996f7e3d1fe6f507c0177e664817f768b3600a730457707996f8911dd308ffd"
+    },
+    {
+      "path": "docs/CPU_Pilot_Findings.md",
+      "bytes": 9619,
+      "sha256": "f9fa3b5554bd98a333eec686bd5b9f133a7d827551355b455d4686c676d6c497"
+    },
+    {
+      "path": "docs/CPU_Pilot_Research_Report.md",
+      "bytes": 10371,
+      "sha256": "cc3c872cde78049796aa40f099be8b048b4a8c84f71a95662bcf9f4868147c9a"
+    },
+    {
+      "path": "docs/Research_Protocol.md",
+      "bytes": 8717,
+      "sha256": "15cbc1d6028451b5d7ed28e82b21ebd66b6d8fd051a6d481c5270fb6a9a94c2a"
+    },
+    {
+      "path": "docs/Source_and_Methodology_Audit.md",
+      "bytes": 6867,
+      "sha256": "a924d7fa942be81c2831fd00223a3c0ae5b8857d135a2b31dadeac896f1c1b48"
+    },
+    {
+      "path": "nutrivision/torch_inference.py",
+      "bytes": 3817,
+      "sha256": "b27cbd7b16430b8369ea209eb9ac058843fe22e986de9957c5fc9ec93c73779c",
+      "functions": 7,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/__init__.py",
+      "bytes": 81,
+      "sha256": "7bbb4ecc582d54c498c70aa64e45f5da51c17f7f9f7c4a6f75f6a9c97621539e",
+      "functions": 0,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/acquire.py",
+      "bytes": 1968,
+      "sha256": "41c0e3f95126982c7583a6466c6b89c108a13d6023856d525accdcf984d9f7bb",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/analyze_development.py",
+      "bytes": 8107,
+      "sha256": "bf2a838a967d0b694aa3f6d41704f40d1d153cfb7be2267349ccc976f883eb52",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/export.py",
+      "bytes": 3119,
+      "sha256": "f07863acb42ef0034b0969c172f4a6048d2b9620c8929578611ff87d988e1516",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/failure_contact.py",
+      "bytes": 2246,
+      "sha256": "a5ab0f261345892968f3211e3542bf165c6492d506900d1f71f5f011a821ab81",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/finish_cpu_study.py",
+      "bytes": 2641,
+      "sha256": "7fe0b9e2b89bd0e9c3fe6d7e4d6d26e4ebd5e5061258e471c8533c392c7b15e3",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/prefetch.py",
+      "bytes": 1170,
+      "sha256": "1566abbc8926d1c1f3f12451112970ef246cd2b7528aef9f9c595ae96f6d25f9",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/render_diagnostics.py",
+      "bytes": 1836,
+      "sha256": "e459a8ec0a0623f85ca64a16ae59d6f5a21846785a36e92e51e370dcdf403a87",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/run_cpu_ablations.py",
+      "bytes": 3411,
+      "sha256": "269109fd9a01439c8c36e1bfe0f3d5e66c67c2967d9fae6654928b6e9da660df",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/run_local_pilot.py",
+      "bytes": 2572,
+      "sha256": "0cd55898e5c584926d997896148ee22a24883bb276e123df3bfa00d2066b9c82",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/summarize_pilot.py",
+      "bytes": 15241,
+      "sha256": "8940699c62c4142f88f8340fa8b088a024f223b7a2d3d75c1345f487dd2a8a65",
+      "functions": 3,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/validate_data.py",
+      "bytes": 4390,
+      "sha256": "0216ed6fe4c9b1de7f1cb6ee47199b1a3ffdcafde201b44ea4612c97d59a0d11",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/verify_pilot_application.py",
+      "bytes": 3624,
+      "sha256": "eb637d80ebaba741e506c9f8ab5389fcf1689de599ad3b1805582dee164bb68e",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/results/cpu_pilot/artifact_manifest.json",
+      "bytes": 17256,
+      "sha256": "17a3bd18cda297b8ad61918494722b0b7e4b8eebddbbb7b47c57eef46fd83614"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/calibration_predictions.npz",
+      "bytes": 11429,
+      "sha256": "e017a9dc5e5ce080e6583620c47d2c38fe4ff8c7357d488cfad4298be9d4323a"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/development_predictions.npz",
+      "bytes": 16132,
+      "sha256": "ced7b476cbc22e22d471e1749df6ea6b029619d91e70c744c4d4e95117c78672"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/failure_review.csv",
+      "bytes": 4516,
+      "sha256": "6867668e46e2fbff62ab5f4907925fc5912a23d392161f19a5961043d801e1e3"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/frozen_policy.json",
+      "bytes": 1041,
+      "sha256": "002cf541d333b478649d7917d759030a556d1eb67913b0b261c65049fca79a8c"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/history.json",
+      "bytes": 372,
+      "sha256": "99b75469afc330fc92f78a27657c0d44ceafca93762b95ef74010a8e9e2dad3c"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed42/initialization.json",
+      "bytes": 276,
+      "sha256": "ec2013347fc1c638beb8d60c14d6b8b8cfe13a5475cd1fbf953928a658ba2851"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/calibration_predictions.npz",
+      "bytes": 11432,
+      "sha256": "cd4bd0b212272efba085de09e4707074fe25508c03e2be841ded5cd380312bdc"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/development_predictions.npz",
+      "bytes": 16164,
+      "sha256": "fe682a7dec176c3515ac9c5af90531ee7ccf7ef5bf75d093e328ad881018021f"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/failure_review.csv",
+      "bytes": 4904,
+      "sha256": "28b84d49181ab9c303c05babb0b98a417fe4ab3e52694b0d2fa83d1293a0c62c"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/frozen_policy.json",
+      "bytes": 1028,
+      "sha256": "8d5d90c41fe27409eba6039d1075404a80ed2060c9286c9d1912aba0ca3e6ef6"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/history.json",
+      "bytes": 371,
+      "sha256": "e8233cb8a6b4afbea6f8f5f50c253aa0ba6a383dc65d69100b717def3f80ca0e"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed43/initialization.json",
+      "bytes": 276,
+      "sha256": "8b397a5e70f9bf260fa4bde8f203c6842762d333afc8c3c3c21fc297d3ba41a5"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/calibration_predictions.npz",
+      "bytes": 11441,
+      "sha256": "05da5423ad2b8e4a92c2c8a8d805f8cc0ea9ef4c8faf793b4d294b67879f191e"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/development_predictions.npz",
+      "bytes": 16156,
+      "sha256": "cdcff31baac33191dcdbc05c705d9b22af61c2f573cd5eac7cb2089dddcbc5d3"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/failure_review.csv",
+      "bytes": 4739,
+      "sha256": "e9d007f8fa0c955ae4ca573015643b6f09e1a4835f13378467b7748500bb26b5"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/frozen_policy.json",
+      "bytes": 1029,
+      "sha256": "04748e36570c401299f549a0d8c8b831e79aa36ec5a7e0a078acb807571380c4"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/history.json",
+      "bytes": 372,
+      "sha256": "10a065a3da1a4680a5c6310b284d87540dfaf086a6f89e9beb85bc610e630f54"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/convnext_tiny_seed44/initialization.json",
+      "bytes": 276,
+      "sha256": "7277a060cef4fb3ecd9c25ee8a4536e84b5d1d9c6e804f1989682b31ea371591"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_ablation.csv",
+      "bytes": 6790,
+      "sha256": "b6e98b5ad88df59221ffd20f51442a6485d480c4ecab59658b6a7216dea243b2"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_analysis.json",
+      "bytes": 171513,
+      "sha256": "6ce6ea55bda5d778bfb0caeb2c3ce5a862eb742a8fee71409c5df0e1429ffd52"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_diagnostics.pdf",
+      "bytes": 28884,
+      "sha256": "6c7e12bcfbf2bee7b87a98cf7bda8b19fd3fb3e811d839af429f07989ebe5b00"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_diagnostics.png",
+      "bytes": 278886,
+      "sha256": "695a96d39473b21c607c81bf5bc69037769b643baf04d12ca28ae3cddf1a8d0c"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_model_comparison.csv",
+      "bytes": 1789,
+      "sha256": "2b0e7c34707242f43d5448e61b4b0b42ce0d39a78684e308120af3b18aeafd82"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_paired_bootstrap.json",
+      "bytes": 3557,
+      "sha256": "0f7020108e3ead9d99bdacf361cfabb2f9fa48c3d2f307acdfcd73726cd50a80"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/development_summary.json",
+      "bytes": 13334,
+      "sha256": "7fd4f78d0ddd24a7f0c72109e684b5d777fedf955ee630fc3231869179302974"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/calibration_predictions.npz",
+      "bytes": 11426,
+      "sha256": "f4cc91f651f43d9c271ebcfbcdfe22cea6f058838adc40fedecb0343c94bee58"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "0f5f0726ff1592dcac577567fc82d4290dd8450e6d4c3080cd04f96d3a8005a6"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/failure_review.csv",
+      "bytes": 5433,
+      "sha256": "a9d417a1bf2ebee8837ed619aa22b60d02445732395f25ab16bab70b7dd80860"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/frozen_policy.json",
+      "bytes": 1031,
+      "sha256": "cbbb69f63a6144357c369eb0a4858be44a7b9dd94f09f53764bf1fe6a0970609"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/history.json",
+      "bytes": 374,
+      "sha256": "2920fddc1d3bc8108d6ec3aca80a055134e73c608f45c240039dd08a5804d632"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed42/initialization.json",
+      "bytes": 276,
+      "sha256": "e42471b9ba66ff120fac90c6c5c809e615eb2c81ac714400140cd6102b1429ce"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/calibration_predictions.npz",
+      "bytes": 11434,
+      "sha256": "00c978a1c678fb26fb7f5df988a34d41da74bea2f71b49495acd29df9e6e2639"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "d2d1bd76ae5cb47de9cf660c43b6f5bff57a6e9462e06f6b961ad73aba24889d"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/failure_review.csv",
+      "bytes": 5095,
+      "sha256": "1cf96c990a9d83aaeb623cb7727fc8a6b3f5bc500a96372f5c1c69fc2d089217"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/frozen_policy.json",
+      "bytes": 1029,
+      "sha256": "2c13da03ddc199c6a1abb6c7672c46dedadb35dff99824ff6da718738ae9a5d8"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/history.json",
+      "bytes": 373,
+      "sha256": "5ec82830ff817b91c2e077208223c489006fbe5dc7a9c5f708a34915e155c19a"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed43/initialization.json",
+      "bytes": 276,
+      "sha256": "392dc3f98336f8152d21aa07e19518c9417435cc94a7a2e55bb090495ece6dea"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/calibration_predictions.npz",
+      "bytes": 11440,
+      "sha256": "cdc774a3eecadfd6c4d6c7f04b241df0cb5c0bf7254bf269cadf07eaffa6d076"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "b85859bde5201f5ca71c5a3d9cca023c6e390363a9001821fcdd1d6fedb41d8e"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/failure_review.csv",
+      "bytes": 3864,
+      "sha256": "6a99289dbd1deaad2a46e60c8bc079fe2c376ea6f72de6134db99657b9b8ce30"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/frozen_policy.json",
+      "bytes": 1032,
+      "sha256": "e20a72e4151d54910a9fa42b310fccb0d0fa31265437d3a68305c3b142306c2b"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/history.json",
+      "bytes": 374,
+      "sha256": "e0e3b80893bc5f9c7acfcf3ca37441454884d5ff288222320b661da157a26d72"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/dinov2_vits14_seed44/initialization.json",
+      "bytes": 276,
+      "sha256": "1182a0f51ec31799b5f632e7e30cde5867f35a152d2a606cdba585605876ef97"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11408,
+      "sha256": "3837fa637f07a3539b347ad6ec951ce67a76b0dc5b4db97b2ecf68ee1dae3216"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16118,
+      "sha256": "620e9993833fe5e0f5eecd8ef1b7765b9dfa10fed318dcda9a20abe690fcb873"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/failure_review.csv",
+      "bytes": 5050,
+      "sha256": "4bbdb1d1304f567942379592800589b8df8e18f3c941a42061123cd5f4734fee"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/frozen_policy.json",
+      "bytes": 1031,
+      "sha256": "20c868a8ec69dc124ee9837ce61999889b92b6c62ca65490437f37a8b40c9315"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/history.json",
+      "bytes": 372,
+      "sha256": "4ac72695fb38d62c586717f5535b39cfad9ee3a5c6ab9cc50fd27c67e0d0414a"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed42/initialization.json",
+      "bytes": 280,
+      "sha256": "33140a7bb501b50b1a62b7a14aa5aa0a9de56165e94cb7e937090a61ae0bce98"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11410,
+      "sha256": "7b94957b0c60873b425ad158ccee3d8f10178721276b8d50f6872914559820fa"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16119,
+      "sha256": "1eb57f5fa2c8890cd42da9ff177f06215cbcadb2c1e01921148020cae32ec364"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/failure_review.csv",
+      "bytes": 4980,
+      "sha256": "4c0b7faf6dd89a2eea2e5c70d2d3ee5e38ac0aca287afeb4da878418f1a6c3c1"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/frozen_policy.json",
+      "bytes": 1030,
+      "sha256": "24bd0f822866f87df7ff997ce0554191a5a3b6962d45c4dd5d6553aff85c9a2f"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/history.json",
+      "bytes": 372,
+      "sha256": "299c9c187855c83870fd446e00171cbd5e11e6f23bcfc3a04773417c58eedb77"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed43/initialization.json",
+      "bytes": 280,
+      "sha256": "8342fa0a5d2972c6277203d4612da551ea45f775ab69ed62e9d3455ac04d2d1d"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11434,
+      "sha256": "423e8375e311a9dc448740593829be0342c778e5a66297cee48a900ef08e6ca2"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16155,
+      "sha256": "bb2082ae0bd5ff01450cd45a36e7fb147b99abdb2f84ca14d69ece217f6a933f"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/failure_review.csv",
+      "bytes": 5031,
+      "sha256": "58d00dc8ef6544487d2c50fca3fabc2af3bdb764bfb5432ebaf5ffa5fc3d0f18"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/frozen_policy.json",
+      "bytes": 1046,
+      "sha256": "e9104020e7758a7d9ad671cf917c311df5aabfe1d9ae9438be3bc3fccb9ea708"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/history.json",
+      "bytes": 372,
+      "sha256": "790ee506d2e27f95e18f14db800313efb5df238d12d566ffbe2a7ad709b5064d"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/efficientnet_v2_s_seed44/initialization.json",
+      "bytes": 280,
+      "sha256": "37c0fde9a39cd70ca7f8f6cf422694652077de4110afc303bd1902519ce5e0ce"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/protocol.json",
+      "bytes": 66595,
+      "sha256": "53d8c3ae977003b0f515db71b6fdc3d10f7172b0aa8871632b2d9fcb8b98801c"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/calibration_predictions.npz",
+      "bytes": 11435,
+      "sha256": "e10155cb2015afcf445552ebfe1d34610511f368d5b6f29dc10f71288edf470a"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/development_predictions.npz",
+      "bytes": 16168,
+      "sha256": "fa1de4dfa9bb1bb9674911a721c1a6366d26e4f3776e418fc4772d99d86f89f8"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/failure_review.csv",
+      "bytes": 3928,
+      "sha256": "c974c847290687d08d71d5874d12ea3c17be0b79cce830548cbe470aa36a1ee5"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/frozen_policy.json",
+      "bytes": 1022,
+      "sha256": "9b37a956a612a92b4e5c2ff6ca2e88709c99e97b39311b9e27cc4d52185f61c6"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/history.json",
+      "bytes": 373,
+      "sha256": "1129293dd2dae45a73b6a6d8219f7c4d89bd7928941d2418e65abb8bc064972b"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed42/initialization.json",
+      "bytes": 269,
+      "sha256": "16211b75f9dae5e94eee2f79d76de17d0841b4f557e4e43a528bbb07461e317a"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/calibration_predictions.npz",
+      "bytes": 11426,
+      "sha256": "3cb1215b95b04a89f6ebbf9a7f4d49382b475dc76dc060a2692fa52ef9205305"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/development_predictions.npz",
+      "bytes": 16129,
+      "sha256": "589b09fffd89510656097aaa553bd04df1dad25adcebaf642211e9a3f64e3ba0"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/failure_review.csv",
+      "bytes": 3818,
+      "sha256": "b649e789cd34db62736ae58ec7bf8ef752e9f7f680321f8324d03c865488d5bb"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/frozen_policy.json",
+      "bytes": 1018,
+      "sha256": "83fb91e398782f75b73593eea9af0fbc38956fba3c79c517d542661630db5f72"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/history.json",
+      "bytes": 371,
+      "sha256": "6ba207b84d8382db8a2d50a2c8ca56c706b5baa6a7e08c139fffdc585b9ac7e3"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed43/initialization.json",
+      "bytes": 269,
+      "sha256": "a2c9c87b4fb6a08df881e7b6d6c580e1ca9e791a29807128c4a3ec02ea0ed935"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/calibration_predictions.npz",
+      "bytes": 11425,
+      "sha256": "44c82916935ed1426db6ca324a3d8e79b41df783c217ba31e3dbf91c73e61bf1"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/development_predictions.npz",
+      "bytes": 16156,
+      "sha256": "f43fcd5ca0118ac012c8778a605e38eb470bdaaa1f0005a6396ea8b74e9945d2"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/failure_review.csv",
+      "bytes": 4418,
+      "sha256": "3b3b8a36eef8f31627abdbea11419e45ebb8d4cc510e960ab4f2377ca12ed060"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/frozen_policy.json",
+      "bytes": 1022,
+      "sha256": "874262cb6dcd86817092099190a6daf2b1ec976decc34ba9c776c7624f152692"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/history.json",
+      "bytes": 372,
+      "sha256": "59e0a3408aa84ed2a7693fd234131ed1f152037f5dabe3041475619cf378ff5e"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/swin_t_seed44/initialization.json",
+      "bytes": 269,
+      "sha256": "9c854540950da049de6827b31e3356a22b1ff6c04cf4d9260cb04b5072635262"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/training_trajectories.pdf",
+      "bytes": 25702,
+      "sha256": "535facf099d83def34a4da9188c261789dc06de9cec102a35dc5ae7c83d46d5d"
+    },
+    {
+      "path": "research/results/cpu_pilot/baseline/training_trajectories.png",
+      "bytes": 172193,
+      "sha256": "f800118243165713248f6b17d669cf85b7c74b6c0eb9ceda273d4160239368a9"
+    },
+    {
+      "path": "research/results/cpu_pilot/dataset_metadata_sha256.json",
+      "bytes": 668,
+      "sha256": "64b28ae39ad334084f80730e2de3c975b58e2a8e63b41db674aa9520fc96de0a"
+    },
+    {
+      "path": "research/results/cpu_pilot/dataset_summary.json",
+      "bytes": 1042,
+      "sha256": "ce1d5c7f24b694993597546e4e37122ad60aa159c248581e6e41df88427beb09"
+    },
+    {
+      "path": "research/results/cpu_pilot/evidence_verification.json",
+      "bytes": 473,
+      "sha256": "38c1bf573429d655b4ee8a4526c8f95761035180140be0347a49b7a2c5f841d6"
+    },
+    {
+      "path": "research/results/cpu_pilot/execution_status.json",
+      "bytes": 753,
+      "sha256": "dc2fbb3ae500171f29d9db05a665f7cc80311c483df54b83487cdabda838f77c"
+    },
+    {
+      "path": "research/results/cpu_pilot/followup_execution.log",
+      "bytes": 4183,
+      "sha256": "f7c442573b9d86c8ed799094ebe43825e795fb28ca01daae3be732ee0fa07833"
+    },
+    {
+      "path": "research/results/cpu_pilot/followup_status.json",
+      "bytes": 1582,
+      "sha256": "884c1c60435d420d303a2a785a092352b5a012f048acae9e030b35ee90b89167"
+    },
+    {
+      "path": "research/results/cpu_pilot/initialization_checks.json",
+      "bytes": 6428,
+      "sha256": "f1140858e978c5ea425166e669a7066c5ce36347b3e8b16aa475c1481e667bab"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/development_ablation.csv",
+      "bytes": 1828,
+      "sha256": "245f21324e4f2bd9808e1aad4581240e67ddfdfb7bcfa9eb378a7af4c24bbd55"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/development_analysis.json",
+      "bytes": 44027,
+      "sha256": "e15b4e1029b4dbfce581a0b99e2000d90156775395c0bca57f8cd3d96cade836"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/development_diagnostics.pdf",
+      "bytes": 22799,
+      "sha256": "793ab9a838ae82772cbafafb7c3f66256ed870c36f4f297cb0fd69053bdb120e"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/development_diagnostics.png",
+      "bytes": 152438,
+      "sha256": "f9a243ab92c77bd8e0c94574afbb53e0d9be930735c416f39ca50552ac121f05"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/development_summary.json",
+      "bytes": 3346,
+      "sha256": "2cf1ae43abd7a8383472260afe15aa651077e1d95ea2d33206b260d51f06c435"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11404,
+      "sha256": "90796a6961d250d336eb21c4d002667cd6c2e4648f031279cbae53fe5ddc5482"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16120,
+      "sha256": "440bb65de715d960bd0b4ff2f02967331e0ca2363af967f9bd40b5150459dc5b"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/failure_review.csv",
+      "bytes": 4823,
+      "sha256": "e4865cf4081c9affa040e92ae54f06cdba65de10d5e0a5077adfdf140a35bb25"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/frozen_policy.json",
+      "bytes": 1033,
+      "sha256": "0a583526ed0b8322e94d3a1f1d7bb9800e3d6878f2789ff984d777cc79c3f49f"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/history.json",
+      "bytes": 372,
+      "sha256": "754043e9fc5287e133f5868eb1212f9cce69984eb3e3e9e233dff6a3c2d8a57e"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed42/initialization.json",
+      "bytes": 280,
+      "sha256": "33140a7bb501b50b1a62b7a14aa5aa0a9de56165e94cb7e937090a61ae0bce98"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11418,
+      "sha256": "a06185dd4180ea3d9f03a96d73c222150b21b404ea4dff2cba32b16bb77a191f"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16136,
+      "sha256": "b6d02d0ad9fcf1c628dc1113c3ee7f7c474690e674cfd6a2cebe2e8722ca45ca"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/failure_review.csv",
+      "bytes": 5703,
+      "sha256": "919f3c460d13391f63220ee04ccbf5be61fb5f4af59cf39fa602901480ab9527"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/frozen_policy.json",
+      "bytes": 1033,
+      "sha256": "b8edd69dc991a0a9387b94e92b2416087829ada2bbd86fd4db5f4a128f7e31e4"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/history.json",
+      "bytes": 372,
+      "sha256": "944351201f4adf3a39b453a520fec2ad08ad0cb32c0c45b0416d793b98f6e2ba"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed43/initialization.json",
+      "bytes": 280,
+      "sha256": "8342fa0a5d2972c6277203d4612da551ea45f775ab69ed62e9d3455ac04d2d1d"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11432,
+      "sha256": "d227c00659e83e471b54d4aa48b91bcd9e3045565c192d54b97f8a592df2ed2e"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16161,
+      "sha256": "bb399e39e3a6e922e4bb9c7abe507a345e8c874bd2a00ad5b89bc7e93e395f34"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/failure_review.csv",
+      "bytes": 4874,
+      "sha256": "977d4517d2987cb599445a8eded665e7cd38fa4439fa4cecd4ad81be42592b7d"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/frozen_policy.json",
+      "bytes": 1034,
+      "sha256": "cd4dc59fd0b87e193fc66261af900d37b395093f62cd276c936cc4ff81f0724a"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/history.json",
+      "bytes": 373,
+      "sha256": "b04ec937042bb3d54f30eed22cd53c8978ca1405ec018c1e89a04f10a1444c9c"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/efficientnet_v2_s_seed44/initialization.json",
+      "bytes": 280,
+      "sha256": "37c0fde9a39cd70ca7f8f6cf422694652077de4110afc303bd1902519ce5e0ce"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/protocol.json",
+      "bytes": 66849,
+      "sha256": "719981debe5562482e70eaac85b02e41b59cb3f19a0b0d84021ee7ac32413511"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/training_trajectories.pdf",
+      "bytes": 18346,
+      "sha256": "f43c0c0e7657bb1c0a419b34bfe9e6f7867eea57518ba597e2e8bd52b01f685d"
+    },
+    {
+      "path": "research/results/cpu_pilot/no_augmentation/training_trajectories.png",
+      "bytes": 48435,
+      "sha256": "e1769b8323cef854ffb8058face15037d78061b3f94ee96fd4277e26420d92e7"
+    },
+    {
+      "path": "research/results/cpu_pilot/phase_outcomes.json",
+      "bytes": 5933,
+      "sha256": "b34b6bf72b1cdbd84a3325157610a8bc49426cb85cf9185d35fe74eafc695b8c"
+    },
+    {
+      "path": "research/results/cpu_pilot/pretrained_provenance.json",
+      "bytes": 559,
+      "sha256": "c69c686d02d767f63fe5110a5f7eb69e89eec0859b79f8304fee949adada1912"
+    },
+    {
+      "path": "research/results/cpu_pilot/published_reanalysis_check.json",
+      "bytes": 992,
+      "sha256": "94a7fb1aec6d8e35d3cf27ff02a8b49fb8adfad06f25032dcaf46b7f511efd4c"
+    },
+    {
+      "path": "research/results/cpu_pilot/real_application_check.json",
+      "bytes": 3695,
+      "sha256": "a53133666d0995d612d0239092d30b84fb7cfdf3a53e9d8ea027dd585246b4b8"
+    },
+    {
+      "path": "research/results/cpu_pilot/training.log",
+      "bytes": 5471,
+      "sha256": "25b6f416dac5ef2684a9ec0261c10fd22d3ed1b80919adf562a06ae717b90e8f"
+    },
+    {
+      "path": "research/results/cpu_pilot/validation_results.csv",
+      "bytes": 2992,
+      "sha256": "688d1aaefbe168f3599c4ff1603fd846ef5dbbd472a8457ae4e60bf5fd874f64"
+    },
+    {
+      "path": "research/results/cpu_pilot/visual_review_completed.json",
+      "bytes": 9410,
+      "sha256": "f2d77d897670df6b22fffd5749ad8c62a96c244ac634c70cea23192ca0fa055b"
+    },
+    {
+      "path": "research/results/cpu_pilot/visual_review_scope.json",
+      "bytes": 5177,
+      "sha256": "d0379361d451f0334d8990d644514538c1e2708bbfa9b30f0da8caa4cbccc467"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/development_ablation.csv",
+      "bytes": 1851,
+      "sha256": "e1b429bf5ea667e4c526bf025ee64a6a96567bcb83c50b34c2f7a89b98701c19"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/development_analysis.json",
+      "bytes": 43823,
+      "sha256": "a22db06a20ce1a3f9165dc8f07925eb2a271f64eeafdac8a85a0f706e921f3e0"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/development_diagnostics.pdf",
+      "bytes": 22694,
+      "sha256": "9181073df0a2d95bb2e795d82c7a115ba6c1bd9c95fb4322f0a664ee28a90b87"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/development_diagnostics.png",
+      "bytes": 157283,
+      "sha256": "c561c9c501df8005322066b441549e4ef81388144a0e6edd38bbcf11dd70a51f"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/development_summary.json",
+      "bytes": 3359,
+      "sha256": "585dc5126d0bb7fb85c4b0365deb3468be150435bcbf6fea3334bc44722e688d"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11408,
+      "sha256": "a0ce54c36cb5e2dc493aea333e0229170b015309b4e1e6af6c9e7d7ac8030d18"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16117,
+      "sha256": "fed47d2d2beebf5b8a5de6b57529d392f9694fada19caa4f379fd765f451fa8d"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/failure_review.csv",
+      "bytes": 5479,
+      "sha256": "cfaf4850dfb3cdd9889a8f90f67dec928e9ae5bcd49a714fab5cf5fc97dd79f2"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/frozen_policy.json",
+      "bytes": 1045,
+      "sha256": "3927c9045573a43f57bd25006f67daa777a0fc3672558a7bbed954283850071f"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/history.json",
+      "bytes": 373,
+      "sha256": "aec111f45f4ac0598d72902576d8643e7a595eb4b0768dd6ef2f91c8c5d00514"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed42/initialization.json",
+      "bytes": 280,
+      "sha256": "33140a7bb501b50b1a62b7a14aa5aa0a9de56165e94cb7e937090a61ae0bce98"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11414,
+      "sha256": "9cf42511c80655417693497a32a5eb1db096a5978428dce539d830f759b52df9"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16129,
+      "sha256": "8de144fca7c962d705577742895da77abd86e11fa066a51a87d7b2b8f8f19e1b"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/failure_review.csv",
+      "bytes": 5058,
+      "sha256": "4d2b1f852a47d2296fe6e0cd6c5fa3552cc642fe9e0ff7b55be667044800cd9c"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/frozen_policy.json",
+      "bytes": 1026,
+      "sha256": "8eee32f27c1926ed9fdebcc1366b7c46c3d3c5f1246694ae96ae84879decd60e"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/history.json",
+      "bytes": 371,
+      "sha256": "387d18edc851223a7338b787e6c37a8e9c3499e735e65165787932080e98a63b"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed43/initialization.json",
+      "bytes": 280,
+      "sha256": "8342fa0a5d2972c6277203d4612da551ea45f775ab69ed62e9d3455ac04d2d1d"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11436,
+      "sha256": "2f0762a0bdd4d3b30664cba52157428cd34040d4208566a2330a5876a24ea4d0"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16160,
+      "sha256": "d4ef01fc973d0ad84a0feec85083fe7b16d0ed9dfd7a9594cca951a0b546db13"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/failure_review.csv",
+      "bytes": 5035,
+      "sha256": "742604dd3ee7794ff3a1e6dfb657baf00ec3374ac9bcbd96a76c9acd0c6331ff"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/frozen_policy.json",
+      "bytes": 1042,
+      "sha256": "0d5ac95a933259dfb8a1439abc9345cb8544c2cccb128b8aa5fc61654fb2d234"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/history.json",
+      "bytes": 371,
+      "sha256": "64af08eaa5f4b5c4a33066701e4bed50f51bc746d92cb0a51143492d1d714410"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/efficientnet_v2_s_seed44/initialization.json",
+      "bytes": 280,
+      "sha256": "37c0fde9a39cd70ca7f8f6cf422694652077de4110afc303bd1902519ce5e0ce"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/protocol.json",
+      "bytes": 66849,
+      "sha256": "7d5708b14206a28657594b4605d80b06389a3cbe1e362c04e3fe2a5f1a7c2e0e"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/training_trajectories.pdf",
+      "bytes": 18311,
+      "sha256": "dd7949afb751e6dec26953c466f4529f616729393a1644306b804d853d16c043"
+    },
+    {
+      "path": "research/results/cpu_pilot/zero_label_smoothing/training_trajectories.png",
+      "bytes": 48683,
+      "sha256": "85e0ba2d93a37fe57d3dba265521b9d57eb8291e31322e82926e99c72505bde6"
+    },
+    {
+      "path": "research/results/verification/check_1.log",
+      "bytes": 3205,
+      "sha256": "3ddce70e0e7fc49a5537d12d3a22aafbfdbcd954c4ca9e61203b7025afd6dfdb"
+    },
+    {
+      "path": "research/results/verification/check_2.log",
+      "bytes": 1676,
+      "sha256": "a9ae5bdba536d07165bfb3aef0bc681fa122a3243e89c8e1ba602561264fac4d"
+    },
+    {
+      "path": "research/results/verification/check_3.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/results/verification/check_4.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/results/verification/hardware.json",
+      "bytes": 420,
+      "sha256": "9ed26f1dfa5f0637763fb0972b479bcc88ebd5a38cd03c7d0e5cba80e136ed49"
+    },
+    {
+      "path": "research/results/verification/requirements-executed.txt",
+      "bytes": 198,
+      "sha256": "0479d41c701f1db5251a401df2689d9c33801b72ff8e37faf08a05a34f3c767a"
+    },
+    {
+      "path": "research/results/verification/software_checks.json",
+      "bytes": 1491,
+      "sha256": "ce04453399581a13250cc1e12a46c5ddb2f97481de5b6f39076df0725e2e257d"
+    },
+    {
+      "path": "research/source_inventory.py",
+      "bytes": 1432,
+      "sha256": "71954635a73b86efd4609980f6557eaf53532d746ef229bbe5503c3f729f079e",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/verify_evidence.py",
+      "bytes": 4188,
+      "sha256": "325d6bc6d89dc8d6efcdd8717742eb428c1df13ec838c02ae4c4ff21527e26f6",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/verify_published_results.py",
+      "bytes": 2068,
+      "sha256": "ebfeee10bcd112823ebe525e28a528492c321f82703fbce146fb8672ab69ea40",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/verify_software.py",
+      "bytes": 2111,
+      "sha256": "9ee1bf0749c477ed7feb6bcaae08691933f3514fcd41eadbc0a46f6d811cc363",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "tests/test_torch_contract.py",
+      "bytes": 1194,
+      "sha256": "007753db68ba3d7dcab2c1af3d7194195c24c58e2b4943a96051834bd4b7641a",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": ".dockerignore",
+      "bytes": 98,
+      "sha256": "9d5fe6006aa233ba7d8bc4db1277222c94345903f3dfaeb6cad1497ca1adba28"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 251,
+      "sha256": "2c3b54929106cfbd2bfb6dd0154d94f0a6e7e2c1f6c7a4bb9db00aed5e3412c0"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 167,
+      "sha256": "cb86564aafcaeb5c12a39e28315c100b5b275256ab86822fe5b47521c4b2fa5b"
+    },
+    {
+      "path": "CONTRIBUTIONS.md",
+      "bytes": 2173,
+      "sha256": "f02edf9cd9f0f8650487f5e5ce5b9e4ed9da9b97277fd4b110c5dae8e677d177"
+    },
+    {
+      "path": "Dockerfile",
+      "bytes": 467,
+      "sha256": "21820c532ca31c9ccd3d71c668c6e38a1f34362169d269d0bb3e195b896fdfd5"
+    },
+    {
+      "path": "Makefile",
+      "bytes": 360,
+      "sha256": "01da45c00b45e1ab9df57661db6408bc6c54cb62ac1c8161f9142dd8ea7c59eb"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6671,
+      "sha256": "5c1b241ff69094f58374a6c5fbdeef1429b094d7ac82c1cf748f672fa87d2477"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 6034,
+      "sha256": "35a689a61b03d44102862a91ca1928e7668ddcb14b5f2c97c5c280363d7e7a56"
+    },
+    {
+      "path": "archive/original_streamlit.py",
+      "bytes": 5964,
+      "sha256": "5052ea16b40329a9d4a8238390d6fbe8966c73f14903891e4b665b2ae5a1bc52",
+      "functions": 7,
+      "syntax": "valid"
+    },
+    {
+      "path": "datasets/dataset_sources.csv",
+      "bytes": 1025,
+      "sha256": "39c1de0ad8a3f32a80ceffedf2186ffc37b45cb0844aae93061ee6d3e2878cbd"
+    },
+    {
+      "path": "datasets/evaluation_manifest_template.csv",
+      "bytes": 167,
+      "sha256": "bfaea98c5c84e91066a339480aa3264757b178101e33f8ea432a2d2198eada47"
+    },
+    {
+      "path": "datasets/pilot_class_plan.csv",
+      "bytes": 298,
+      "sha256": "6dccf3ff9df7561b0a4530cbc4d0d9be0a24466f3c60ba471af3dbbb43fcda92"
+    },
+    {
+      "path": "docs/Composition_Study.md",
+      "bytes": 5944,
+      "sha256": "ec16258f942abcc8ebaf879a5879373c898b09a55abbcceca0995f74bdd153e6"
+    },
+    {
+      "path": "docs/FINAL_PROJECT.md",
+      "bytes": 9892,
+      "sha256": "1c77d3dea88729dfcd343f224b4842d50b8256e428f9f81dda4c8a200819ed44"
+    },
+    {
+      "path": "docs/Faculty_Discussion.md",
+      "bytes": 1577,
+      "sha256": "ba6e08ff1045b04c3d267fdeb607430b802074e063e92a2b40ea40575aa6084c"
+    },
+    {
+      "path": "docs/Historical_Research_Report.md",
+      "bytes": 19202,
+      "sha256": "95c956079838e323299dac2bb416a03603618c0b25f7c71d84d9af323fddc24e"
+    },
+    {
+      "path": "docs/Rejection_Study.md",
+      "bytes": 8078,
+      "sha256": "91f5347920b67fcd0dce38a84481d2fca38ab5e7fe919fa85e00bcf62a5f5a67"
+    },
+    {
+      "path": "notebooks/NutriVision_Final_Project.ipynb",
+      "bytes": 7822,
+      "sha256": "72a8ce490d6aee4fc252e465a856ec06e9aea096b7fc3d9616de363a71093839",
+      "code_cells": 7,
+      "stored_outputs": 0
+    },
+    {
+      "path": "notebooks/NutriVision_Fresh_Evaluation.ipynb",
+      "bytes": 34274,
+      "sha256": "9ad4429f37b26e060eda3f8c6bc8b1f903b1a0e580a6207b4cb22b858d860125",
+      "code_cells": 8,
+      "stored_outputs": 0
+    },
+    {
+      "path": "notebooks/NutriVision_ML_Training.ipynb",
+      "bytes": 37750,
+      "sha256": "738164b68521818b5f6922943fee3e27d90b8fa61de68fbdbe8285c8d8abd307",
+      "code_cells": 18,
+      "stored_outputs": 0
+    },
+    {
+      "path": "notebooks/NutriVision_Rejection_Experiment.ipynb",
+      "bytes": 34765,
+      "sha256": "fb80c7d71232d656e049b05b8e9d87a1bc0a144c448220722447a9002c0ed0a1",
+      "code_cells": 10,
+      "stored_outputs": 0
+    },
+    {
+      "path": "nutrivision/__init__.py",
+      "bytes": 101,
+      "sha256": "91cb1809a25e609c218c9a489bea84b7cd01b8fc7132f708036795e0f6797a2f",
+      "functions": 0,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/api.py",
+      "bytes": 6935,
+      "sha256": "c5300f6fc402af970c70431272067e1fd64fd32efd5b3674d19e0db01bbbc31a",
+      "functions": 11,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/barcode.py",
+      "bytes": 561,
+      "sha256": "80bdaa9fff3d998e71f71987ce213a31c2fa76ed9454a450191b513613391860",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/cli.py",
+      "bytes": 2231,
+      "sha256": "301282e94afe4c4994df5517aa2d3c6c162caa592c14625e18011990d5bbc6d7",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/core.py",
+      "bytes": 3938,
+      "sha256": "f9b8a1a23b059c55d37f40619c7bfe1c8357264b336a045274551a6266139b20",
+      "functions": 6,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/evaluate.py",
+      "bytes": 13650,
+      "sha256": "56227eff6a9a7bc3864d38ab77d4fa0f602d835bbb589ab749ef4db7d87c45c1",
+      "functions": 8,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/evaluate_predictions.py",
+      "bytes": 7082,
+      "sha256": "e49897100aedf695f81e7496263c2d6b73112c10c59054dad44202c205767ab9",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/inference.py",
+      "bytes": 4769,
+      "sha256": "dceba310b0aa76185e99637008f9117dc3a99f87b2d01c52e169af4f631cd825",
+      "functions": 5,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/nutrition_api.py",
+      "bytes": 2848,
+      "sha256": "92ad916fa651cd28bc37ff5c35a0f64e68a54b0f9fcaf34d6ec32824e261686a",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/policy.py",
+      "bytes": 4830,
+      "sha256": "f0a4a637f85061ea2aec9c9956211c9e9525c17452e50c13669699504a38f991",
+      "functions": 7,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/prepare_food101.py",
+      "bytes": 7174,
+      "sha256": "dbad0c9a177ac47fb3cb8bf4a3ca68cd4ae465e78e023c8036d7b28b0b398b4f",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/report.py",
+      "bytes": 3206,
+      "sha256": "0c3dbc15f83bf2c41494b2f9cac44fcff62151ba7299a981e1dd375b422eb749",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/research_utils.py",
+      "bytes": 4726,
+      "sha256": "4f0ac487fe141bcdc8b4e6f1f6fa8b94b4b1459219ed524724cf094abf6f61c8",
+      "functions": 5,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/schemas.py",
+      "bytes": 915,
+      "sha256": "20bae138602890c9711f95327a0d2950ae0fe4609dc7d8a03d2fd6820f08a73d",
+      "functions": 0,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/store.py",
+      "bytes": 1236,
+      "sha256": "76efc546db7727b33cc3ac9e29ba3155d73819bea9df9d35f461b5faf9020a6d",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/train.py",
+      "bytes": 8805,
+      "sha256": "3ebad0145df99d634c13a3f23891716a0871be3cade6cc06b62a968171ff9091",
+      "functions": 7,
+      "syntax": "valid"
+    },
+    {
+      "path": "nutrivision/web/app.js",
+      "bytes": 8913,
+      "sha256": "e280e37bfd4df7ea2374b202e1dd772d6b5d04cd4312285e8e75bb418de053c6"
+    },
+    {
+      "path": "nutrivision/web/index.html",
+      "bytes": 5615,
+      "sha256": "0d73d4c4205ae5449e15abf61ccb9b94592ec6ad9b9ed9200be411b532b69a99"
+    },
+    {
+      "path": "nutrivision/web/style.css",
+      "bytes": 5937,
+      "sha256": "7ca62b7757199783b66e89822861a614093fc1f52cad079d38ecc384560813ea"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 931,
+      "sha256": "2023ab564ca927a10d976a69ac784ed93eed8fa6fdd8b0f61eb59683f71ee613"
+    },
+    {
+      "path": "reference/frozen_followup.json",
+      "bytes": 2867,
+      "sha256": "138ebf5bb4b1a2c596c7f1f0be4d475c471ba4f5953bd97780f74c8679ce8994"
+    },
+    {
+      "path": "reference/real_model_integration_check.json",
+      "bytes": 316,
+      "sha256": "c598e832c8670c53d7557f369eda47c8e7098402eb52405a1c7b15463eff82f3"
+    },
+    {
+      "path": "reference/requirements-historical-linux.lock",
+      "bytes": 873,
+      "sha256": "88bbd7687db8ae852e0a6795834bcbd0dc638fab5db5f1ab4d043cb886e597e0"
+    },
+    {
+      "path": "reference/requirements-verified-linux.lock",
+      "bytes": 954,
+      "sha256": "d5b3ac71d698aaec9949a754f3211b2e7f9932a15e09c668058edd902c68e5d5"
+    },
+    {
+      "path": "reference/verification_v3.json",
+      "bytes": 696,
+      "sha256": "1513b00d634a83b9c58874b306afa94b4cfca889c18703639ec5287dd2a51c65"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 37,
+      "sha256": "be7b2e0a9ca1537b148a4b0ec5690bfdbe3e2a6b7900b0647d55d235f60e36d8"
+    },
+    {
+      "path": "requirements-ml.txt",
+      "bytes": 42,
+      "sha256": "81c47530a5765ce558bc36d5e96f24aa62f854b9510d29f7bcfb43f1ea318b48"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 116,
+      "sha256": "dc29a37fa2a649232e28bbafdb15f6ca18e20e7d6e18fce47ce067358aa758da"
+    },
+    {
+      "path": "research/audit_rejection.py",
+      "bytes": 17981,
+      "sha256": "ec5b3e1721066b58cc3d20ad3cb9749cd476b054bbad796d92b8d55d6310eb48",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/Fresh_Benchmark_Colab.ipynb",
+      "bytes": 4247,
+      "sha256": "fffd3c956b445ba3ee6c878bdff3c79e515fe20e3281f8de149f4cc47da41b1b",
+      "code_cells": 5,
+      "stored_outputs": 0
+    },
+    {
+      "path": "research/fresh_benchmark/README.md",
+      "bytes": 5107,
+      "sha256": "df6f3b9f8d822b7406366b367d3cb0313293908ac63441b985e640556dfc3a10"
+    },
+    {
+      "path": "research/fresh_benchmark/benchmark.py",
+      "bytes": 17979,
+      "sha256": "7dcf97c67d55c43e1dcc92604ecc9e9271edf722bc5d84bb63ef19acefdfdd78",
+      "functions": 16,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/report.py",
+      "bytes": 4319,
+      "sha256": "8c0a221ad7c75859b4beed9ef5da803d81d42049fe1a4002a2a9ce9374bacee4",
+      "functions": 4,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/requirements.txt",
+      "bytes": 107,
+      "sha256": "09f48b495e5d6e32587821d5a4f24156f61650723f7279263183f9d20243519b"
+    },
+    {
+      "path": "research/fresh_benchmark/test_benchmark.py",
+      "bytes": 4915,
+      "sha256": "4dc6a7c42dd611aff5e315969ff4c0dc163a884db2f06845bbb3851b8557002c",
+      "functions": 8,
+      "syntax": "valid"
+    },
+    {
+      "path": "research/fresh_benchmark/test_log.txt",
+      "bytes": 231,
+      "sha256": "baf238884468d37886b21fc64c9fde5575c1a6ea7b99effb7e9b74452736cbe8"
+    },
+    {
+      "path": "research/results/release_verification.json",
+      "bytes": 293,
+      "sha256": "ff8f129091a2ff4146c2dd5808ef87b9d557aa24fad8d80f2f41eab4b8ff1d4d"
+    },
+    {
+      "path": "research/results/view_score_study.json",
+      "bytes": 31856,
+      "sha256": "d9d466f6dd54d56f223249422fe30c894b51b7fd80a4be9b644a8248e96b3998"
+    },
+    {
+      "path": "research/view_score_study.py",
+      "bytes": 3683,
+      "sha256": "1fefe4b1a573b386e305ddf451fd6ac7e34304997664a6ccf644345d9dea25c5",
+      "functions": 2,
+      "syntax": "valid"
+    },
+    {
+      "path": "results/historical/fresh_report.json",
+      "bytes": 6254,
+      "sha256": "b6d2234fc1fecb8a6e8466753177e1303871e436bfab62fb4e843336f7be659f"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 16,
+      "sha256": "4e9ab7c0339719cc11f59cc365cf6560849472ca2c1b28cbf4239fc45e61b663",
+      "functions": 0,
+      "syntax": "valid"
+    },
+    {
+      "path": "tests/smoke_training.py",
+      "bytes": 2947,
+      "sha256": "82ca89a8229e82c38063e0b76c9d2c174ac833e39c9d4fdb74b53cdf3de0368c",
+      "functions": 1,
+      "syntax": "valid"
+    },
+    {
+      "path": "tests/test_application.py",
+      "bytes": 8122,
+      "sha256": "913046581b205c40a9eca34f1c211ba056de881f8b3f1bbaaf148898ff90cef9",
+      "functions": 20,
+      "syntax": "valid"
+    },
+    {
+      "path": "tests/test_final_pipeline.py",
+      "bytes": 7924,
+      "sha256": "6d0ef4981542eaa88beaf81b2e358d2343aa9c3ecfd5dd21738b28443927803d",
+      "functions": 12,
+      "syntax": "valid"
+    }
+  ]
+}

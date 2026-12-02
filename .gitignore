@@ -8,3 +8,8 @@ __pycache__/
 *.npz
 data/
 runs/
+.research_deps/
+*.pt
+*.pth
+var/
+!research/results/cpu_pilot/**/*.npz

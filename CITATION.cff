@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software with its commit hash. This is an unpublished research project."
+title: "NutriVision: food recognition reliability research"
+type: software
+authors:
+  - name: "NutriVision contributors"
+repository-code: "https://github.com/bmcraghuram/nutrivision-research"
+version: 3.0.0

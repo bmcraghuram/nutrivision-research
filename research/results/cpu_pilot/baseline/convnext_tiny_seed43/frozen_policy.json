@@ -1,0 +1,39 @@
+{
+  "architecture": "convnext_tiny",
+  "seed": 43,
+  "pretrained": true,
+  "checkpoint_sha256": "409e63b330b6aa4e19980dd1a200d82f817681469baf3eb08be7661bebb481f7",
+  "temperature": 0.2889671427751647,
+  "threshold": 0.36085930466651917,
+  "validation": {
+    "n_known": 100,
+    "n_unknown": 50,
+    "accuracy": 0.69,
+    "macro_f1": 0.6722829561219654,
+    "nll": 0.9797304272651672,
+    "brier": 0.4385148801399653,
+    "ece": 0.0874357472360134,
+    "known_coverage": 0.84,
+    "accepted_known_error": 0.21428571428571427,
+    "unknown_acceptance": 0.68,
+    "ood_auroc": 0.7402
+  },
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "loss": 2.175218896865845,
+      "val_macro_f1": 0.6229835107584468,
+      "training_images": 100,
+      "optimization_steps": 13
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "loss": 1.691881022453308,
+      "val_macro_f1": 0.6722829561219654,
+      "training_images": 100,
+      "optimization_steps": 13
+    }
+  ]
+}

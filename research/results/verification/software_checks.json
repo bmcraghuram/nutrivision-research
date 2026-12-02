@@ -1,0 +1,73 @@
+{
+  "python": "3.14.8",
+  "platform": "Windows",
+  "logical_cpus": 8,
+  "cuda_available": false,
+  "torch_build": "2.15.0+cpu",
+  "packages": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.2",
+    "fastapi": "0.165.0",
+    "uvicorn": "0.55.0",
+    "httpx": "0.28.1",
+    "python-multipart": "0.0.34"
+  },
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "returncode": 0,
+      "log": "check_1.log"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/fresh_benchmark",
+        "-p",
+        "test_benchmark.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "log": "check_2.log"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "compileall",
+        "-q",
+        "nutrivision",
+        "research",
+        "tests"
+      ],
+      "returncode": 0,
+      "log": "check_3.log"
+    },
+    {
+      "command": [
+        "node",
+        "--check",
+        "nutrivision/web/app.js"
+      ],
+      "returncode": 0,
+      "log": "check_4.log"
+    }
+  ],
+  "scope": "Software correctness checks include synthetic fixtures, which are not research performance evidence"
+}

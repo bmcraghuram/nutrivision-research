@@ -2,11 +2,23 @@
 
 **Research software and experimental case study** — food recognition, selective prediction, calibration, and unfamiliar-class rejection. Unpublished; not a clinical nutrition tool.
 
+## Current architecture study
+
+The official Food-101 archive has been acquired and checksum verified. The new PyTorch study covers EfficientNetV2-S, ConvNeXt-Tiny, Swin-Tiny and DINOv2, with separate fresh optimization per seed, resumable epoch checkpoints, duplicate screening, calibration and selective/OOD diagnostics. Eighteen real CPU pilot runs are complete: four architectures across three seeds, plus two matched three-seed EfficientNet ablations. The full-budget comparison, final test evaluation and final model selection/deployment remain incomplete.
+
+- [Executed research report](docs/CPU_Pilot_Research_Report.md) and [findings/failure analysis](docs/CPU_Pilot_Findings.md)
+- [Prospective protocol](docs/Research_Protocol.md) and [source/methodology audit](docs/Source_and_Methodology_Audit.md)
+- [Reproduction and recovery instructions](REPRODUCIBILITY.md)
+- [Fresh benchmark implementation](research/fresh_benchmark/README.md)
+- [Executed software checks](research/results/verification/software_checks.json)
+
+The FastAPI application supports exported PyTorch benchmark models as well as historical TensorFlow artifacts. Final-winner export rejects development pilots. Datasets and large checkpoints stay in local ignored directories. Compact per-image prediction arrays, numerical results, figures and artifact hashes are versioned for independent metric reanalysis. Historical results below remain separate from newly trained models.
+
 ## Research question and contribution
 
 When should a food-image classifier abstain, and does simple view averaging improve the reliability of accepted predictions? Starting from an ImageNet-based Streamlit prototype, this project integrates food-specific EfficientNetV2B0 inference, calibration, frozen policies, reproducible evaluation and a browser-facing FastAPI application. Research contributions are comparative evaluation, failure-driven hypothesis generation and artifact traceability, not a new neural architecture or a proven novel detector.
 
-## Evidence at a glance
+## Historical evidence at a glance
 
 | Historical experiment | Main finding |
 |---|---|
@@ -50,11 +62,11 @@ python research/view_score_study.py
 python -m unittest discover -s tests -v
 ```
 
-If re-running the historical audit, use a new output directory if necessary. The later model checkpoints, fresh images and fresh per-image NPZs remain missing. Fresh results cannot be independently recomputed from summary JSON alone. No new model training was performed for this release.
+If re-running the historical audit, use a new output directory if necessary. The later model checkpoints, fresh images and fresh per-image NPZs remain missing. Fresh results cannot be independently recomputed from summary JSON alone. No new model training was performed for that earlier repository snapshot. The current architecture-study status is reported separately above.
 
 ## Verification and provenance
 
-The 20 existing unit/API/data tests passed in December 2026 before and after fixing SQLite connection cleanup; JavaScript syntax passed. TensorFlow was not installed in this execution environment, so real-model inference/training were not rerun. Earlier Version 3 integration checks are preserved under `reference/` and are historical, not new performance evidence. See `docs/` and `research/` for reports and raw numerical evidence. Nutrition is product-record retrieval, not measurement from pixels. Dataset and checkpoint distribution permissions must be verified before public release. AI-assisted source recovery, software corrections and exploratory study should be disclosed; the applicant must personally verify and understand the work before claiming contributions.
+The 20 existing unit/API/data tests passed in December 2026 before and after fixing SQLite connection cleanup; JavaScript syntax passed. TensorFlow was not installed in that earlier execution environment, so historical real-model inference/training were not rerun then. Earlier Version 3 integration checks are preserved under `reference/` and are historical, not new performance evidence. See `docs/` and `research/` for reports and raw numerical evidence. Nutrition is product-record retrieval, not measurement from pixels. Dataset and checkpoint distribution permissions must be verified before public release. AI-assisted source recovery, software corrections and exploratory study should be disclosed; the applicant must personally verify and understand the work before claiming contributions.
 
 ## References
 - Bossard et al. (2014), Food-101, ECCV. https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/

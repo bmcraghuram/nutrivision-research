@@ -43,6 +43,7 @@ class ModelService:
 
     def status(self):
         return {'ready': self.model is not None, 'detail': self.error,
+                'explanation_available': self.model is not None,
                 'classes': list(self.calibration.classes) if self.calibration else [],
                 'model_sha256': self.calibration.model_sha256 if self.calibration else None,
                 'policy': self.policy.payload() if self.policy else None,

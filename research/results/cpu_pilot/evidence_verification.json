@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "real_training_runs": 18,
+  "verified_artifact_hashes": 72,
+  "selected_checkpoint_scores_match_histories": true,
+  "calibration_development_ids_and_bytes_disjoint": true,
+  "paired_bootstrap_points_match_tables": true,
+  "final_test_predictions_present": false,
+  "final_winner_selected": false,
+  "real_api_checks": 8,
+  "scope": "Executed pilot artifacts only; no certification of full primary study or historical missing evidence"
+}

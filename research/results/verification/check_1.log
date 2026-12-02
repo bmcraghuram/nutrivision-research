@@ -1,0 +1,36 @@
+{
+  "manifest": "C:\\Users\\RR\\AppData\\Local\\Temp\\tmpq7pgto3e\\output\\manifest.csv",
+  "counts": {
+    "train": 32,
+    "calibration": 4,
+    "validation": 4,
+    "test": 12
+  }
+}
+test_invalid_upload_and_missing_model (test_application.APITests.test_invalid_upload_and_missing_model) ... ok
+test_nutrition_notfound_and_external_failure (test_application.APITests.test_nutrition_notfound_and_external_failure) ... ok
+test_prediction_and_metadata_only_history (test_application.APITests.test_prediction_and_metadata_only_history) ... ok
+test_static_health_and_openapi (test_application.APITests.test_static_health_and_openapi) ... ok
+test_abstention_entropy_and_output_shape (test_application.CoreTests.test_abstention_entropy_and_output_shape) ... ok
+test_bad_and_oversized_uploads (test_application.CoreTests.test_bad_and_oversized_uploads) ... ok
+test_bootstrap_reproducibility_and_degenerate_perfect_case (test_application.CoreTests.test_bootstrap_reproducibility_and_degenerate_perfect_case) ... ok
+test_calibration_registry_validation (test_application.CoreTests.test_calibration_registry_validation) ... ok
+test_decode_and_efficientnet_input (test_application.CoreTests.test_decode_and_efficientnet_input) ... ok
+test_temperature_and_exact_target_coverage (test_application.CoreTests.test_temperature_and_exact_target_coverage) ... ok
+test_archive_to_real_manifest (test_application.DatasetTests.test_archive_to_real_manifest) ... ok
+test_overlap_and_path_traversal_rejected (test_application.DatasetTests.test_overlap_and_path_traversal_rejected) ... ok
+test_reproducible_official_test_isolation (test_application.DatasetTests.test_reproducible_official_test_isolation) ... ok
+test_api_and_evaluator_export_identical_probabilities_and_decisions (test_final_pipeline.FinalPipelineTests.test_api_and_evaluator_export_identical_probabilities_and_decisions) ... ok
+test_average_is_mean_of_probabilities_not_logits (test_final_pipeline.FinalPipelineTests.test_average_is_mean_of_probabilities_not_logits) ... ok
+test_changed_model_calibration_policy_rejected (test_final_pipeline.FinalPipelineTests.test_changed_model_calibration_policy_rejected) ... ok
+test_failed_evaluation_and_existing_output_are_not_reported_complete (test_final_pipeline.FinalPipelineTests.test_failed_evaluation_and_existing_output_are_not_reported_complete) ... ok
+test_manifest_ids_hashes_overlap_and_traversal (test_final_pipeline.FinalPipelineTests.test_manifest_ids_hashes_overlap_and_traversal) ... ok
+test_only_complete_evaluations_are_visible (test_final_pipeline.FinalPipelineTests.test_only_complete_evaluations_are_visible) ... ok
+test_optical_barcode_route_and_missing_dependency (test_final_pipeline.FinalPipelineTests.test_optical_barcode_route_and_missing_dependency) ... ok
+test_missing_deployment_falls_back_to_historical (test_torch_contract.DeploymentContractTests.test_missing_deployment_falls_back_to_historical) ... ok
+test_pilot_cannot_be_exported_as_selected_model (test_torch_contract.DeploymentContractTests.test_pilot_cannot_be_exported_as_selected_model) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 2.263s
+
+OK

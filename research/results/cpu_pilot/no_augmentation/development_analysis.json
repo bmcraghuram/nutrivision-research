@@ -1,0 +1,2299 @@
+{
+  "status": "Exploratory development analysis; no test inference or superiority claim",
+  "score_ablations": [
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "condition": "raw",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.65,
+      "macro_f1": 0.6387783406823655,
+      "nll": 1.876248836517334,
+      "brier": 0.7902459075832173,
+      "ece": 0.4756709283590317,
+      "known_coverage": 0.84,
+      "accepted_known_error": 0.32142857142857145,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.7249999999999999
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "condition": "temperature_scaled",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.65,
+      "macro_f1": 0.6387783406823655,
+      "nll": 1.1953579187393188,
+      "brier": 0.5299612649864253,
+      "ece": 0.20273548632860183,
+      "known_coverage": 0.89,
+      "accepted_known_error": 0.3258426966292135,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.7106
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "condition": "msp",
+      "known_coverage": 0.89,
+      "accepted_known_error": 0.3258426966292135,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.7106
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "condition": "inverse_entropy",
+      "known_coverage": 0.8,
+      "accepted_known_error": 0.3,
+      "unknown_acceptance": 0.54,
+      "ood_auroc": 0.7294
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "condition": "negative_energy",
+      "known_coverage": 0.84,
+      "accepted_known_error": 0.32142857142857145,
+      "unknown_acceptance": 0.68,
+      "ood_auroc": 0.679
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "condition": "raw",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.53,
+      "macro_f1": 0.5209569757727652,
+      "nll": 2.0000901222229004,
+      "brier": 0.8251409515374207,
+      "ece": 0.37118388086557397,
+      "known_coverage": 0.75,
+      "accepted_known_error": 0.38666666666666666,
+      "unknown_acceptance": 0.56,
+      "ood_auroc": 0.6408
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "condition": "temperature_scaled",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.53,
+      "macro_f1": 0.5209569757727652,
+      "nll": 1.5280171632766724,
+      "brier": 0.6329204837167676,
+      "ece": 0.16160412192344664,
+      "known_coverage": 0.74,
+      "accepted_known_error": 0.3783783783783784,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.6346
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "condition": "msp",
+      "known_coverage": 0.74,
+      "accepted_known_error": 0.3783783783783784,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.6346
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "condition": "inverse_entropy",
+      "known_coverage": 0.79,
+      "accepted_known_error": 0.3924050632911392,
+      "unknown_acceptance": 0.58,
+      "ood_auroc": 0.6498
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "condition": "negative_energy",
+      "known_coverage": 0.78,
+      "accepted_known_error": 0.41025641025641024,
+      "unknown_acceptance": 0.8,
+      "ood_auroc": 0.5576
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "condition": "raw",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.65,
+      "macro_f1": 0.6535038516694863,
+      "nll": 1.8727068901062012,
+      "brier": 0.7912137724731039,
+      "ece": 0.4788404747843742,
+      "known_coverage": 0.78,
+      "accepted_known_error": 0.23076923076923078,
+      "unknown_acceptance": 0.56,
+      "ood_auroc": 0.6764
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "condition": "temperature_scaled",
+      "n_known": 100,
+      "n_unknown": 50,
+      "accuracy": 0.65,
+      "macro_f1": 0.6535038516694863,
+      "nll": 1.1088576316833496,
+      "brier": 0.47161418547724165,
+      "ece": 0.1432433012127876,
+      "known_coverage": 0.8,
+      "accepted_known_error": 0.2625,
+      "unknown_acceptance": 0.62,
+      "ood_auroc": 0.6631999999999999
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "condition": "msp",
+      "known_coverage": 0.8,
+      "accepted_known_error": 0.2625,
+      "unknown_acceptance": 0.62,
+      "ood_auroc": 0.6631999999999999
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "condition": "inverse_entropy",
+      "known_coverage": 0.81,
+      "accepted_known_error": 0.25925925925925924,
+      "unknown_acceptance": 0.6,
+      "ood_auroc": 0.6754
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "condition": "negative_energy",
+      "known_coverage": 0.81,
+      "accepted_known_error": 0.2716049382716049,
+      "unknown_acceptance": 0.72,
+      "ood_auroc": 0.6674
+    }
+  ],
+  "calibration": [
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "nll_delta": -0.6808907657861709,
+      "ci95": [
+        -0.8162714945971965,
+        -0.5328291191607714
+      ],
+      "temperature": 0.19242626885603276,
+      "temperature_at_boundary": false,
+      "scope": "Paired within-class image bootstrap; fixed model and calibration policy"
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "nll_delta": -0.4720733523368835,
+      "ci95": [
+        -0.6244477604031563,
+        -0.32316674798727035
+      ],
+      "temperature": 0.21706163592021965,
+      "temperature_at_boundary": false,
+      "scope": "Paired within-class image bootstrap; fixed model and calibration policy"
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "nll_delta": -0.7638495540618897,
+      "ci95": [
+        -0.9260774643719196,
+        -0.5806605571508408
+      ],
+      "temperature": 0.17118469178994314,
+      "temperature_at_boundary": false,
+      "scope": "Paired within-class image bootstrap; fixed model and calibration policy"
+    }
+  ],
+  "calibration_policy_resampling": [
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "replicates": 100,
+      "intervals": {
+        "temperature": {
+          "ci95": [
+            0.1529068765298051,
+            0.23929642293177752
+          ],
+          "valid_replicates": 100
+        },
+        "known_coverage": {
+          "ci95": [
+            0.7595000000000001,
+            0.91
+          ],
+          "valid_replicates": 100
+        },
+        "unknown_acceptance": {
+          "ci95": [
+            0.48,
+            0.7104999999999998
+          ],
+          "valid_replicates": 100
+        },
+        "accepted_known_error": {
+          "ci95": [
+            0.2839506172839506,
+            0.34065934065934067
+          ],
+          "valid_replicates": 100
+        }
+      },
+      "scope": "Exploratory secondary analysis added after pilot start: class-stratified calibration bootstrap refits temperature and threshold; validation images and trained model fixed. Not a joint training/image/policy interval."
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "replicates": 100,
+      "intervals": {
+        "temperature": {
+          "ci95": [
+            0.17784947128473289,
+            0.253459741074083
+          ],
+          "valid_replicates": 100
+        },
+        "known_coverage": {
+          "ci95": [
+            0.6695000000000001,
+            0.83
+          ],
+          "valid_replicates": 100
+        },
+        "unknown_acceptance": {
+          "ci95": [
+            0.5295000000000001,
+            0.7504999999999998
+          ],
+          "valid_replicates": 100
+        },
+        "accepted_known_error": {
+          "ci95": [
+            0.3426470588235294,
+            0.4329577569537409
+          ],
+          "valid_replicates": 100
+        }
+      },
+      "scope": "Exploratory secondary analysis added after pilot start: class-stratified calibration bootstrap refits temperature and threshold; validation images and trained model fixed. Not a joint training/image/policy interval."
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "replicates": 100,
+      "intervals": {
+        "temperature": {
+          "ci95": [
+            0.14054612355931861,
+            0.20556058578473402
+          ],
+          "valid_replicates": 100
+        },
+        "known_coverage": {
+          "ci95": [
+            0.7,
+            0.85
+          ],
+          "valid_replicates": 100
+        },
+        "unknown_acceptance": {
+          "ci95": [
+            0.52,
+            0.72
+          ],
+          "valid_replicates": 100
+        },
+        "accepted_known_error": {
+          "ci95": [
+            0.2,
+            0.27058823529411763
+          ],
+          "valid_replicates": 100
+        }
+      },
+      "scope": "Exploratory secondary analysis added after pilot start: class-stratified calibration bootstrap refits temperature and threshold; validation images and trained model fixed. Not a joint training/image/policy interval."
+    }
+  ],
+  "confusion_matrices": {
+    "efficientnet_v2_s_seed42": {
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "true_rows_predicted_columns": [
+        [
+          4,
+          0,
+          1,
+          0,
+          0,
+          2,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          5,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          6
+        ]
+      ]
+    },
+    "efficientnet_v2_s_seed43": {
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "true_rows_predicted_columns": [
+        [
+          4,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          5,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          5,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          7,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    "efficientnet_v2_s_seed44": {
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ],
+      "true_rows_predicted_columns": [
+        [
+          3,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          7,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          6,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          8,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          7,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          8,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "per_class": [
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "apple_pie",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.4,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "beignets",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "caesar_salad",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "caprese_salad",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "chicken_curry",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.5,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "churros",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "dumplings",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "falafel",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "french_fries",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.4,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "hamburger",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.9,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "ice_cream",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.9,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "omelette",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.6,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "pizza",
+      "n": 10,
+      "known": true,
+      "accuracy": 1.0,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "spaghetti_bolognese",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.5,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "source_class": "sushi",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.6,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "apple_pie",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.4,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "beignets",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "caesar_salad",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.2,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "caprese_salad",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "chicken_curry",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.4,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "churros",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "dumplings",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "falafel",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.4
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "french_fries",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.5,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "hamburger",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.9,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "ice_cream",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.5,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "omelette",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.1,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "pizza",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.6
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "spaghetti_bolognese",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.8,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "source_class": "sushi",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.8,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "apple_pie",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.3,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "beignets",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "caesar_salad",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "caprese_salad",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.4
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "chicken_curry",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.6,
+      "acceptance": 0.9
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "churros",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "dumplings",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "falafel",
+      "n": 10,
+      "known": false,
+      "accuracy": null,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "french_fries",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.9,
+      "acceptance": 1.0
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "hamburger",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.8,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "ice_cream",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "omelette",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.3,
+      "acceptance": 0.5
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "pizza",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.7
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "spaghetti_bolognese",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.8,
+      "acceptance": 0.8
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "source_class": "sushi",
+      "n": 10,
+      "known": true,
+      "accuracy": 0.7,
+      "acceptance": 0.8
+    }
+  ],
+  "risk_coverage": [
+    {
+      "run": "efficientnet_v2_s_seed42",
+      "points": [
+        [
+          0.01,
+          0.0
+        ],
+        [
+          0.02,
+          0.0
+        ],
+        [
+          0.03,
+          0.0
+        ],
+        [
+          0.04,
+          0.0
+        ],
+        [
+          0.05,
+          0.0
+        ],
+        [
+          0.06,
+          0.0
+        ],
+        [
+          0.07,
+          0.14285714285714285
+        ],
+        [
+          0.08,
+          0.125
+        ],
+        [
+          0.09,
+          0.1111111111111111
+        ],
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.11,
+          0.09090909090909091
+        ],
+        [
+          0.12,
+          0.08333333333333333
+        ],
+        [
+          0.13,
+          0.07692307692307693
+        ],
+        [
+          0.14,
+          0.07142857142857142
+        ],
+        [
+          0.15,
+          0.06666666666666667
+        ],
+        [
+          0.16,
+          0.0625
+        ],
+        [
+          0.17,
+          0.058823529411764705
+        ],
+        [
+          0.18,
+          0.05555555555555555
+        ],
+        [
+          0.19,
+          0.05263157894736842
+        ],
+        [
+          0.2,
+          0.05
+        ],
+        [
+          0.21,
+          0.047619047619047616
+        ],
+        [
+          0.22,
+          0.045454545454545456
+        ],
+        [
+          0.23,
+          0.043478260869565216
+        ],
+        [
+          0.24,
+          0.041666666666666664
+        ],
+        [
+          0.25,
+          0.08
+        ],
+        [
+          0.26,
+          0.11538461538461539
+        ],
+        [
+          0.27,
+          0.1111111111111111
+        ],
+        [
+          0.28,
+          0.10714285714285714
+        ],
+        [
+          0.29,
+          0.13793103448275862
+        ],
+        [
+          0.3,
+          0.13333333333333333
+        ],
+        [
+          0.31,
+          0.16129032258064516
+        ],
+        [
+          0.32,
+          0.15625
+        ],
+        [
+          0.33,
+          0.18181818181818182
+        ],
+        [
+          0.34,
+          0.17647058823529413
+        ],
+        [
+          0.35,
+          0.17142857142857143
+        ],
+        [
+          0.36,
+          0.19444444444444445
+        ],
+        [
+          0.37,
+          0.1891891891891892
+        ],
+        [
+          0.38,
+          0.18421052631578946
+        ],
+        [
+          0.39,
+          0.20512820512820512
+        ],
+        [
+          0.4,
+          0.2
+        ],
+        [
+          0.41,
+          0.1951219512195122
+        ],
+        [
+          0.42,
+          0.21428571428571427
+        ],
+        [
+          0.43,
+          0.20930232558139536
+        ],
+        [
+          0.44,
+          0.22727272727272727
+        ],
+        [
+          0.45,
+          0.24444444444444444
+        ],
+        [
+          0.46,
+          0.2391304347826087
+        ],
+        [
+          0.47,
+          0.23404255319148937
+        ],
+        [
+          0.48,
+          0.22916666666666666
+        ],
+        [
+          0.49,
+          0.24489795918367346
+        ],
+        [
+          0.5,
+          0.26
+        ],
+        [
+          0.51,
+          0.27450980392156865
+        ],
+        [
+          0.52,
+          0.2692307692307692
+        ],
+        [
+          0.53,
+          0.2641509433962264
+        ],
+        [
+          0.54,
+          0.2777777777777778
+        ],
+        [
+          0.55,
+          0.2727272727272727
+        ],
+        [
+          0.56,
+          0.26785714285714285
+        ],
+        [
+          0.57,
+          0.2631578947368421
+        ],
+        [
+          0.58,
+          0.27586206896551724
+        ],
+        [
+          0.59,
+          0.2711864406779661
+        ],
+        [
+          0.6,
+          0.2833333333333333
+        ],
+        [
+          0.61,
+          0.29508196721311475
+        ],
+        [
+          0.62,
+          0.2903225806451613
+        ],
+        [
+          0.63,
+          0.2857142857142857
+        ],
+        [
+          0.64,
+          0.28125
+        ],
+        [
+          0.65,
+          0.27692307692307694
+        ],
+        [
+          0.66,
+          0.2727272727272727
+        ],
+        [
+          0.67,
+          0.2835820895522388
+        ],
+        [
+          0.68,
+          0.29411764705882354
+        ],
+        [
+          0.69,
+          0.30434782608695654
+        ],
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.71,
+          0.30985915492957744
+        ],
+        [
+          0.72,
+          0.3055555555555556
+        ],
+        [
+          0.73,
+          0.3013698630136986
+        ],
+        [
+          0.74,
+          0.2972972972972973
+        ],
+        [
+          0.75,
+          0.29333333333333333
+        ],
+        [
+          0.76,
+          0.2894736842105263
+        ],
+        [
+          0.77,
+          0.2987012987012987
+        ],
+        [
+          0.78,
+          0.2948717948717949
+        ],
+        [
+          0.79,
+          0.2911392405063291
+        ],
+        [
+          0.8,
+          0.2875
+        ],
+        [
+          0.81,
+          0.2839506172839506
+        ],
+        [
+          0.82,
+          0.2926829268292683
+        ],
+        [
+          0.83,
+          0.2891566265060241
+        ],
+        [
+          0.84,
+          0.2976190476190476
+        ],
+        [
+          0.85,
+          0.29411764705882354
+        ],
+        [
+          0.86,
+          0.3023255813953488
+        ],
+        [
+          0.87,
+          0.3103448275862069
+        ],
+        [
+          0.88,
+          0.3181818181818182
+        ],
+        [
+          0.89,
+          0.3258426966292135
+        ],
+        [
+          0.9,
+          0.3333333333333333
+        ],
+        [
+          0.91,
+          0.34065934065934067
+        ],
+        [
+          0.92,
+          0.34782608695652173
+        ],
+        [
+          0.93,
+          0.3548387096774194
+        ],
+        [
+          0.94,
+          0.35106382978723405
+        ],
+        [
+          0.95,
+          0.3473684210526316
+        ],
+        [
+          0.96,
+          0.34375
+        ],
+        [
+          0.97,
+          0.35051546391752575
+        ],
+        [
+          0.98,
+          0.35714285714285715
+        ],
+        [
+          0.99,
+          0.35353535353535354
+        ],
+        [
+          1.0,
+          0.35
+        ]
+      ]
+    },
+    {
+      "run": "efficientnet_v2_s_seed43",
+      "points": [
+        [
+          0.01,
+          0.0
+        ],
+        [
+          0.02,
+          0.0
+        ],
+        [
+          0.03,
+          0.0
+        ],
+        [
+          0.04,
+          0.0
+        ],
+        [
+          0.05,
+          0.0
+        ],
+        [
+          0.06,
+          0.0
+        ],
+        [
+          0.07,
+          0.0
+        ],
+        [
+          0.08,
+          0.0
+        ],
+        [
+          0.09,
+          0.0
+        ],
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.11,
+          0.0
+        ],
+        [
+          0.12,
+          0.0
+        ],
+        [
+          0.13,
+          0.07692307692307693
+        ],
+        [
+          0.14,
+          0.14285714285714285
+        ],
+        [
+          0.15,
+          0.13333333333333333
+        ],
+        [
+          0.16,
+          0.125
+        ],
+        [
+          0.17,
+          0.11764705882352941
+        ],
+        [
+          0.18,
+          0.1111111111111111
+        ],
+        [
+          0.19,
+          0.15789473684210525
+        ],
+        [
+          0.2,
+          0.15
+        ],
+        [
+          0.21,
+          0.14285714285714285
+        ],
+        [
+          0.22,
+          0.18181818181818182
+        ],
+        [
+          0.23,
+          0.17391304347826086
+        ],
+        [
+          0.24,
+          0.16666666666666666
+        ],
+        [
+          0.25,
+          0.16
+        ],
+        [
+          0.26,
+          0.15384615384615385
+        ],
+        [
+          0.27,
+          0.18518518518518517
+        ],
+        [
+          0.28,
+          0.21428571428571427
+        ],
+        [
+          0.29,
+          0.20689655172413793
+        ],
+        [
+          0.3,
+          0.2
+        ],
+        [
+          0.31,
+          0.1935483870967742
+        ],
+        [
+          0.32,
+          0.1875
+        ],
+        [
+          0.33,
+          0.18181818181818182
+        ],
+        [
+          0.34,
+          0.17647058823529413
+        ],
+        [
+          0.35,
+          0.17142857142857143
+        ],
+        [
+          0.36,
+          0.19444444444444445
+        ],
+        [
+          0.37,
+          0.21621621621621623
+        ],
+        [
+          0.38,
+          0.23684210526315788
+        ],
+        [
+          0.39,
+          0.2564102564102564
+        ],
+        [
+          0.4,
+          0.275
+        ],
+        [
+          0.41,
+          0.2926829268292683
+        ],
+        [
+          0.42,
+          0.2857142857142857
+        ],
+        [
+          0.43,
+          0.3023255813953488
+        ],
+        [
+          0.44,
+          0.3181818181818182
+        ],
+        [
+          0.45,
+          0.3111111111111111
+        ],
+        [
+          0.46,
+          0.32608695652173914
+        ],
+        [
+          0.47,
+          0.3191489361702128
+        ],
+        [
+          0.48,
+          0.3333333333333333
+        ],
+        [
+          0.49,
+          0.32653061224489793
+        ],
+        [
+          0.5,
+          0.34
+        ],
+        [
+          0.51,
+          0.3333333333333333
+        ],
+        [
+          0.52,
+          0.34615384615384615
+        ],
+        [
+          0.53,
+          0.33962264150943394
+        ],
+        [
+          0.54,
+          0.3333333333333333
+        ],
+        [
+          0.55,
+          0.34545454545454546
+        ],
+        [
+          0.56,
+          0.3392857142857143
+        ],
+        [
+          0.57,
+          0.3333333333333333
+        ],
+        [
+          0.58,
+          0.3275862068965517
+        ],
+        [
+          0.59,
+          0.3389830508474576
+        ],
+        [
+          0.6,
+          0.3333333333333333
+        ],
+        [
+          0.61,
+          0.3442622950819672
+        ],
+        [
+          0.62,
+          0.3387096774193548
+        ],
+        [
+          0.63,
+          0.3333333333333333
+        ],
+        [
+          0.64,
+          0.328125
+        ],
+        [
+          0.65,
+          0.3230769230769231
+        ],
+        [
+          0.66,
+          0.3333333333333333
+        ],
+        [
+          0.67,
+          0.34328358208955223
+        ],
+        [
+          0.68,
+          0.35294117647058826
+        ],
+        [
+          0.69,
+          0.36231884057971014
+        ],
+        [
+          0.7,
+          0.35714285714285715
+        ],
+        [
+          0.71,
+          0.36619718309859156
+        ],
+        [
+          0.72,
+          0.375
+        ],
+        [
+          0.73,
+          0.3835616438356164
+        ],
+        [
+          0.74,
+          0.3783783783783784
+        ],
+        [
+          0.75,
+          0.38666666666666666
+        ],
+        [
+          0.76,
+          0.39473684210526316
+        ],
+        [
+          0.77,
+          0.4025974025974026
+        ],
+        [
+          0.78,
+          0.41025641025641024
+        ],
+        [
+          0.79,
+          0.4177215189873418
+        ],
+        [
+          0.8,
+          0.425
+        ],
+        [
+          0.81,
+          0.41975308641975306
+        ],
+        [
+          0.82,
+          0.4268292682926829
+        ],
+        [
+          0.83,
+          0.43373493975903615
+        ],
+        [
+          0.84,
+          0.42857142857142855
+        ],
+        [
+          0.85,
+          0.4235294117647059
+        ],
+        [
+          0.86,
+          0.4186046511627907
+        ],
+        [
+          0.87,
+          0.41379310344827586
+        ],
+        [
+          0.88,
+          0.42045454545454547
+        ],
+        [
+          0.89,
+          0.42696629213483145
+        ],
+        [
+          0.9,
+          0.43333333333333335
+        ],
+        [
+          0.91,
+          0.43956043956043955
+        ],
+        [
+          0.92,
+          0.44565217391304346
+        ],
+        [
+          0.93,
+          0.45161290322580644
+        ],
+        [
+          0.94,
+          0.44680851063829785
+        ],
+        [
+          0.95,
+          0.45263157894736844
+        ],
+        [
+          0.96,
+          0.4583333333333333
+        ],
+        [
+          0.97,
+          0.4536082474226804
+        ],
+        [
+          0.98,
+          0.45918367346938777
+        ],
+        [
+          0.99,
+          0.46464646464646464
+        ],
+        [
+          1.0,
+          0.47
+        ]
+      ]
+    },
+    {
+      "run": "efficientnet_v2_s_seed44",
+      "points": [
+        [
+          0.01,
+          0.0
+        ],
+        [
+          0.02,
+          0.0
+        ],
+        [
+          0.03,
+          0.0
+        ],
+        [
+          0.04,
+          0.0
+        ],
+        [
+          0.05,
+          0.0
+        ],
+        [
+          0.06,
+          0.0
+        ],
+        [
+          0.07,
+          0.0
+        ],
+        [
+          0.08,
+          0.0
+        ],
+        [
+          0.09,
+          0.0
+        ],
+        [
+          0.1,
+          0.0
+        ],
+        [
+          0.11,
+          0.0
+        ],
+        [
+          0.12,
+          0.0
+        ],
+        [
+          0.13,
+          0.0
+        ],
+        [
+          0.14,
+          0.0
+        ],
+        [
+          0.15,
+          0.0
+        ],
+        [
+          0.16,
+          0.0
+        ],
+        [
+          0.17,
+          0.0
+        ],
+        [
+          0.18,
+          0.0
+        ],
+        [
+          0.19,
+          0.0
+        ],
+        [
+          0.2,
+          0.05
+        ],
+        [
+          0.21,
+          0.09523809523809523
+        ],
+        [
+          0.22,
+          0.09090909090909091
+        ],
+        [
+          0.23,
+          0.08695652173913043
+        ],
+        [
+          0.24,
+          0.08333333333333333
+        ],
+        [
+          0.25,
+          0.08
+        ],
+        [
+          0.26,
+          0.07692307692307693
+        ],
+        [
+          0.27,
+          0.07407407407407407
+        ],
+        [
+          0.28,
+          0.07142857142857142
+        ],
+        [
+          0.29,
+          0.06896551724137931
+        ],
+        [
+          0.3,
+          0.06666666666666667
+        ],
+        [
+          0.31,
+          0.06451612903225806
+        ],
+        [
+          0.32,
+          0.0625
+        ],
+        [
+          0.33,
+          0.06060606060606061
+        ],
+        [
+          0.34,
+          0.058823529411764705
+        ],
+        [
+          0.35,
+          0.05714285714285714
+        ],
+        [
+          0.36,
+          0.08333333333333333
+        ],
+        [
+          0.37,
+          0.08108108108108109
+        ],
+        [
+          0.38,
+          0.07894736842105263
+        ],
+        [
+          0.39,
+          0.07692307692307693
+        ],
+        [
+          0.4,
+          0.075
+        ],
+        [
+          0.41,
+          0.07317073170731707
+        ],
+        [
+          0.42,
+          0.07142857142857142
+        ],
+        [
+          0.43,
+          0.06976744186046512
+        ],
+        [
+          0.44,
+          0.06818181818181818
+        ],
+        [
+          0.45,
+          0.06666666666666667
+        ],
+        [
+          0.46,
+          0.06521739130434782
+        ],
+        [
+          0.47,
+          0.06382978723404255
+        ],
+        [
+          0.48,
+          0.0625
+        ],
+        [
+          0.49,
+          0.061224489795918366
+        ],
+        [
+          0.5,
+          0.08
+        ],
+        [
+          0.51,
+          0.09803921568627451
+        ],
+        [
+          0.52,
+          0.11538461538461539
+        ],
+        [
+          0.53,
+          0.11320754716981132
+        ],
+        [
+          0.54,
+          0.12962962962962962
+        ],
+        [
+          0.55,
+          0.12727272727272726
+        ],
+        [
+          0.56,
+          0.14285714285714285
+        ],
+        [
+          0.57,
+          0.14035087719298245
+        ],
+        [
+          0.58,
+          0.13793103448275862
+        ],
+        [
+          0.59,
+          0.15254237288135594
+        ],
+        [
+          0.6,
+          0.16666666666666666
+        ],
+        [
+          0.61,
+          0.18032786885245902
+        ],
+        [
+          0.62,
+          0.1935483870967742
+        ],
+        [
+          0.63,
+          0.19047619047619047
+        ],
+        [
+          0.64,
+          0.203125
+        ],
+        [
+          0.65,
+          0.2153846153846154
+        ],
+        [
+          0.66,
+          0.21212121212121213
+        ],
+        [
+          0.67,
+          0.208955223880597
+        ],
+        [
+          0.68,
+          0.20588235294117646
+        ],
+        [
+          0.69,
+          0.2028985507246377
+        ],
+        [
+          0.7,
+          0.2
+        ],
+        [
+          0.71,
+          0.2112676056338028
+        ],
+        [
+          0.72,
+          0.20833333333333334
+        ],
+        [
+          0.73,
+          0.2054794520547945
+        ],
+        [
+          0.74,
+          0.21621621621621623
+        ],
+        [
+          0.75,
+          0.22666666666666666
+        ],
+        [
+          0.76,
+          0.23684210526315788
+        ],
+        [
+          0.77,
+          0.24675324675324675
+        ],
+        [
+          0.78,
+          0.2564102564102564
+        ],
+        [
+          0.79,
+          0.26582278481012656
+        ],
+        [
+          0.8,
+          0.2625
+        ],
+        [
+          0.81,
+          0.25925925925925924
+        ],
+        [
+          0.82,
+          0.25609756097560976
+        ],
+        [
+          0.83,
+          0.26506024096385544
+        ],
+        [
+          0.84,
+          0.2619047619047619
+        ],
+        [
+          0.85,
+          0.27058823529411763
+        ],
+        [
+          0.86,
+          0.26744186046511625
+        ],
+        [
+          0.87,
+          0.27586206896551724
+        ],
+        [
+          0.88,
+          0.2727272727272727
+        ],
+        [
+          0.89,
+          0.2808988764044944
+        ],
+        [
+          0.9,
+          0.28888888888888886
+        ],
+        [
+          0.91,
+          0.2967032967032967
+        ],
+        [
+          0.92,
+          0.30434782608695654
+        ],
+        [
+          0.93,
+          0.3118279569892473
+        ],
+        [
+          0.94,
+          0.3191489361702128
+        ],
+        [
+          0.95,
+          0.3263157894736842
+        ],
+        [
+          0.96,
+          0.3333333333333333
+        ],
+        [
+          0.97,
+          0.32989690721649484
+        ],
+        [
+          0.98,
+          0.336734693877551
+        ],
+        [
+          0.99,
+          0.3434343434343434
+        ],
+        [
+          1.0,
+          0.35
+        ]
+      ]
+    }
+  ],
+  "limitations": "Small fixed classes; seeds share images. Paired NLL image intervals fix temperature/model; calibration-policy intervals fix validation images/model. Neither combines all sources or estimates training-population uncertainty. Review CSV fields are unannotated. Score comparisons have no multiplicity-adjusted inference."
+}

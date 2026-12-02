@@ -1,0 +1,134 @@
+{
+  "split": "development",
+  "baseline": "efficientnet_v2_s",
+  "replicates": 1000,
+  "interpretation": "Class-stratified paired image bootstrap, fixed trained models and classes; no inference over training runs or class populations. Comparisons descriptive, no multiplicity adjustment. Development intervals also condition on checkpoint selection using the same validation set; no final winner is nominated.",
+  "comparisons": {
+    "convnext_tiny": {
+      "accuracy": {
+        "delta": 0.033333333333333326,
+        "ci95": [
+          -0.023333333333333317,
+          0.08674999999999997
+        ],
+        "valid_replicates": 1000
+      },
+      "macro_f1": {
+        "delta": 0.05365440198987781,
+        "ci95": [
+          -0.003594596560634162,
+          0.1097633917521409
+        ],
+        "valid_replicates": 1000
+      },
+      "coverage": {
+        "delta": 0.020000000000000018,
+        "ci95": [
+          -0.030000000000000027,
+          0.07333333333333336
+        ],
+        "valid_replicates": 1000
+      },
+      "accepted_error": {
+        "delta": -0.03742264282392005,
+        "ci95": [
+          -0.10257554234089954,
+          0.024454797410300544
+        ],
+        "valid_replicates": 1000
+      },
+      "unknown_acceptance": {
+        "delta": -0.006666666666666636,
+        "ci95": [
+          -0.1135,
+          0.08666666666666668
+        ],
+        "valid_replicates": 1000
+      }
+    },
+    "dinov2_vits14": {
+      "accuracy": {
+        "delta": 0.09333333333333331,
+        "ci95": [
+          0.02666666666666669,
+          0.15666666666666665
+        ],
+        "valid_replicates": 1000
+      },
+      "macro_f1": {
+        "delta": 0.10624121011842551,
+        "ci95": [
+          0.03832847219492967,
+          0.1725263203111084
+        ],
+        "valid_replicates": 1000
+      },
+      "coverage": {
+        "delta": 0.010000000000000009,
+        "ci95": [
+          -0.043333333333333335,
+          0.06999999999999999
+        ],
+        "valid_replicates": 1000
+      },
+      "accepted_error": {
+        "delta": -0.08785063789801313,
+        "ci95": [
+          -0.15209378881062086,
+          -0.02072582900426533
+        ],
+        "valid_replicates": 1000
+      },
+      "unknown_acceptance": {
+        "delta": 0.13333333333333333,
+        "ci95": [
+          0.04649999999999998,
+          0.21999999999999997
+        ],
+        "valid_replicates": 1000
+      }
+    },
+    "swin_t": {
+      "accuracy": {
+        "delta": 0.10666666666666665,
+        "ci95": [
+          0.05666666666666664,
+          0.15333333333333332
+        ],
+        "valid_replicates": 1000
+      },
+      "macro_f1": {
+        "delta": 0.11349424114686364,
+        "ci95": [
+          0.06051754271212851,
+          0.1649218216656444
+        ],
+        "valid_replicates": 1000
+      },
+      "coverage": {
+        "delta": 0.020000000000000018,
+        "ci95": [
+          -0.033333333333333326,
+          0.07333333333333332
+        ],
+        "valid_replicates": 1000
+      },
+      "accepted_error": {
+        "delta": -0.09107002387601977,
+        "ci95": [
+          -0.1448828469178886,
+          -0.03352198977892458
+        ],
+        "valid_replicates": 1000
+      },
+      "unknown_acceptance": {
+        "delta": -0.04666666666666669,
+        "ci95": [
+          -0.16666666666666666,
+          0.06666666666666665
+        ],
+        "valid_replicates": 1000
+      }
+    }
+  }
+}

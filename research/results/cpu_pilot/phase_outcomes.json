@@ -1,0 +1,167 @@
+{
+  "scope": "Within-run developmental head-to-fine-tuning trajectory, not a causal estimate of a single mechanism",
+  "runs": [
+    {
+      "experiment": "baseline",
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6218531457101252,
+      "final_finetune_validation_macro_f1": 0.4125777229306641,
+      "final_minus_head_macro_f1": -0.2092754227794611
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "efficientnet_v2_s",
+      "seed": 43,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.502255538579068,
+      "final_finetune_validation_macro_f1": 0.4554342444048326,
+      "final_minus_head_macro_f1": -0.04682129417423542
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "efficientnet_v2_s",
+      "seed": 44,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6575384607764471,
+      "final_finetune_validation_macro_f1": 0.42652803577571374,
+      "final_minus_head_macro_f1": -0.23101042500073332
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.5119961617330038,
+      "final_finetune_validation_macro_f1": 0.6497990073222272,
+      "final_minus_head_macro_f1": 0.1378028455892234
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "convnext_tiny",
+      "seed": 43,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.6229835107584468,
+      "final_finetune_validation_macro_f1": 0.6722829561219654,
+      "final_minus_head_macro_f1": 0.0492994453635186
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "convnext_tiny",
+      "seed": 44,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.5824167239018637,
+      "final_finetune_validation_macro_f1": 0.6205283875910811,
+      "final_minus_head_macro_f1": 0.03811166368921737
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "swin_t",
+      "seed": 42,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.6785814185814185,
+      "final_finetune_validation_macro_f1": 0.7020542505210696,
+      "final_minus_head_macro_f1": 0.023472831939651106
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "swin_t",
+      "seed": 43,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.532823030101568,
+      "final_finetune_validation_macro_f1": 0.6865557460442371,
+      "final_minus_head_macro_f1": 0.15373271594266913
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "swin_t",
+      "seed": 44,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.6774772887930782,
+      "final_finetune_validation_macro_f1": 0.7335198719409245,
+      "final_minus_head_macro_f1": 0.05604258314784627
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.7051140738060242,
+      "final_finetune_validation_macro_f1": 0.25452020202020204,
+      "final_minus_head_macro_f1": -0.45059387178582216
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "dinov2_vits14",
+      "seed": 43,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6450915960469736,
+      "final_finetune_validation_macro_f1": 0.4741701251292044,
+      "final_minus_head_macro_f1": -0.1709214709177692
+    },
+    {
+      "experiment": "baseline",
+      "architecture": "dinov2_vits14",
+      "seed": 44,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.7501651055679189,
+      "final_finetune_validation_macro_f1": 0.48927550185290125,
+      "final_minus_head_macro_f1": -0.2608896037150177
+    },
+    {
+      "experiment": "no_augmentation",
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6387783406823655,
+      "final_finetune_validation_macro_f1": 0.4121989593095952,
+      "final_minus_head_macro_f1": -0.22657938137277028
+    },
+    {
+      "experiment": "no_augmentation",
+      "architecture": "efficientnet_v2_s",
+      "seed": 43,
+      "selected_phase": "finetune",
+      "head_validation_macro_f1": 0.4800406112733107,
+      "final_finetune_validation_macro_f1": 0.5209569757727652,
+      "final_minus_head_macro_f1": 0.040916364499454516
+    },
+    {
+      "experiment": "no_augmentation",
+      "architecture": "efficientnet_v2_s",
+      "seed": 44,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6535038516694863,
+      "final_finetune_validation_macro_f1": 0.4681384532220445,
+      "final_minus_head_macro_f1": -0.18536539844744182
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.5867729529859022,
+      "final_finetune_validation_macro_f1": 0.41086343721637836,
+      "final_minus_head_macro_f1": -0.1759095157695238
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "architecture": "efficientnet_v2_s",
+      "seed": 43,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.502255538579068,
+      "final_finetune_validation_macro_f1": 0.4554342444048326,
+      "final_minus_head_macro_f1": -0.04682129417423542
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "architecture": "efficientnet_v2_s",
+      "seed": 44,
+      "selected_phase": "head",
+      "head_validation_macro_f1": 0.6584240079777837,
+      "final_finetune_validation_macro_f1": 0.4279955682432462,
+      "final_minus_head_macro_f1": -0.23042843973453747
+    }
+  ]
+}

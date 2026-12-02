@@ -1,0 +1,165 @@
+{
+  "scope": "Two most confident known mistakes and two most confident accepted unfamiliar images, per architecture, first seed only; post-prediction convenience review, no prevalence or causal inference",
+  "images": [
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "apple_pie/960233.jpg",
+      "source_class": "apple_pie",
+      "prediction": "ice_cream",
+      "confidence": 0.929682731628418,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "apple_pie/3192774.jpg",
+      "source_class": "apple_pie",
+      "prediction": "omelette",
+      "confidence": 0.6578383445739746,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "dumplings/1017628.jpg",
+      "source_class": "dumplings",
+      "prediction": "omelette",
+      "confidence": 0.7518335580825806,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "caprese_salad/103452.jpg",
+      "source_class": "caprese_salad",
+      "prediction": "pizza",
+      "confidence": 0.747902512550354,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "chicken_curry/775349.jpg",
+      "source_class": "chicken_curry",
+      "prediction": "caesar_salad",
+      "confidence": 0.7883937358856201,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "apple_pie/3192774.jpg",
+      "source_class": "apple_pie",
+      "prediction": "caesar_salad",
+      "confidence": 0.732312798500061,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "beignets/1002569.jpg",
+      "source_class": "beignets",
+      "prediction": "french_fries",
+      "confidence": 0.8975867629051208,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "dumplings/100251.jpg",
+      "source_class": "dumplings",
+      "prediction": "sushi",
+      "confidence": 0.8497068881988525,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "chicken_curry/775349.jpg",
+      "source_class": "chicken_curry",
+      "prediction": "caesar_salad",
+      "confidence": 0.8433366417884827,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "apple_pie/960233.jpg",
+      "source_class": "apple_pie",
+      "prediction": "ice_cream",
+      "confidence": 0.8393601179122925,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "beignets/1034417.jpg",
+      "source_class": "beignets",
+      "prediction": "ice_cream",
+      "confidence": 0.772620439529419,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "caprese_salad/1001946.jpg",
+      "source_class": "caprese_salad",
+      "prediction": "hamburger",
+      "confidence": 0.7669157385826111,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "spaghetti_bolognese/3711563.jpg",
+      "source_class": "spaghetti_bolognese",
+      "prediction": "ice_cream",
+      "confidence": 0.8026369214057922,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "sushi/2928608.jpg",
+      "source_class": "sushi",
+      "prediction": "pizza",
+      "confidence": 0.782575249671936,
+      "known": true,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "churros/1016791.jpg",
+      "source_class": "churros",
+      "prediction": "french_fries",
+      "confidence": 0.9044232368469238,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "churros/1062354.jpg",
+      "source_class": "churros",
+      "prediction": "french_fries",
+      "confidence": 0.9003552198410034,
+      "known": false,
+      "annotation_status": "pending visual inspection"
+    }
+  ]
+}

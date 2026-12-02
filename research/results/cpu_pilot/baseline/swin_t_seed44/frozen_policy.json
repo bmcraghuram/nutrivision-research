@@ -1,0 +1,39 @@
+{
+  "architecture": "swin_t",
+  "seed": 44,
+  "pretrained": true,
+  "checkpoint_sha256": "14a8e8a3ccdb2683a927a9ab37b7c2b069d7f6466f2fd0c3876ba4e66481b353",
+  "temperature": 0.37503509399782686,
+  "threshold": 0.3970799744129181,
+  "validation": {
+    "n_known": 100,
+    "n_unknown": 50,
+    "accuracy": 0.76,
+    "macro_f1": 0.7335198719409245,
+    "nll": 0.887289822101593,
+    "brier": 0.36825729735290325,
+    "ece": 0.15358188807964326,
+    "known_coverage": 0.84,
+    "accepted_known_error": 0.19047619047619047,
+    "unknown_acceptance": 0.7,
+    "ood_auroc": 0.6648
+  },
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "loss": 2.116399688720703,
+      "val_macro_f1": 0.6774772887930782,
+      "training_images": 100,
+      "optimization_steps": 13
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "loss": 1.6387227535247804,
+      "val_macro_f1": 0.7335198719409245,
+      "training_images": 100,
+      "optimization_steps": 13
+    }
+  ]
+}

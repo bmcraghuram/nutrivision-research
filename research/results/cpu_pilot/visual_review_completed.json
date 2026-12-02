@@ -1,0 +1,188 @@
+{
+  "scope": "Two most confident known mistakes and two most confident accepted unfamiliar images, per architecture, first seed only; post-prediction convenience review, no prevalence or causal inference",
+  "images": [
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "apple_pie/960233.jpg",
+      "source_class": "apple_pie",
+      "prediction": "ice_cream",
+      "confidence": 0.929682731628418,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Visible pie and a distinct scoop of ice cream on the same plate. EfficientNetV2-S and Swin selected ice_cream. Competing foods are visible; the primary Food-101 label is preserved."
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "apple_pie/3192774.jpg",
+      "source_class": "apple_pie",
+      "prediction": "omelette",
+      "confidence": 0.6578383445739746,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Individually wrapped golden wedge-shaped pastries/tarts. Primary dish identity is uncertain at this resolution; no relabeling is justified. EfficientNet and ConvNeXt gave different incorrect known-class suggestions."
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "dumplings/1017628.jpg",
+      "source_class": "dumplings",
+      "prediction": "omelette",
+      "confidence": 0.7518335580825806,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Steamed pleated dumplings/buns in a bamboo basket. Unfamiliar development class accepted as omelette."
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "sample_id": "caprese_salad/103452.jpg",
+      "source_class": "caprese_salad",
+      "prediction": "pizza",
+      "confidence": 0.747902512550354,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Visible tomato slices, pale cheese and greens. Accepted as pizza; shared-ingredient similarity is a hypothesis, not an attribution result."
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "chicken_curry/775349.jpg",
+      "source_class": "chicken_curry",
+      "prediction": "caesar_salad",
+      "confidence": 0.7883937358856201,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "White meat and green vegetables in an orange-colored sauce. ConvNeXt and Swin both selected caesar_salad. No causal feature explanation is established."
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "apple_pie/3192774.jpg",
+      "source_class": "apple_pie",
+      "prediction": "caesar_salad",
+      "confidence": 0.732312798500061,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Individually wrapped golden wedge-shaped pastries/tarts. Primary dish identity is uncertain at this resolution; no relabeling is justified. EfficientNet and ConvNeXt gave different incorrect known-class suggestions."
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "beignets/1002569.jpg",
+      "source_class": "beignets",
+      "prediction": "french_fries",
+      "confidence": 0.8975867629051208,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Powdered-sugar-covered fried pastries on a small plate. ConvNeXt accepted french_fries at high confidence; no obvious competing fry dish is visible."
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "sample_id": "dumplings/100251.jpg",
+      "source_class": "dumplings",
+      "prediction": "sushi",
+      "confidence": 0.8497068881988525,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Several colorful dumpling-like pieces in a bamboo basket. ConvNeXt accepted sushi. Context/shape explanations require separate testing."
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "chicken_curry/775349.jpg",
+      "source_class": "chicken_curry",
+      "prediction": "caesar_salad",
+      "confidence": 0.8433366417884827,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "White meat and green vegetables in an orange-colored sauce. ConvNeXt and Swin both selected caesar_salad. No causal feature explanation is established."
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "apple_pie/960233.jpg",
+      "source_class": "apple_pie",
+      "prediction": "ice_cream",
+      "confidence": 0.8393601179122925,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Visible pie and a distinct scoop of ice cream on the same plate. EfficientNetV2-S and Swin selected ice_cream. Competing foods are visible; the primary Food-101 label is preserved."
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "beignets/1034417.jpg",
+      "source_class": "beignets",
+      "prediction": "ice_cream",
+      "confidence": 0.772620439529419,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Powdered-sugar-covered brown pastry pieces. Swin accepted ice_cream; the image alone cannot establish the model mechanism."
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "sample_id": "caprese_salad/1001946.jpg",
+      "source_class": "caprese_salad",
+      "prediction": "hamburger",
+      "confidence": 0.7669157385826111,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Stacked tomato and pale cheese with greens, no clear bread bun visible. Accepted as hamburger. Stacked presentation is a possible visual-similarity hypothesis."
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "spaghetti_bolognese/3711563.jpg",
+      "source_class": "spaghetti_bolognese",
+      "prediction": "ice_cream",
+      "confidence": 0.8026369214057922,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "A pasta plate with red/brown sauce and grated pale topping. DINOv2 selected ice_cream. This visually clear-looking known-category failure is not explained by a separate visible ice-cream serving."
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "sushi/2928608.jpg",
+      "source_class": "sushi",
+      "prediction": "pizza",
+      "confidence": 0.782575249671936,
+      "known": true,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "A sushi platter with several pieces, rolls and accompaniments. DINOv2 selected pizza. Multiple pieces remain compatible with the original sushi category."
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "churros/1016791.jpg",
+      "source_class": "churros",
+      "prediction": "french_fries",
+      "confidence": 0.9044232368469238,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Long ridged golden fried pastries beside cups/beverages. DINOv2 accepted french_fries. Shape overlap is plausible but not demonstrated causally."
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "sample_id": "churros/1062354.jpg",
+      "source_class": "churros",
+      "prediction": "french_fries",
+      "confidence": 0.9003552198410034,
+      "known": false,
+      "annotation_status": "AI-assisted visual screening completed at contact-sheet resolution",
+      "visual_observation": "Long ridged golden fried pastries beside a chocolate-colored drink/dip. DINOv2 accepted french_fries. Preserve the unfamiliar-class designation."
+    }
+  ],
+  "source_scope_sha256": "d0379361d451f0334d8990d644514538c1e2708bbfa9b30f0da8caa4cbccc467",
+  "reviewer": "Codex AI-assisted visual screening; not independent human adjudication",
+  "unique_images_reviewed": 13,
+  "model_image_pairs_reviewed": 16,
+  "labels_and_predictions_visible": true,
+  "resolution": "Contact sheet thumbnails, at most 290x210 pixels each",
+  "limitations": "Post-outcome convenience sample of extremes; no prevalence estimate, causal attribution, blind annotation or label correction."
+}

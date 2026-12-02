@@ -1,0 +1,36 @@
+<workspace>\.research_deps\PIL\TiffImagePlugin.py:950: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+efficientnet_v2_s 42 {'phase': 'head', 'epoch': 1, 'loss': 2.2131693935394288, 'val_macro_f1': 0.6218531457101252, 'training_images': 100, 'optimization_steps': 13} seconds 20.07
+efficientnet_v2_s 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.205197057723999, 'val_macro_f1': 0.4125777229306641, 'training_images': 100, 'optimization_steps': 13} seconds 49.03
+efficientnet_v2_s 43 {'phase': 'head', 'epoch': 1, 'loss': 2.2091290092468263, 'val_macro_f1': 0.502255538579068, 'training_images': 100, 'optimization_steps': 13} seconds 20.2
+efficientnet_v2_s 43 {'phase': 'finetune', 'epoch': 1, 'loss': 2.2428468322753905, 'val_macro_f1': 0.4554342444048326, 'training_images': 100, 'optimization_steps': 13} seconds 49.1
+efficientnet_v2_s 44 {'phase': 'head', 'epoch': 1, 'loss': 2.141208276748657, 'val_macro_f1': 0.6575384607764471, 'training_images': 100, 'optimization_steps': 13} seconds 18.11
+efficientnet_v2_s 44 {'phase': 'finetune', 'epoch': 1, 'loss': 2.233446226119995, 'val_macro_f1': 0.42652803577571374, 'training_images': 100, 'optimization_steps': 13} seconds 48.66
+convnext_tiny 42 {'phase': 'head', 'epoch': 1, 'loss': 2.235209903717041, 'val_macro_f1': 0.5119961617330038, 'training_images': 100, 'optimization_steps': 13} seconds 21.38
+convnext_tiny 42 {'phase': 'finetune', 'epoch': 1, 'loss': 1.7379914283752442, 'val_macro_f1': 0.6497990073222272, 'training_images': 100, 'optimization_steps': 13} seconds 47.38
+convnext_tiny 43 {'phase': 'head', 'epoch': 1, 'loss': 2.175218896865845, 'val_macro_f1': 0.6229835107584468, 'training_images': 100, 'optimization_steps': 13} seconds 21.29
+convnext_tiny 43 {'phase': 'finetune', 'epoch': 1, 'loss': 1.691881022453308, 'val_macro_f1': 0.6722829561219654, 'training_images': 100, 'optimization_steps': 13} seconds 47.98
+convnext_tiny 44 {'phase': 'head', 'epoch': 1, 'loss': 2.1592437839508056, 'val_macro_f1': 0.5824167239018637, 'training_images': 100, 'optimization_steps': 13} seconds 20.6
+convnext_tiny 44 {'phase': 'finetune', 'epoch': 1, 'loss': 1.679652042388916, 'val_macro_f1': 0.6205283875910811, 'training_images': 100, 'optimization_steps': 13} seconds 46.07
+swin_t 42 {'phase': 'head', 'epoch': 1, 'loss': 2.1294791507720947, 'val_macro_f1': 0.6785814185814185, 'training_images': 100, 'optimization_steps': 13} seconds 24.97
+swin_t 42 {'phase': 'finetune', 'epoch': 1, 'loss': 1.6512383365631103, 'val_macro_f1': 0.7020542505210696, 'training_images': 100, 'optimization_steps': 13} seconds 52.62
+swin_t 43 {'phase': 'head', 'epoch': 1, 'loss': 2.244885263442993, 'val_macro_f1': 0.532823030101568, 'training_images': 100, 'optimization_steps': 13} seconds 25.98
+swin_t 43 {'phase': 'finetune', 'epoch': 1, 'loss': 1.7054269790649415, 'val_macro_f1': 0.6865557460442371, 'training_images': 100, 'optimization_steps': 13} seconds 55.18
+swin_t 44 {'phase': 'head', 'epoch': 1, 'loss': 2.116399688720703, 'val_macro_f1': 0.6774772887930782, 'training_images': 100, 'optimization_steps': 13} seconds 27.98
+swin_t 44 {'phase': 'finetune', 'epoch': 1, 'loss': 1.6387227535247804, 'val_macro_f1': 0.7335198719409245, 'training_images': 100, 'optimization_steps': 13} seconds 51.34
+Using cache found in <workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\dinov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+dinov2_vits14 42 {'phase': 'head', 'epoch': 1, 'loss': 2.1777568197250368, 'val_macro_f1': 0.7051140738060242, 'training_images': 100, 'optimization_steps': 13} seconds 25.74
+dinov2_vits14 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.6841658782958984, 'val_macro_f1': 0.25452020202020204, 'training_images': 100, 'optimization_steps': 13} seconds 51.23
+Using cache found in <workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+dinov2_vits14 43 {'phase': 'head', 'epoch': 1, 'loss': 2.4440166759490967, 'val_macro_f1': 0.6450915960469736, 'training_images': 100, 'optimization_steps': 13} seconds 24.66
+dinov2_vits14 43 {'phase': 'finetune', 'epoch': 1, 'loss': 1.9141348552703858, 'val_macro_f1': 0.4741701251292044, 'training_images': 100, 'optimization_steps': 13} seconds 49.38
+Using cache found in <workspace>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+dinov2_vits14 44 {'phase': 'head', 'epoch': 1, 'loss': 1.9520504426956178, 'val_macro_f1': 0.7501651055679189, 'training_images': 100, 'optimization_steps': 13} seconds 24.41
+dinov2_vits14 44 {'phase': 'finetune', 'epoch': 1, 'loss': 2.0905703997611997, 'val_macro_f1': 0.48927550185290125, 'training_images': 100, 'optimization_steps': 13} seconds 50.78
+Development only; no final test or deployment selection.

@@ -10,6 +10,7 @@ import numpy as np
 from .core import read_image
 from .evaluate_predictions import metrics
 from .inference import ModelService
+from .torch_inference import model_service as build_model_service
 from .policy import sha256, resolve_policy
 
 
@@ -138,7 +139,7 @@ def evaluate(run, manifest, output, policy=None, split='test', data_root=None, r
     run, manifest, output = Path(run).resolve(), Path(manifest).resolve(), Path(output).resolve()
     if output.exists():
         raise ValueError('Use a new evaluation directory; existing evaluations are preserved.')
-    service = service or ModelService(run, policy)
+    service = service or build_model_service(run, policy)
     service.load()
     if not service.status()['ready']:
         raise RuntimeError(service.status()['detail'])
@@ -173,7 +174,13 @@ def evaluate(run, manifest, output, policy=None, split='test', data_root=None, r
                            **dict(zip(['prob_' + c for c in frozen.classes], p))})
             if progress and (i % 25 == 0 or i == len(source)):
                 print(f'Evaluated {i}/{len(source)}', flush=True)
-        if sha256(manifest) != manifest_hash or resolve_policy(run, policy).digest != frozen.digest:
+        if (run / 'deployment.json').is_file():
+            current_digest = sha256(run / 'deployment.json')
+            if sha256(run / 'model.pt') != frozen.model_sha256:
+                raise ValueError('PyTorch checkpoint changed during evaluation.')
+        else:
+            current_digest = resolve_policy(run, policy).digest
+        if sha256(manifest) != manifest_hash or current_digest != frozen.digest:
             raise ValueError('Manifest/model/calibration/policy changed during evaluation.')
         if any(sha256(row['absolute_path']) != row['sha256'] for row in source):
             raise ValueError('Image bytes changed during evaluation.')

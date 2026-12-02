@@ -1,0 +1,437 @@
+{
+  "scope": "Locally retained artifacts, not distributed binaries; hashes identify exact evidence",
+  "artifacts": [
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed42/model.pt",
+      "bytes": 81650423,
+      "sha256": "d3b0cddc1b0b45fe8e0b8ee4e9d996b0276d73dba348114b3f972891fb5745d0"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed42/last.pt",
+      "bytes": 243561083,
+      "sha256": "74076108255dd5768a7a3789b21055bbe69fe966fb2782b6f504ed2255650c76"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11408,
+      "sha256": "3837fa637f07a3539b347ad6ec951ce67a76b0dc5b4db97b2ecf68ee1dae3216"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16118,
+      "sha256": "620e9993833fe5e0f5eecd8ef1b7765b9dfa10fed318dcda9a20abe690fcb873"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed43/model.pt",
+      "bytes": 81650423,
+      "sha256": "40dc5ea770e5e70a1edf0bab36ec01abe2d09b4a2ccdd09ec74857181d58cb8e"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed43/last.pt",
+      "bytes": 243561019,
+      "sha256": "bb7dc58c009cfe3c8bd38098d52dc1c7a3a78203f56675102c88c9cca7b6ad20"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11410,
+      "sha256": "7b94957b0c60873b425ad158ccee3d8f10178721276b8d50f6872914559820fa"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16119,
+      "sha256": "1eb57f5fa2c8890cd42da9ff177f06215cbcadb2c1e01921148020cae32ec364"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed44/model.pt",
+      "bytes": 81650423,
+      "sha256": "aa9a4e15dc16ce09c9c2cfd97fd856eec87587c9d61c9802bd3c6ef6bd438883"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed44/last.pt",
+      "bytes": 243561019,
+      "sha256": "70412ba62796583e842199e126216bb3f03b790fc360bb80ca2ea591194cbf8d"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11434,
+      "sha256": "423e8375e311a9dc448740593829be0342c778e5a66297cee48a900ef08e6ca2"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16155,
+      "sha256": "bb2082ae0bd5ff01450cd45a36e7fb147b99abdb2f84ca14d69ece217f6a933f"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed42/model.pt",
+      "bytes": 111375567,
+      "sha256": "15f31acde428d61663783548f1a0bf28782bfed155b8a16ab15ce16164266cf4"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed42/last.pt",
+      "bytes": 334164363,
+      "sha256": "68854103ec9a5671b8f785ec7b3e376f3c50a5d496609523ab8200c0fdc1a405"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed42/calibration_predictions.npz",
+      "bytes": 11429,
+      "sha256": "e017a9dc5e5ce080e6583620c47d2c38fe4ff8c7357d488cfad4298be9d4323a"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed42/development_predictions.npz",
+      "bytes": 16132,
+      "sha256": "ced7b476cbc22e22d471e1749df6ea6b029619d91e70c744c4d4e95117c78672"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed43/model.pt",
+      "bytes": 111375567,
+      "sha256": "409e63b330b6aa4e19980dd1a200d82f817681469baf3eb08be7661bebb481f7"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed43/last.pt",
+      "bytes": 334164299,
+      "sha256": "d8e0917588b3ab39a2e2442d76cc9cba6c75c94bb8ebf06aa755a244409a8176"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed43/calibration_predictions.npz",
+      "bytes": 11432,
+      "sha256": "cd4bd0b212272efba085de09e4707074fe25508c03e2be841ded5cd380312bdc"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed43/development_predictions.npz",
+      "bytes": 16164,
+      "sha256": "fe682a7dec176c3515ac9c5af90531ee7ccf7ef5bf75d093e328ad881018021f"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed44/model.pt",
+      "bytes": 111375567,
+      "sha256": "c97b370ff88e3ea9d2a99ae97f9d600a94aa7b78b7ce1ed30438f4ad23e6a773"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed44/last.pt",
+      "bytes": 334164299,
+      "sha256": "9a3b17b32fbc60266a9067cfbd6d2853ec1037db94c9a0ea1c4c90a843bee61b"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed44/calibration_predictions.npz",
+      "bytes": 11441,
+      "sha256": "05da5423ad2b8e4a92c2c8a8d805f8cc0ea9ef4c8faf793b4d294b67879f191e"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/convnext_tiny_seed44/development_predictions.npz",
+      "bytes": 16156,
+      "sha256": "cdcff31baac33191dcdbc05c705d9b22af61c2f573cd5eac7cb2089dddcbc5d3"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed42/model.pt",
+      "bytes": 110402188,
+      "sha256": "af6c9d7a13c98b5ccb146488f6efd5f4b34fc36a77626618150c16977497bf24"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed42/last.pt",
+      "bytes": 330776123,
+      "sha256": "00acfe793b10dc2d434f0db3fc7aaa14f7f660bc890432815e9be68c1e29f037"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed42/calibration_predictions.npz",
+      "bytes": 11435,
+      "sha256": "e10155cb2015afcf445552ebfe1d34610511f368d5b6f29dc10f71288edf470a"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed42/development_predictions.npz",
+      "bytes": 16168,
+      "sha256": "fa1de4dfa9bb1bb9674911a721c1a6366d26e4f3776e418fc4772d99d86f89f8"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed43/model.pt",
+      "bytes": 110402188,
+      "sha256": "4a10474603062d4eff49e2a1b71de02d8e119b7989b632a19fa97293eb907e05"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed43/last.pt",
+      "bytes": 330776123,
+      "sha256": "8a5e21c4e3248628fd500438394e70fac941c71ce0404104d3bb74bd299ccff2"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed43/calibration_predictions.npz",
+      "bytes": 11426,
+      "sha256": "3cb1215b95b04a89f6ebbf9a7f4d49382b475dc76dc060a2692fa52ef9205305"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed43/development_predictions.npz",
+      "bytes": 16129,
+      "sha256": "589b09fffd89510656097aaa553bd04df1dad25adcebaf642211e9a3f64e3ba0"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed44/model.pt",
+      "bytes": 110402188,
+      "sha256": "14a8e8a3ccdb2683a927a9ab37b7c2b069d7f6466f2fd0c3876ba4e66481b353"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed44/last.pt",
+      "bytes": 330776123,
+      "sha256": "7f93467a51c0d251df74e99cd1d60cb815cc124833f773fc8120f032639104b1"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed44/calibration_predictions.npz",
+      "bytes": 11425,
+      "sha256": "44c82916935ed1426db6ca324a3d8e79b41df783c217ba31e3dbf91c73e61bf1"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/swin_t_seed44/development_predictions.npz",
+      "bytes": 16156,
+      "sha256": "f43fcd5ca0118ac012c8778a605e38eb470bdaaa1f0005a6396ea8b74e9945d2"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed42/model.pt",
+      "bytes": 88303508,
+      "sha256": "5dbd8daacacebd006a3614c1af391fc9d3346494f58fd1c5d217d2cceaddcadc"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed42/last.pt",
+      "bytes": 264944825,
+      "sha256": "77ea96da9dc1436b73d74e948baaf0f6a08b4d92f5555c9f225ef6c2ca0660d7"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed42/calibration_predictions.npz",
+      "bytes": 11426,
+      "sha256": "f4cc91f651f43d9c271ebcfbcdfe22cea6f058838adc40fedecb0343c94bee58"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed42/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "0f5f0726ff1592dcac577567fc82d4290dd8450e6d4c3080cd04f96d3a8005a6"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed43/model.pt",
+      "bytes": 88303508,
+      "sha256": "fe90245daa83296fb2765a7ef02fa4abe1343de86deba42ffa627ac1ac7e8309"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed43/last.pt",
+      "bytes": 264944825,
+      "sha256": "bca45727f13ffc870958e02224326c503ce2ae08d0588c505dfb4d6b9143df02"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed43/calibration_predictions.npz",
+      "bytes": 11434,
+      "sha256": "00c978a1c678fb26fb7f5df988a34d41da74bea2f71b49495acd29df9e6e2639"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed43/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "d2d1bd76ae5cb47de9cf660c43b6f5bff57a6e9462e06f6b961ad73aba24889d"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed44/model.pt",
+      "bytes": 88303508,
+      "sha256": "b31bc4e648b3c9a253709b1ce632f39899ed5f36f51bf1643505f1293ae13e0f"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed44/last.pt",
+      "bytes": 264944825,
+      "sha256": "3d055c486288157893e67d6442a63275f7b4b66b78ca6fac4676db3d97efb8b5"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed44/calibration_predictions.npz",
+      "bytes": 11440,
+      "sha256": "cdc774a3eecadfd6c4d6c7f04b241df0cb5c0bf7254bf269cadf07eaffa6d076"
+    },
+    {
+      "experiment": "baseline",
+      "path": "runs/cpu_pilot_v1/dinov2_vits14_seed44/development_predictions.npz",
+      "bytes": 16163,
+      "sha256": "b85859bde5201f5ca71c5a3d9cca023c6e390363a9001821fcdd1d6fedb41d8e"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed42/model.pt",
+      "bytes": 81650423,
+      "sha256": "f02f2cf2e4e57328cfa3c9e3abc2f6dbe507c28aa8370027cbd724bcd2df6309"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed42/last.pt",
+      "bytes": 243561083,
+      "sha256": "5bfced48d39975d5ebd686a0264e51fa809bdc2ad4a51ac20f49d2d274bb8912"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11404,
+      "sha256": "90796a6961d250d336eb21c4d002667cd6c2e4648f031279cbae53fe5ddc5482"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16120,
+      "sha256": "440bb65de715d960bd0b4ff2f02967331e0ca2363af967f9bd40b5150459dc5b"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed43/model.pt",
+      "bytes": 81650423,
+      "sha256": "cfe09f6094b11b5c586c35d9f52d1a20fc4e6e93d4bbb947a8a401802805d9e1"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed43/last.pt",
+      "bytes": 243561019,
+      "sha256": "231849367a3e9b6823bbf73506e0f8af4938ec86e44255aac4668e6dac5858da"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11418,
+      "sha256": "a06185dd4180ea3d9f03a96d73c222150b21b404ea4dff2cba32b16bb77a191f"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16136,
+      "sha256": "b6d02d0ad9fcf1c628dc1113c3ee7f7c474690e674cfd6a2cebe2e8722ca45ca"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed44/model.pt",
+      "bytes": 81650423,
+      "sha256": "08b3d57911225677f6972400f875cd96e0d42aeacaab13427297558652a43a06"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed44/last.pt",
+      "bytes": 243561019,
+      "sha256": "248fbe21074423a8a05b762337576bf13311c6baebc8d8cb6a80adb0ef6a4f12"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11432,
+      "sha256": "d227c00659e83e471b54d4aa48b91bcd9e3045565c192d54b97f8a592df2ed2e"
+    },
+    {
+      "experiment": "no_augmentation",
+      "path": "runs/cpu_pilot_noaug_v1/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16161,
+      "sha256": "bb399e39e3a6e922e4bb9c7abe507a345e8c874bd2a00ad5b89bc7e93e395f34"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed42/model.pt",
+      "bytes": 81650423,
+      "sha256": "9ed9e0226f6cde6ffbde6daedf7cdd63afb6be8691ba8f8f932c535e2f52f823"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed42/last.pt",
+      "bytes": 243561083,
+      "sha256": "df0b4e62b8c93a867697636dc29119f67b47b1fa33c062ef14c7bc0c5b38a42a"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed42/calibration_predictions.npz",
+      "bytes": 11408,
+      "sha256": "a0ce54c36cb5e2dc493aea333e0229170b015309b4e1e6af6c9e7d7ac8030d18"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed42/development_predictions.npz",
+      "bytes": 16117,
+      "sha256": "fed47d2d2beebf5b8a5de6b57529d392f9694fada19caa4f379fd765f451fa8d"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed43/model.pt",
+      "bytes": 81650423,
+      "sha256": "5c881817e7834ca8ece9c4011a39dc7f48d60a88d6407d7faa0fe15ad1d261a0"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed43/last.pt",
+      "bytes": 243561019,
+      "sha256": "836c6a5bea1816e8a48e092ff31bd7cdf037239829fef0f1e16489aa901eb35f"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed43/calibration_predictions.npz",
+      "bytes": 11414,
+      "sha256": "9cf42511c80655417693497a32a5eb1db096a5978428dce539d830f759b52df9"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed43/development_predictions.npz",
+      "bytes": 16129,
+      "sha256": "8de144fca7c962d705577742895da77abd86e11fa066a51a87d7b2b8f8f19e1b"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed44/model.pt",
+      "bytes": 81650423,
+      "sha256": "895e03d6ca299d9d353b4b7da3a835c075078ae0e4df11e97699faddbfd6a1bb"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed44/last.pt",
+      "bytes": 243561019,
+      "sha256": "ecbadb03726a5e56d28b78838484fcd0db147634ea7cd6f1f3f8c524df4218d1"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed44/calibration_predictions.npz",
+      "bytes": 11436,
+      "sha256": "2f0762a0bdd4d3b30664cba52157428cd34040d4208566a2330a5876a24ea4d0"
+    },
+    {
+      "experiment": "zero_label_smoothing",
+      "path": "runs/cpu_pilot_nols_v1/efficientnet_v2_s_seed44/development_predictions.npz",
+      "bytes": 16160,
+      "sha256": "d4ef01fc973d0ad84a0feec85083fe7b16d0ed9dfd7a9594cca951a0b546db13"
+    }
+  ]
+}

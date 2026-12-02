@@ -1,0 +1,39 @@
+{
+  "architecture": "efficientnet_v2_s",
+  "seed": 43,
+  "pretrained": true,
+  "checkpoint_sha256": "5c881817e7834ca8ece9c4011a39dc7f48d60a88d6407d7faa0fe15ad1d261a0",
+  "temperature": 0.250479941046459,
+  "threshold": 0.327862948179245,
+  "validation": {
+    "n_known": 100,
+    "n_unknown": 50,
+    "accuracy": 0.59,
+    "macro_f1": 0.502255538579068,
+    "nll": 1.2822237014770508,
+    "brier": 0.5308562147882936,
+    "ece": 0.08188760131597521,
+    "known_coverage": 0.8,
+    "accepted_known_error": 0.325,
+    "unknown_acceptance": 0.52,
+    "ood_auroc": 0.7534000000000001
+  },
+  "history": [
+    {
+      "phase": "head",
+      "epoch": 1,
+      "loss": 2.195792007446289,
+      "val_macro_f1": 0.502255538579068,
+      "training_images": 100,
+      "optimization_steps": 13
+    },
+    {
+      "phase": "finetune",
+      "epoch": 1,
+      "loss": 2.2318758392333984,
+      "val_macro_f1": 0.4554342444048326,
+      "training_images": 100,
+      "optimization_steps": 13
+    }
+  ]
+}

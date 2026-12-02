@@ -1,0 +1,42 @@
+{
+  "acquisition": {
+    "url": "https://data.vision.ee.ethz.ch/cvl/food-101.tar.gz",
+    "bytes": 4996278331,
+    "md5": "85eeb15f3717b99a5da872d97d918f87",
+    "sha256": "d97d15e438b7f4498f96086a4f7e2fa42a32f2712e87d3295441b2b6314053a4",
+    "status": "archive_verified"
+  },
+  "decoded_images": 101000,
+  "classes": 101,
+  "cross_split_exact_duplicates": [
+    [
+      "churros/2547960",
+      "churros/2617186"
+    ],
+    [
+      "paella/2199941",
+      "paella/2199939"
+    ]
+  ],
+  "retained_development_counts": {
+    "baseline": {
+      "train": 100,
+      "valid": 100,
+      "calibration": 100,
+      "ood_dev": 50
+    },
+    "no_augmentation": {
+      "train": 100,
+      "valid": 100,
+      "calibration": 100,
+      "ood_dev": 50
+    },
+    "zero_label_smoothing": {
+      "train": 100,
+      "valid": 100,
+      "calibration": 100,
+      "ood_dev": 50
+    }
+  },
+  "limitations": "Canonical RGB and dHash recorded. Capture groups, label noise and pretraining overlap remain unaudited."
+}

@@ -11,7 +11,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
 from .core import MAX_BYTES, read_image
-from .inference import ModelService
+from .torch_inference import model_service as build_model_service
 from .barcode import decode_barcodes
 import json
 import re
@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 
 def create_app(service=None, database=None):
-    model_service = service or ModelService(os.getenv('NUTRIVISION_RUN', 'runs/historical_seed42'), os.getenv('NUTRIVISION_POLICY'))
+    model_service = service or build_model_service(os.getenv('NUTRIVISION_RUN', 'runs/historical_seed42'), os.getenv('NUTRIVISION_POLICY'))
     store = HistoryStore(database or os.getenv('NUTRIVISION_DATABASE', 'var/history.sqlite3'))
     admission = BoundedSemaphore(2)
 

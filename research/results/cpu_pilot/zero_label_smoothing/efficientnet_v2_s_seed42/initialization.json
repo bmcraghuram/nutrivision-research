@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "architecture": "efficientnet_v2_s",
+  "pretrained": true,
+  "initial_head_sha256": "794d3a4bac59a87bb56ab4c55217d86f1c922067f8158fc1f59ada7f4b214bab",
+  "optimizer": "fresh AdamW per phase",
+  "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+}

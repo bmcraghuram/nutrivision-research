@@ -1,34 +1,39 @@
-# NutriVision: fresh architecture benchmark
+# Fresh architecture and reliability benchmark
 
-**Status: implementation and synthetic checks complete; real-data training has not been run.** This is a new prospective benchmark, not a replacement for historical results. The current environment lacks CUDA, external downloads and authorized access to the prior pilot ZIP bytes.
+This implementation extends the historical NutriVision research. The official Food-101 archive and all four pretrained backbones have been acquired in the current execution. Eighteen bounded real-data CPU runs have completed: twelve architecture/seed runs and six regularization ablations. [Actual results and limitations](../../docs/CPU_Pilot_Research_Report.md) and [interpreted findings](../../docs/CPU_Pilot_Findings.md) are supported by `research/results/cpu_pilot/`. The full primary benchmark and a final selected deployment are separate requirements.
 
-## Research question
-Which individual fine-tuned architecture delivers the best known-class classification while retaining useful selective prediction and unfamiliar-class rejection? No output averaging or ensemble is used.
+Read [the fixed protocol](../../docs/Research_Protocol.md), [source audit](../../docs/Source_and_Methodology_Audit.md) and [reproduction runbook](../../REPRODUCIBILITY.md). Historical TensorFlow results do not transfer to these new PyTorch checkpoints.
 
-## Fixed protocol
-- Full official Food-101, with the original ten known categories. From the official training split, 6,000 train, 750 validation, 750 calibration images (80/10/10 stratified; fixed split seed). Five disjoint unfamiliar development classes (3,750 images). Official test: 2,500 known and 2,500 unfamiliar images across ten additional unfamiliar classes. Counts assume the complete standard dataset; the saved protocol records actual indices. Historical NutriVision work inspected subsets of Food-101; this is a new model benchmark, not a claim that the entire test dataset was previously unseen by the researcher.
-- Default models: ImageNet-pretrained EfficientNetV2-S, ConvNeXt-Tiny, Swin-Tiny. Optional DINOv2 ViT-S/14 requires an external Torch Hub download and has not been checked locally. Pin and record its repository revision before a formal publication-grade run. Default three seeds per architecture, independent fresh optimization; 5 frozen-backbone head epochs, 15 fine-tuning epochs, same budget, label smoothing, AdamW, cosine schedules and mixed precision on CUDA. The common preprocessing recipe controls an experimental variable, but may not be optimal for every pretrained backbone. This is a controlled comparison, not a per-architecture hyperparameter search.
-- Checkpoint selection by validation macro-F1; architecture selection by mean validation macro-F1 across seeds before any test predictions. Temperature and acceptance threshold fit using only calibration known images. Test is evaluated once with fixed policies. Report known accuracy, macro-F1, NLL, Brier score, ECE, coverage, accepted known error, unfamiliar acceptance and OOD AUROC.
-- Save model checkpoints, SHA-256 hashes, policies, training histories, per-image test logits, protocol, selection and summaries. Report mean and SD over seeds; class-stratified paired image bootstrap conditional on fixed models. Do not choose a new winner after inspecting test results.
-- This benchmark uses official splits and disjoint category groups, but does not audit perceptual duplicates across splits or possible pretraining overlap. Exact dataset content hashes and a fully pinned environment should be added before publication; no claim of algorithmic novelty.
+## Primary experiment
 
-## Run on a GPU (local or cloud)
-Use an environment with compatible CUDA PyTorch and internet for the dataset and pretrained weights. The official Food-101 archive is several GB; allow sufficient disk space for extracted data and checkpoints. A full nine-run benchmark is compute-intensive. Do not use the random-init flag for the main pretrained comparison.
+Ten fixed known Food-101 classes; disjoint unfamiliar development/test classes; official training-source train/validation/calibration partition. All image bytes are decoded and fingerprinted; exact/pixel/dHash candidates are excluded deterministically before optimization. Save actual counts and exclusions. This is not a 101-way classifier or proof of capture/pretraining independence.
+
+EfficientNetV2-S, ConvNeXt-Tiny, Swin-Tiny and DINOv2 ViT-S/14 each use their appropriate official pretrained representation and fresh ten-way head/optimizers. Use all four explicitly in the command. DINOv2 requires a pinned full source commit. Three seeds share one fixed data split. Five head epochs plus fifteen fine-tuning epochs are the primary budget. Common preprocessing/budget controls do not equalize pretrained corpora or FLOPs.
+
+Select checkpoints using validation macro-F1, then architecture by mean validation macro-F1 and individual seed by validation macro-F1 before any final test prediction. Temperature and acceptance thresholds use only known calibration images. Never tune policies or the winner on final test outcomes.
+
+## Execution
+
+From the repository root:
 
 ```bash
-python -m pip install -r requirements.txt
-python -m unittest -v
-python benchmark.py --data ./data --download --output ./runs/food101_v1 --batch-size 16
-python report.py ./runs/food101_v1
+python -m pip install -e '.[benchmark,dev]'
+python research/fresh_benchmark/acquire.py --data data
+python research/fresh_benchmark/prefetch.py
 ```
 
-Optional fourth architecture: specify `--architectures efficientnet_v2_s convnext_tiny swin_t dinov2_vits14` in a new run. If a GPU runs out of memory, lower batch size consistently for the entire comparison and record the changed protocol. Do not overwrite previous runs. Do not attach old model results to new weights.
+Set TORCH_HOME to the absolute `data/pretrained` directory and read the pinned commit from `data/pretrained/dinov2_revision.txt`. The runbook gives the complete four-model primary command. Use persistent storage and a compatible GPU if available. No paid compute is provisioned.
 
-## Outputs
-`protocol.json`, `selection.json`, `summary.json`, `model_comparison.csv`, `paired_bootstrap.json`, and per-model `model.pt`, `frozen_policy.json`, `report.json`, `test_predictions.npz`. The report code does not fabricate results if training has not completed.
+A bounded local pilot uses `python research/fresh_benchmark/run_local_pilot.py`. It trains all four architectures and three seeds with one head and one fine-tuning epoch, up to ten images per class in each development partition. It never scores final test data. `run_cpu_ablations.py` runs matched EfficientNetV2-S no-augmentation and zero-smoothing variants. `analyze_development.py RUN` saves calibration and fixed-score ablations, bootstrap diagnostics, per-category failures and PDF/PNG figures. `summarize_pilot.py` publishes completed small artifacts and a checkpoint hash registry; it refuses to fabricate missing results.
 
-## Verification in authoring environment
-Two numerical/split tests passed. A synthetic head-training step ran successfully for each default architecture using random weights, including backward propagation and optimizer updates. No real image benchmark, pretrained download, DINOv2 execution, GPU mixed-precision check or full fine-tuning was performed here. The standalone reporting script has been tested against synthetic paired prediction fixtures, not real model results. The existing application still uses its historical model; deployment integration must follow validation of the new checkpoint.
+## Recovery and artifacts
 
-## Contribution and provenance
-AI-assisted benchmark implementation, to be reviewed and interpreted by the applicant. These architectures are established methods; a meaningful contribution would be the empirical evaluation, controlled comparison and failure analysis, not invented architectural novelty. Cite the original Food-101, EfficientNetV2, ConvNeXt, Swin and DINOv2 publications. Check image and weight redistribution terms before publishing any binary artifacts.
+Repeat the identical benchmark command with `--resume`. Do not change budget, data or environment in place. `last.pt` includes model, optimizer, scheduler, scaler and RNG states; interrupted epochs repeat. Only load trusted local recovery files. Every epoch saves `history.json` and a validation-best `model.pt`. The resume equivalence test compares exact final parameters and optimization histories after an artificial interruption; synthetic fixtures in software tests are not accuracy evidence.
+
+Per-image calibration/development/test exports include sample IDs, source classes, source indices, image hashes and raw logits. Policies bind checkpoint hashes. The final benchmark writes `selection.json` before test inference, then per-run reports, `summary.json`, comparison tables and paired bootstrap intervals. Images and large checkpoints stay ignored by Git; retain and back them up separately. Compact calibration/development NPZ exports are versioned under research/results/cpu_pilot, permitting metric and interval reanalysis without images or checkpoints. Summary JSON alone cannot reproduce missing raw predictions.
+
+`python -m research.fresh_benchmark.export PRIMARY_RUN DEPLOYMENT` exports only a full primary winner. Set `NUTRIVISION_RUN` to that directory to use the FastAPI PyTorch adapter. Pilot/random-init/development-only exports are rejected. `verify_pilot_application.py` exercises real pilot weights/images in temporary API instances without nominating or deploying a final winner.
+
+## Interpretation
+
+These are established architectures, calibration and rejection methods. Report negative results, coverage/error trade-offs, seed variability and conditional image intervals honestly. Small pilots cannot establish convergence, method superiority or population generalization. AI assisted engineering and documentation; applicant verification and accurate personal attribution remain necessary.

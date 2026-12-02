@@ -1,0 +1,8 @@
+{
+  "seed": 44,
+  "architecture": "swin_t",
+  "pretrained": true,
+  "initial_head_sha256": "f09c05a8a21c2d833a8e2c92c73938c79e6f945dc1f8b8981406b47cd7cb2e5a",
+  "optimizer": "fresh AdamW per phase",
+  "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+}

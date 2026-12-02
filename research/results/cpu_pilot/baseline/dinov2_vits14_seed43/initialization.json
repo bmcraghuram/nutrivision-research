@@ -1,0 +1,8 @@
+{
+  "seed": 43,
+  "architecture": "dinov2_vits14",
+  "pretrained": true,
+  "initial_head_sha256": "484db66fe1179503f0b5a152ad52dc6f2513a3feef00dadf6ae2f78794a2dfb6",
+  "optimizer": "fresh AdamW per phase",
+  "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+}

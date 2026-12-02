@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "head",
+    "epoch": 1,
+    "loss": 2.4440166759490967,
+    "val_macro_f1": 0.6450915960469736,
+    "training_images": 100,
+    "optimization_steps": 13
+  },
+  {
+    "phase": "finetune",
+    "epoch": 1,
+    "loss": 1.9141348552703858,
+    "val_macro_f1": 0.4741701251292044,
+    "training_images": 100,
+    "optimization_steps": 13
+  }
+]

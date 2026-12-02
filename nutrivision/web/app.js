@@ -68,7 +68,7 @@ async function history() {
   } catch(error) { message(error.message); }
 }
 $('refresh').addEventListener('click', history);
-api('/api/health').then(data => { activePolicy = data.model.policy_sha256; $('status').textContent = data.model.ready ? `● ${data.model.policy?.method || "full"} / ${data.model.classes.length} classes / ${data.model.policy_sha256?.slice(0,8) || ""}` : '○ Model not trained / lookup available'; evaluations(); }).catch(() => $('status').textContent = '○ API unavailable');
+api('/api/health').then(data => { activePolicy = data.model.policy_sha256; $('explain').disabled = data.model.explanation_available === false; if ($('explain').disabled) $('explain').title = 'Explanation overlays are unavailable for this model.'; $('status').textContent = data.model.ready ? `● ${data.model.policy?.method || "full"} / ${data.model.classes.length} classes / ${data.model.policy_sha256?.slice(0,8) || ""}` : '○ Model not trained / lookup available'; evaluations(); }).catch(() => $('status').textContent = '○ API unavailable');
 history();
 
 $('barcode-upload-form').addEventListener('submit', async event => {
