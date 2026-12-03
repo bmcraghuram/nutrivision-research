@@ -80,6 +80,11 @@
       "test": "Independent sklearn/math table recomputation, tensor reconstruction and paired identities",
       "status": "passed",
       "evidence": "research/results/phase4_v1/independent_verification.json"
+    },
+    {
+      "test": "Research release commit pushed; origin/main equals local HEAD",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/git_release_receipt.json"
     }
   ],
   "prior_failures": "Initial OpenCV fixture and manual Pillow dependency mismatch corrected; intermittent upstream service failures preserved. See execution logs and application records. No claim that every historical attempt passed."

@@ -1,0 +1,12 @@
+{
+  "research_release_commit": "22001efd5cd9a6a6e893844a0298547be151f115",
+  "repository": "bmcraghuram/nutrivision-research",
+  "event": "push",
+  "workflow_run_id": 47038393838,
+  "workflow_name": "Software checks",
+  "status": "completed",
+  "conclusion": "skipped",
+  "source": "GitHub connector fetch_commit_workflow_runs",
+  "run_url": "https://github.com/bmcraghuram/nutrivision-research/actions/runs/47038393838",
+  "interpretation": "Private-repository hosted-compute guard skipped the workflow as intended. This is not a successful hosted test run; local executed software and numeric verification records provide validation."
+}

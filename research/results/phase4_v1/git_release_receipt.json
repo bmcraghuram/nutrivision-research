@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-03T04:52:22.477449+00:00",
+  "research_release_commit": "22001efd5cd9a6a6e893844a0298547be151f115",
+  "origin_main_at_check": "22001efd5cd9a6a6e893844a0298547be151f115",
+  "remote": "https://github.com/bmcraghuram/nutrivision-research.git",
+  "branch": "main",
+  "privacy_verification": {
+    "checked_at_utc": "2026-12-03T04:48:29.3299437Z",
+    "visibility": "private",
+    "verification": "GitHub connector repository search",
+    "repository": "bmcraghuram/nutrivision-research"
+  },
+  "scope": "Research release commit was pushed and remote SHA independently checked. This receipt is subsequently committed separately to avoid self-referential commit hashes."
+}

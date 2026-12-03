@@ -1348,6 +1348,16 @@
       "sha256": "4b93828d9c8428ec2d5ce0c9b30503bd166b260d2ff1f302789faef337c92498"
     },
     {
+      "path": "research/results/phase4_v1/git_release_receipt.json",
+      "bytes": 720,
+      "sha256": "f735aceb0fe02a2dffdd6946a2e270db291e6b4964cf614c34d1558f6ec75a54"
+    },
+    {
+      "path": "research/results/phase4_v1/github_workflow_receipt.json",
+      "bytes": 639,
+      "sha256": "570e8f3a1d19a15a4be5b3eb6eef41e2ab9c44266d5175d27e1e74becd928e3f"
+    },
+    {
       "path": "research/results/phase4_v1/included_external_api_metadata.json",
       "bytes": 1648580,
       "sha256": "60aacdccb4f217c073625c56566b8894ca9278de5e6c34a474e0afbb4563ff28"
@@ -1355,7 +1365,7 @@
     {
       "path": "research/results/phase4_v1/independent_verification.json",
       "bytes": 476,
-      "sha256": "ebcaa8bd8156a2f460cb060e1ff7dd91c2a762db75f134a6a5e2eb2e09a05014"
+      "sha256": "5e1f9a3976fea81e295221ab8e84c383c797c344e4ed1736f5b0986922eda027"
     },
     {
       "path": "research/results/phase4_v1/inference/food101_development/records.json",
@@ -1634,8 +1644,8 @@
     },
     {
       "path": "research/results/phase4_v1/release_checks.json",
-      "bytes": 3078,
-      "sha256": "7d94c51f70be168516d6ccd2ef7941f16757965e281a40f204e42500aff8f5f8"
+      "bytes": 3268,
+      "sha256": "5a9659fc9a37b3be2a69f08cab62eccc7891d4236974e2ac3adc44d0b6e20f6a"
     },
     {
       "path": "research/results/phase4_v1/requirements-clean-executed.txt",
@@ -1964,8 +1974,8 @@
     },
     {
       "path": "technical_handoff/FINAL_VALIDATION_REPORT.md",
-      "bytes": 3442,
-      "sha256": "a35e25132b9d5da225f6595a9d7166315c1277030777c4c3046db8f79950270d"
+      "bytes": 3695,
+      "sha256": "6a8b0020428d29cd58c3bbeb539913fa648d4554a2e911f1e7d9eb5adc2f99b5"
     },
     {
       "path": "technical_handoff/HYPOTHESIS_STATUS.json",
@@ -1989,8 +1999,8 @@
     },
     {
       "path": "technical_handoff/RELEASE_CHECKLIST.md",
-      "bytes": 1730,
-      "sha256": "aea30f6a333914f18f4e92f54fc6c497e70a09fc87075217b7e3948b8d33b49b"
+      "bytes": 1830,
+      "sha256": "cd8f87ff9c8a2e8bd8c7832bf1505ce10003d66d1f98e9567ef78edb7d7a7ea5"
     },
     {
       "path": "technical_handoff/REPRODUCIBILITY.md",

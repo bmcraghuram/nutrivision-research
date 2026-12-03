@@ -16,5 +16,5 @@
 - [ ] GPU/full101-class convergence: not executed. No GPU; CPU evidence is ten-known-class bounded optimization, not convergence
 - [x] Independent sklearn/math table recomputation, tensor reconstruction and paired identities: passed. See linked machine-readable evidence.
 
-- [ ] Git commit and push: verified separately through Git; see final release message.
+- [x] Research release commit and push verified against origin/main: `22001efd5cd9a6a6e893844a0298547be151f115`. The follow-up receipt is committed separately; see final release message.
 - [ ] Independent backup of ignored raw photos/full checkpoints: destination not supplied.

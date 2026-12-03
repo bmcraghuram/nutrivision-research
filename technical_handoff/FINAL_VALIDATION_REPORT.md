@@ -15,3 +15,5 @@ Docker build/run is blocked by the absent engine. Hosted private CI is skipped u
 Read release_checks.json for exact pass/block/skip states, APPLICATION_TEST_RESULTS.json for executed application records, ARTIFACT_MANIFEST.json for evidence hashes and REPRODUCIBILITY.md for reconstruction. The final Git commit/push is a separate Git operation; this document does not invent its completion. No manuscript, poster or presentation was produced. AI-assisted work and uncertified applicant authorship are disclosed.
 
 Independent numerical release verification: PASSED; see research/results/phase4_v1/independent_verification.json.
+
+Research release commit `22001efd5cd9a6a6e893844a0298547be151f115` was pushed and verified against origin/main. Repository privacy was checked through the GitHub connector. See git_release_receipt.json; this follow-up evidence is committed separately.
