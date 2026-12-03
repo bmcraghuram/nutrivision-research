@@ -1,0 +1,14 @@
+python : <WORKSPACE>\.research_deps\zmq\_future.py:718: RuntimeWarning: Proactor event loop does 
+not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader 
+support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+At line:3 char:1
++ python -m research.phase4.notebook *> runs/phase4_v1/notebook_executi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<USER>\nut...d this warning.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) 
+is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned 
+CurveZMQ keys to enable transport encryption.
+Real-evidence validation notebook executed

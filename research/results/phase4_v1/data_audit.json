@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "official_images_sha256_verified": 101000,
+  "independent_rgb_dhash_spot_checks": 505,
+  "external_photos_all_fingerprints_verified": 208,
+  "prior_external_candidate_references": 230,
+  "external_metadata_all_revalidated": true,
+  "capture_session_overlap": 0,
+  "seconds": 465.22777110000607,
+  "chronology": {
+    "selection_created_utc": "2026-12-03T02:49:14.933173+00:00",
+    "first_saved_confirmation_output_utc": "2026-12-03T02:49:44.877326+00:00",
+    "scope": "Retrospective filesystem chronology check against a selection record actually written before inference. Not a retroactively fabricated start record or independently attested registration."
+  },
+  "identity": {
+    "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+    "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+    "temperature": 0.5250806451285579,
+    "method": "embedding_distance",
+    "cutoff": 0.5935642667626342,
+    "confidence_cutoff": 0.9749241185140224,
+    "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+    "classes": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ]
+  },
+  "limitations": "dHash<=4 is not exhaustive semantic deduplication; same photographer or object can recur across dates. Camera/page dates and own-work metadata are not cryptographic proof."
+}

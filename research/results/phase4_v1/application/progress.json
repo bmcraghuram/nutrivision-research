@@ -1,0 +1,199 @@
+[
+  {
+    "name": "model_loading",
+    "status": "passed",
+    "seconds": 41.919416099990485
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:204065571",
+    "decision": "abstained",
+    "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64"
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:189509861",
+    "decision": "abstained",
+    "image_sha256": "a9811b8a1c1f2dccc424ec343e70a336a15ac2d6ce3b474ff5d18a3a1c482f1b"
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:204056708",
+    "decision": "abstained",
+    "image_sha256": "65504531a09aa2770b708948e54970a5d623534606d32e6dc84912bf125a25e6"
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:203826118",
+    "decision": "abstained",
+    "image_sha256": "c5a440078212c7d389cc4fb371a419f366a0d3d375951ab0487c09f19a8a09db"
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:203920393",
+    "decision": "abstained",
+    "image_sha256": "660db29c26517dcf65b4b6ba9a9137b404a00f7766d631ed4c6436dc45a359f6"
+  },
+  {
+    "name": "real_photo_prediction",
+    "status": "passed",
+    "sample_id": "commons:203963706",
+    "decision": "abstained",
+    "image_sha256": "8a6d0f14c110b7a0eb0c7eaa4b16efa1d8cc01f19434b64a2ccd22c68265c09f"
+  },
+  {
+    "name": "concurrent_requests",
+    "status": "passed",
+    "status_codes": [
+      200,
+      429,
+      429,
+      200,
+      429,
+      429
+    ],
+    "seconds": 1.2210211999772582,
+    "rss_mb": 597.9453125,
+    "note": "Admission limited to two; model lock serializes accepted predictions; 429 is intentional backpressure."
+  },
+  {
+    "name": "history",
+    "status": "passed"
+  },
+  {
+    "name": "invalid_image",
+    "status": "passed"
+  },
+  {
+    "name": "oversized_upload",
+    "status": "passed"
+  },
+  {
+    "name": "evaluation_reports",
+    "status": "passed"
+  },
+  {
+    "name": "invalid_barcode",
+    "status": "passed"
+  },
+  {
+    "name": "live_nutrition_lookup",
+    "status": "passed",
+    "status_code": 200,
+    "response": {
+      "code": "3017620422003",
+      "name": "Nutella",
+      "brand": "Ferrero, Nutella",
+      "nutrients": [
+        {
+          "Nutrient": "Energy",
+          "Value": 539,
+          "Unit": "kcal"
+        },
+        {
+          "Nutrient": "Protein",
+          "Value": 6.3,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Carbohydrates",
+          "Value": 57.5,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Sugars",
+          "Value": 56.3,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Fat",
+          "Value": 30.9,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Saturated fat",
+          "Value": 10.6,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Fiber",
+          "Value": 0,
+          "Unit": "g"
+        },
+        {
+          "Nutrient": "Sodium",
+          "Value": 0.0428,
+          "Unit": "g"
+        }
+      ],
+      "basis": "per 100 g or 100 ml as recorded; verify package label"
+    },
+    "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+  },
+  {
+    "name": "live_product_search",
+    "status": "failed",
+    "status_code": 502,
+    "response": {
+      "detail": "Product lookup failed. Please try again later."
+    },
+    "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+  },
+  {
+    "name": "optical_barcode_decoder_fixture",
+    "status": "passed",
+    "status_code": 200,
+    "response": {
+      "codes": [
+        "3017620422003"
+      ],
+      "image_sha256": "f0668e45a981da25f6ee5a2676015763463d9307965af28a34d49dfac752e87c"
+    },
+    "scope": "Generated EAN-13 software fixture; no camera-photographed package barcode validated."
+  },
+  {
+    "name": "browser_actual_upload",
+    "status": "passed",
+    "javascript_errors": []
+  },
+  {
+    "name": "browser_prediction_export",
+    "status": "passed"
+  },
+  {
+    "name": "browser_invalid_input_message",
+    "status": "passed"
+  },
+  {
+    "name": "browser_network_loss_message",
+    "status": "passed"
+  },
+  {
+    "name": "mobile_horizontal_overflow",
+    "status": "passed",
+    "viewport_width": 375,
+    "scroll_width": 375
+  },
+  {
+    "name": "mobile_horizontal_overflow",
+    "status": "passed",
+    "viewport_width": 390,
+    "scroll_width": 390
+  },
+  {
+    "name": "mobile_horizontal_overflow",
+    "status": "passed",
+    "viewport_width": 768,
+    "scroll_width": 768
+  },
+  {
+    "name": "browser_javascript",
+    "status": "passed",
+    "errors": []
+  }
+]

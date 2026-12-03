@@ -1,0 +1,2 @@
+Verified all saved metrics and generated paired uncertainty analysis
+{'status': 'passed', 'hashed_files': 416, 'models_loaded': False, 'images_loaded': False, 'scope': 'Saved primary/secondary metrics and paired-bootstrap analyses independently reproduced from compact evidence in a scratch directory.'}

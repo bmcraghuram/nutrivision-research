@@ -1,0 +1,26 @@
+[
+  {
+    "condition": "raw",
+    "temperature": 1.0,
+    "nll": 0.8375781124860039,
+    "brier": 0.360542460368479,
+    "ece": 0.1451881936566342,
+    "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+  },
+  {
+    "condition": "frozen_development",
+    "temperature": 0.5250806451285579,
+    "nll": 1.060352311145879,
+    "brier": 0.40839619641244923,
+    "ece": 0.1970010503503211,
+    "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+  },
+  {
+    "condition": "new_development_candidate",
+    "temperature": 0.6605616610994249,
+    "nll": 0.919912398423087,
+    "brier": 0.3875478955619489,
+    "ece": 0.174088199374416,
+    "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+  }
+]

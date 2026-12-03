@@ -1,0 +1,75 @@
+python : Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:37
++ ... ch_deps;.'; python -m research.phase4.rank_ablation *> runs/phase4_v1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Exploratory rank 2 42 1 0.98
+Exploratory rank 2 42 2 0.9733
+Exploratory rank 2 42 3 0.9663
+Exploratory rank 2 42 4 0.9661
+Exploratory rank 2 42 5 0.9661
+Exploratory rank 2 42 6 0.9661
+Exploratory rank 2 42 7 0.9661
+Exploratory rank 2 42 8 0.9661
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Exploratory rank 2 43 1 0.98
+Exploratory rank 2 43 2 0.9802
+Exploratory rank 2 43 3 0.9802
+Exploratory rank 2 43 4 0.9735
+Exploratory rank 2 43 5 0.9668
+Exploratory rank 2 43 6 0.9668
+Exploratory rank 2 43 7 0.9668
+Exploratory rank 2 43 8 0.9668
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Exploratory rank 2 44 1 0.9869
+Exploratory rank 2 44 2 0.9733
+Exploratory rank 2 44 3 0.9733
+Exploratory rank 2 44 4 0.9733
+Exploratory rank 2 44 5 0.9733
+Exploratory rank 2 44 6 0.9733
+Exploratory rank 2 44 7 0.9733
+Exploratory rank 2 44 8 0.9733
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Exploratory rank 8 42 1 0.9802
+Exploratory rank 8 42 2 0.9668
+Exploratory rank 8 42 3 0.9666
+Exploratory rank 8 42 4 0.9667
+Exploratory rank 8 42 5 0.9673
+Exploratory rank 8 42 6 0.9673
+Exploratory rank 8 42 7 0.9673
+Exploratory rank 8 42 8 0.9673
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Exploratory rank 8 43 1 0.9802
+Exploratory rank 8 43 2 0.9668
+Exploratory rank 8 43 3 0.9668
+Exploratory rank 8 43 4 0.9602
+Exploratory rank 8 43 5 0.9668
+Exploratory rank 8 43 6 0.9602
+Exploratory rank 8 43 7 0.9669
+Exploratory rank 8 43 8 0.9669
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Exploratory rank 8 44 1 0.98
+Exploratory rank 8 44 2 0.9733
+Exploratory rank 8 44 3 0.9733
+Exploratory rank 8 44 4 0.9733
+Exploratory rank 8 44 5 0.9671
+Exploratory rank 8 44 6 0.9671
+Exploratory rank 8 44 7 0.9671
+Exploratory rank 8 44 8 0.9671

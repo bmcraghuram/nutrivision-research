@@ -1,0 +1,158 @@
+[
+  {
+    "method": "frozen",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.957102228308138,
+    "seed_standard_deviation": 0.001552627439904929,
+    "seed_values": [
+      0.9579986381785183,
+      0.9579986381785183,
+      0.9553094085673773
+    ],
+    "paired_image_interval": {
+      "estimate": 0.957102228308138,
+      "lower_95": 0.9357114077196887,
+      "upper_95": 0.9762161084971213
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.0
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  },
+  {
+    "method": "lora",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.9579986381785183,
+    "seed_standard_deviation": 0.0,
+    "seed_values": [
+      0.9579986381785183,
+      0.9579986381785183,
+      0.9579986381785183
+    ],
+    "paired_image_interval": {
+      "estimate": 0.9579986381785183,
+      "lower_95": 0.9368659568201984,
+      "upper_95": 0.9764030629668171
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": 0.0008964098703803103,
+      "lower_95": 0.0,
+      "upper_95": 0.002747352392509117
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  },
+  {
+    "method": "adapter",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.9579986381785183,
+    "seed_standard_deviation": 0.0,
+    "seed_values": [
+      0.9579986381785183,
+      0.9579986381785183,
+      0.9579986381785183
+    ],
+    "paired_image_interval": {
+      "estimate": 0.9579986381785183,
+      "lower_95": 0.9368659568201984,
+      "upper_95": 0.9764030629668171
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": 0.0008964098703803103,
+      "lower_95": 0.0,
+      "upper_95": 0.002747352392509117
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  },
+  {
+    "method": "partial",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.9363333825906467,
+    "seed_standard_deviation": 0.002739826469012995,
+    "seed_values": [
+      0.9361722526144677,
+      0.9336776769546228,
+      0.9391502182028498
+    ],
+    "paired_image_interval": {
+      "estimate": 0.9363333825906467,
+      "lower_95": 0.9110905623370015,
+      "upper_95": 0.9578290795214555
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": -0.02076884571749127,
+      "lower_95": -0.038034117654380806,
+      "upper_95": -0.0046519972844812725
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  },
+  {
+    "method": "progressive",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.957102228308138,
+    "seed_standard_deviation": 0.001552627439904929,
+    "seed_values": [
+      0.9579986381785183,
+      0.9579986381785183,
+      0.9553094085673773
+    ],
+    "paired_image_interval": {
+      "estimate": 0.957102228308138,
+      "lower_95": 0.9357114077196887,
+      "upper_95": 0.9762161084971213
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.0
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  },
+  {
+    "method": "discriminative",
+    "optimization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean_audit_macro_f1": 0.9361563509875225,
+    "seed_standard_deviation": 0.0026390431736466823,
+    "seed_values": [
+      0.9334683249631714,
+      0.9387435196382565,
+      0.9362572083611391
+    ],
+    "paired_image_interval": {
+      "estimate": 0.9361563509875225,
+      "lower_95": 0.9122495091302497,
+      "upper_95": 0.9579229361557547
+    },
+    "paired_difference_vs_frozen": {
+      "estimate": -0.02094587732061548,
+      "lower_95": -0.04060646379202405,
+      "upper_95": -0.0024528380932571153
+    },
+    "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+  }
+]

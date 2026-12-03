@@ -25,16 +25,22 @@ def fit_geometry(features, labels, dimensions=64, k=10):
                 prototypes=unit(np.stack([x[y==i].mean(0) for i in range(10)])),references=x.astype('float32'),k=np.array(k))
 
 
-def geometry_scores(features, geometry):
-    x=unit(features);projected=(x-geometry['pca_mean'])@geometry['pca_components'].T
-    delta=projected[:,None,:]-geometry['means'][None,:,:]
-    mahal=np.einsum('ncd,df,ncf->nc',delta,geometry['precision'],delta,optimize=True)
-    nearest=[];references=geometry['references'];k=int(geometry['k'])
-    for start in range(0,len(x),256):
-        similarity=x[start:start+256].astype('float32')@references.T
-        nearest.extend(np.partition(similarity,-k,axis=1)[:,-k].astype(float))
-    return dict(embedding_distance=np.max(x@geometry['prototypes'].T,axis=1),
-                mahalanobis=-np.maximum(mahal,0).min(1),nearest_neighbor=np.asarray(nearest))
+def geometry_scores(features, geometry, methods=None):
+    requested=set(('embedding_distance','mahalanobis','nearest_neighbor') if methods is None else methods)
+    if not requested.issubset({'embedding_distance','mahalanobis','nearest_neighbor'}):raise ValueError('Unknown geometry score')
+    x=unit(features);result={}
+    if 'embedding_distance' in requested:result['embedding_distance']=np.max(x@geometry['prototypes'].T,axis=1)
+    if 'mahalanobis' in requested:
+        projected=(x-geometry['pca_mean'])@geometry['pca_components'].T;delta=projected[:,None,:]-geometry['means'][None,:,:]
+        mahal=np.einsum('ncd,df,ncf->nc',delta,geometry['precision'],delta,optimize=True)
+        result['mahalanobis']=-np.maximum(mahal,0).min(1)
+    if 'nearest_neighbor' in requested:
+        nearest=[];references=geometry['references'];k=int(geometry['k'])
+        for start in range(0,len(x),256):
+            similarity=x[start:start+256].astype('float32')@references.T
+            nearest.extend(np.partition(similarity,-k,axis=1)[:,-k].astype(float))
+        result['nearest_neighbor']=np.asarray(nearest)
+    return result
 
 
 def classifier_scores(logits, temperature):

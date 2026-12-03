@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-03T02:46:57.482885+00:00",
+  "manifest_sha256": "3965d066312c2a17e6f1e5505b8df0183ca03a728beb52ddfedaf3f51f2d7ea9",
+  "annotations_sha256": "3a2539fb100805e4cfe00e5bf10c2f493536cacb4588d69b0cd9aeaffb9c890f",
+  "labels_frozen_before_inference": true,
+  "n": 52,
+  "scope": "Single AI-assisted visual/source-metadata annotation; not independent expert adjudication"
+}

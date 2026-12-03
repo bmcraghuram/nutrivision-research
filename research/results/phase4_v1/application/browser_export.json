@@ -1,0 +1,68 @@
+{
+  "request_id": "13bf679a-b9e5-451e-8495-e7dd6bcef20e",
+  "created_at": "2026-12-03T03:24:17.408085+00:00",
+  "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64",
+  "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+  "predicted_class": "ice_cream",
+  "decision": "abstained",
+  "confidence": 0.5828814817258974,
+  "normalized_entropy": 0.3518801108649636,
+  "threshold": 0.9749241185140224,
+  "temperature": 0.5250806451285579,
+  "top_predictions": [
+    {
+      "label": "ice_cream",
+      "probability": 0.5828814817258974
+    },
+    {
+      "label": "apple_pie",
+      "probability": 0.3936781153041378
+    },
+    {
+      "label": "sushi",
+      "probability": 0.006902975465613423
+    },
+    {
+      "label": "chicken_curry",
+      "probability": 0.005841850584086086
+    },
+    {
+      "label": "hamburger",
+      "probability": 0.0039792145088234235
+    }
+  ],
+  "latency_ms": 484.2,
+  "probabilities": [
+    0.3936781153041378,
+    0.0008751117182166973,
+    0.005841850584086086,
+    0.00017330949239154197,
+    0.0039792145088234235,
+    0.5828814817258974,
+    0.0008108325907119118,
+    0.0034491663608499437,
+    0.0014079422492717655,
+    0.006902975465613423
+  ],
+  "classes": [
+    "apple_pie",
+    "caesar_salad",
+    "chicken_curry",
+    "french_fries",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pizza",
+    "spaghetti_bolognese",
+    "sushi"
+  ],
+  "policy_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+  "calibration_sha256": "78d9da00a61092a25013155e9ba5b5d3d4d46e983015889798d903ea90ed9aec",
+  "policy_method": "embedding_distance",
+  "explanation_scope": null,
+  "heatmap_png": null,
+  "acceptance_score": 0.2744017280410155,
+  "acceptance_threshold": 0.5935642667626342,
+  "acceptance_method": "embedding_distance",
+  "research_stage": "development_candidate"
+}

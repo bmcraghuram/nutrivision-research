@@ -1,0 +1,34 @@
+{
+  "methods": [
+    "frozen",
+    "lora",
+    "adapter",
+    "partial",
+    "progressive",
+    "discriminative"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "train_per_class": 25,
+  "selection_per_class": 15,
+  "epochs": 8,
+  "batch_size": 16,
+  "head_lr": 0.0003,
+  "late_lr": 3e-05,
+  "early_lr": 3e-06,
+  "peft_lr": 0.0003,
+  "weight_decay": 0.01,
+  "label_smoothing": 0.1,
+  "initialization": "Same Phase2 official encoder and seed42 trained head for every method; seed changes ordering and PEFT initialization only; no new end-to-end head training claim",
+  "scope": "250 training / 150 select / remaining known development audit; warm-start adaptation, not a larger-data independent classifier benchmark. Frozen features and frozen encoder prefix cached exactly; eight epochs with curves, no convergence claim.",
+  "method": "progressive",
+  "seed": 44,
+  "records_sha256": "2fd4a9767092fc477d22c58ca6265ba48784cb5e18f74c0a7de03663bb5ab3bf",
+  "train_n": 250,
+  "select_n": 150,
+  "audit_n": 380,
+  "selection": "Maximum development select macro-F1; ties earliest epoch; no confirmation use"
+}

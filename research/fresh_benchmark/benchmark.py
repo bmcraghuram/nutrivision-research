@@ -69,6 +69,7 @@ def predict(model,loader,device):
     return np.concatenate(z),np.concatenate(y)
 
 def fit_temperature(z,y):
+    z=np.asarray(z,dtype=np.float64);y=np.asarray(y,dtype=int)
     if np.any(y<0): raise ValueError('Calibration must contain known labels only')
     f=lambda lt: float(np.mean(logsumexp(z/np.exp(lt),axis=1)-z[np.arange(len(y)),y]/np.exp(lt)))
     res=minimize_scalar(f,bounds=(-3,3),method='bounded');return float(np.exp(res.x))

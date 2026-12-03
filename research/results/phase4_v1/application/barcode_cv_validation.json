@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "codes": [
+    "3017620422003"
+  ],
+  "change": "Typed barcode decoder with a bounded image pyramid",
+  "scope": "Actual OpenCV decoding of a generated standards-compliant EAN-13 software fixture; not a camera-package benchmark. The initial failure remains in service_validation.json."
+}

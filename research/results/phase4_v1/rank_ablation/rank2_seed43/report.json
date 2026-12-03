@@ -1,0 +1,316 @@
+{
+  "rank": 2,
+  "alpha": 4,
+  "seed": 43,
+  "architecture": "dinov2_vits14",
+  "epochs": 8,
+  "trainable_parameters": 9994,
+  "selected_macro_f1": 0.9802076381164255,
+  "audit": {
+    "macro_f1": 0.9578987380786181,
+    "accuracy": 0.9578947368421052,
+    "nll": 0.2555790103345631,
+    "brier": 0.08993504160391444,
+    "ece": 0.13301409416705468,
+    "known_coverage": 1.0,
+    "accepted_known_error": 0.042105263157894736,
+    "unknown_acceptance": null,
+    "ood_auroc": null,
+    "n": 380,
+    "n_known": 380,
+    "n_unknown": 0,
+    "weighted_f1": 0.9578987380786181,
+    "macro_precision": 0.9592719956551793,
+    "macro_recall": 0.9578947368421051,
+    "confusion": [
+      [
+        34,
+        0,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        36,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        34,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        37
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "n": 38,
+        "precision": 1.0,
+        "recall": 0.8947368421052632,
+        "f1": 0.9444444444444444
+      },
+      {
+        "label": 1,
+        "n": 38,
+        "precision": 1.0,
+        "recall": 0.9473684210526315,
+        "f1": 0.972972972972973
+      },
+      {
+        "label": 2,
+        "n": 38,
+        "precision": 0.8947368421052632,
+        "recall": 0.8947368421052632,
+        "f1": 0.8947368421052632
+      },
+      {
+        "label": 3,
+        "n": 38,
+        "precision": 0.9743589743589743,
+        "recall": 1.0,
+        "f1": 0.987012987012987
+      },
+      {
+        "label": 4,
+        "n": 38,
+        "precision": 0.925,
+        "recall": 0.9736842105263158,
+        "f1": 0.9487179487179487
+      },
+      {
+        "label": 5,
+        "n": 38,
+        "precision": 0.926829268292683,
+        "recall": 1.0,
+        "f1": 0.9620253164556962
+      },
+      {
+        "label": 6,
+        "n": 38,
+        "precision": 0.9230769230769231,
+        "recall": 0.9473684210526315,
+        "f1": 0.935064935064935
+      },
+      {
+        "label": 7,
+        "n": 38,
+        "precision": 1.0,
+        "recall": 0.9473684210526315,
+        "f1": 0.972972972972973
+      },
+      {
+        "label": 8,
+        "n": 38,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": 9,
+        "n": 38,
+        "precision": 0.9487179487179487,
+        "recall": 0.9736842105263158,
+        "f1": 0.961038961038961
+      }
+    ],
+    "id_aupr": null,
+    "ood_aupr": null,
+    "fpr_at_known_tpr95": null,
+    "fpr95_scope": "Diagnostic ROC operating point only; not a threshold fitted for deployment or applied to another cohort.",
+    "taxonomy": "All ten known labels, including zero-support labels, enter macro metrics; weighted metrics use empirical known support.",
+    "risk_coverage": [
+      {
+        "coverage": 1.0,
+        "risk": 0.042105263157894736
+      }
+    ],
+    "wilson": {
+      "known_coverage": {
+        "events": 380,
+        "total": 380,
+        "estimate": 1.0,
+        "lower_95": 0.9899920690367933,
+        "upper_95": 1.0
+      },
+      "accepted_known_error": {
+        "events": 16,
+        "total": 380,
+        "estimate": 0.042105263157894736,
+        "lower_95": 0.026080949922370627,
+        "upper_95": 0.067294734222882
+      },
+      "unknown_acceptance": {
+        "events": 0,
+        "total": 0,
+        "estimate": null,
+        "lower_95": null,
+        "upper_95": null
+      }
+    }
+  },
+  "selected_sha256": "98bc8c4ad8ffff0340bd062c77570424fdbd07ecdaa9a6f4f0019fd0dc9647ef",
+  "last_sha256": "9dec8850060c04f9062e56dfd04003ee564b1f5288fb604eab5d0aa42f3853b7",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6568023324012756,
+      "selection_macro_f1": 0.9799925843529849,
+      "selection_nll": 0.2279376466326568,
+      "seconds": 29.367338599986397
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6496777486801147,
+      "selection_macro_f1": 0.9802076381164255,
+      "selection_nll": 0.22727712884952447,
+      "seconds": 28.276003100007074
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6431222758293151,
+      "selection_macro_f1": 0.9802076381164255,
+      "selection_nll": 0.22699545518692016,
+      "seconds": 28.63421560000279
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6360414180755615,
+      "selection_macro_f1": 0.9735023041474655,
+      "selection_nll": 0.22707255318845773,
+      "seconds": 29.30347719998099
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6308452339172363,
+      "selection_macro_f1": 0.9668282218337836,
+      "selection_nll": 0.2282612659290902,
+      "seconds": 27.69308820000151
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6256903121471405,
+      "selection_macro_f1": 0.9668282218337836,
+      "selection_nll": 0.22842403067793815,
+      "seconds": 28.120301899994956
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6231655788421631,
+      "selection_macro_f1": 0.9668282218337836,
+      "selection_nll": 0.22858490643626558,
+      "seconds": 29.106211300008
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6219473414421082,
+      "selection_macro_f1": 0.9668282218337836,
+      "selection_nll": 0.2285680921927506,
+      "seconds": 28.829426000011154
+    }
+  ],
+  "protocol_sha256": "c74c6f3e68b39a49dec1b3e9cccafe4d059dd65405050c1b711ee481b57dace2",
+  "scope": "Post-confirmation exploratory rank ablation on development train/select/audit only; no test evaluation or promotion."
+}

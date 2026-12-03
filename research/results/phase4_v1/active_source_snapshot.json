@@ -1,0 +1,501 @@
+{
+  "scope": "All active Python source parsed; canonical UTF8 LF hashes tolerate checkout line-ending conversion. Not an exhaustive security audit.",
+  "files": [
+    {
+      "path": "nutrivision/__init__.py",
+      "canonical_utf8_lf_sha256": "7a5446f924901ce9d342f699ef945785f1a9d8d8c2898a6a1d54567cac5a3f70"
+    },
+    {
+      "path": "nutrivision/api.py",
+      "canonical_utf8_lf_sha256": "1fa5304ebb46689811a8e787af2d05a225134f89ab3aba4137c5a5efa075b8b2"
+    },
+    {
+      "path": "nutrivision/barcode.py",
+      "canonical_utf8_lf_sha256": "71bad5e2d3a6541c9fdb83bd2113d09aa61c5891c49d422c134b31fe25cdd78a"
+    },
+    {
+      "path": "nutrivision/cli.py",
+      "canonical_utf8_lf_sha256": "354abb72a20130e525041d4b571414fbe0250e1c9f6aec6b5de5fbd3a63df070"
+    },
+    {
+      "path": "nutrivision/core.py",
+      "canonical_utf8_lf_sha256": "fa79f05cd0d6e2cdd7660ddf3f15996a51ed943c2a0a72f3ae89269f9066440b"
+    },
+    {
+      "path": "nutrivision/evaluate.py",
+      "canonical_utf8_lf_sha256": "860ff22cd2687e74b934f738cf740cd228f073aaf50cadd323428c83a64c45e5"
+    },
+    {
+      "path": "nutrivision/evaluate_predictions.py",
+      "canonical_utf8_lf_sha256": "7120dddeeb718ce063966b8cfb885404ea7f1c024958fc9daa0665ac522be3f5"
+    },
+    {
+      "path": "nutrivision/feature_inference.py",
+      "canonical_utf8_lf_sha256": "4d6cffe2f83572fb84bff28984726aaf4a2663d18805a02db4a0b0ae3e19a8e8"
+    },
+    {
+      "path": "nutrivision/inference.py",
+      "canonical_utf8_lf_sha256": "162ebe821446f2430ffc62ec71b9842e948f8d6dbf7f2cbc3ab4f278a642cb80"
+    },
+    {
+      "path": "nutrivision/nutrition_api.py",
+      "canonical_utf8_lf_sha256": "af923b472a2f57121a1ec6851ad1ae2b5dbdd73fd766a1f31862c992b1e91f6b"
+    },
+    {
+      "path": "nutrivision/policy.py",
+      "canonical_utf8_lf_sha256": "524e5de7aef49a7a02c60e892b5b7e8095a49948c24faccd30b488d197fd1ab2"
+    },
+    {
+      "path": "nutrivision/prepare_food101.py",
+      "canonical_utf8_lf_sha256": "fbe3f025d2575e4704ff6100b9ce2f13fed1c1735e4d4d30056cb4658a185180"
+    },
+    {
+      "path": "nutrivision/report.py",
+      "canonical_utf8_lf_sha256": "147ce9a72749e4492a94f3741a13fdbebcd99d4c9b05e9afd0afa7d9ac2e4b07"
+    },
+    {
+      "path": "nutrivision/research_utils.py",
+      "canonical_utf8_lf_sha256": "6b71ca43f26603a9bbbb1603c90adc7bc0f2467a4d8116c99f82971fda990a2d"
+    },
+    {
+      "path": "nutrivision/schemas.py",
+      "canonical_utf8_lf_sha256": "b8a9196d69bc1b5a9e94b60d54f84c58865b6ead39c4bff1f551be948bd7de09"
+    },
+    {
+      "path": "nutrivision/store.py",
+      "canonical_utf8_lf_sha256": "aadd083eb41beed9b8269f61a0f65819aa78218765c6ac1606fdd526da1e9b0c"
+    },
+    {
+      "path": "nutrivision/torch_inference.py",
+      "canonical_utf8_lf_sha256": "7a5b86cc929ea3783a0978ae966d446bee1ec5a45c243808c86d1c5f04260b72"
+    },
+    {
+      "path": "nutrivision/train.py",
+      "canonical_utf8_lf_sha256": "36c762ee197fec4e4b49860575580f7de0f745b90bca00c45b6571ef903b0e0c"
+    },
+    {
+      "path": "research/audit_rejection.py",
+      "canonical_utf8_lf_sha256": "e648a8a981d677cbb0a0c9cf05995bacdcec79f6fee2e7a454a240ef72abfee1"
+    },
+    {
+      "path": "research/fresh_benchmark/__init__.py",
+      "canonical_utf8_lf_sha256": "7bbb4ecc582d54c498c70aa64e45f5da51c17f7f9f7c4a6f75f6a9c97621539e"
+    },
+    {
+      "path": "research/fresh_benchmark/acquire.py",
+      "canonical_utf8_lf_sha256": "41c0e3f95126982c7583a6466c6b89c108a13d6023856d525accdcf984d9f7bb"
+    },
+    {
+      "path": "research/fresh_benchmark/analyze_development.py",
+      "canonical_utf8_lf_sha256": "bf2a838a967d0b694aa3f6d41704f40d1d153cfb7be2267349ccc976f883eb52"
+    },
+    {
+      "path": "research/fresh_benchmark/benchmark.py",
+      "canonical_utf8_lf_sha256": "5743f96cc4dbd4277ca5dda61d70d8b65de2d60128af3c65a7d34898e5c6cb5d"
+    },
+    {
+      "path": "research/fresh_benchmark/export.py",
+      "canonical_utf8_lf_sha256": "f07863acb42ef0034b0969c172f4a6048d2b9620c8929578611ff87d988e1516"
+    },
+    {
+      "path": "research/fresh_benchmark/failure_contact.py",
+      "canonical_utf8_lf_sha256": "a5ab0f261345892968f3211e3542bf165c6492d506900d1f71f5f011a821ab81"
+    },
+    {
+      "path": "research/fresh_benchmark/finish_cpu_study.py",
+      "canonical_utf8_lf_sha256": "7fe0b9e2b89bd0e9c3fe6d7e4d6d26e4ebd5e5061258e471c8533c392c7b15e3"
+    },
+    {
+      "path": "research/fresh_benchmark/prefetch.py",
+      "canonical_utf8_lf_sha256": "1566abbc8926d1c1f3f12451112970ef246cd2b7528aef9f9c595ae96f6d25f9"
+    },
+    {
+      "path": "research/fresh_benchmark/render_diagnostics.py",
+      "canonical_utf8_lf_sha256": "e459a8ec0a0623f85ca64a16ae59d6f5a21846785a36e92e51e370dcdf403a87"
+    },
+    {
+      "path": "research/fresh_benchmark/report.py",
+      "canonical_utf8_lf_sha256": "521971b3c8f67cb7d829199dca1d636b2b8d4a26a2b841d865d1ddcf4a856861"
+    },
+    {
+      "path": "research/fresh_benchmark/run_cpu_ablations.py",
+      "canonical_utf8_lf_sha256": "e6c7ef446554bbd117e8d6451f039d0927c375707fd31634b4707501c452274e"
+    },
+    {
+      "path": "research/fresh_benchmark/run_local_pilot.py",
+      "canonical_utf8_lf_sha256": "0cd55898e5c584926d997896148ee22a24883bb276e123df3bfa00d2066b9c82"
+    },
+    {
+      "path": "research/fresh_benchmark/summarize_pilot.py",
+      "canonical_utf8_lf_sha256": "9b0ba4c0e4110a62eaa1de3f34e81e2c4921b12c9998bc53b59515351ec50b06"
+    },
+    {
+      "path": "research/fresh_benchmark/test_benchmark.py",
+      "canonical_utf8_lf_sha256": "2de4dfb1179a4ed6a8f492f1f53557ef9b66c586b75d5e14639b3a9d4ccc985f"
+    },
+    {
+      "path": "research/fresh_benchmark/validate_data.py",
+      "canonical_utf8_lf_sha256": "0216ed6fe4c9b1de7f1cb6ee47199b1a3ffdcafde201b44ea4612c97d59a0d11"
+    },
+    {
+      "path": "research/fresh_benchmark/verify_pilot_application.py",
+      "canonical_utf8_lf_sha256": "eb637d80ebaba741e506c9f8ab5389fcf1689de599ad3b1805582dee164bb68e"
+    },
+    {
+      "path": "research/phase2/__init__.py",
+      "canonical_utf8_lf_sha256": "41fe658d2088398c3f0dd6d262fd1d95c6d0c49655dc674a54ff4d1093ef571e"
+    },
+    {
+      "path": "research/phase2/adapt.py",
+      "canonical_utf8_lf_sha256": "216edae07665ee500b0cfff62a4a0e0f184574bd6c616cd48dbe4c23fbcf513d"
+    },
+    {
+      "path": "research/phase2/analyze.py",
+      "canonical_utf8_lf_sha256": "a1ca131109661d998ec059ae4dd25ff12389681e9f92e35a87e8fb33c99c422d"
+    },
+    {
+      "path": "research/phase2/cache_features.py",
+      "canonical_utf8_lf_sha256": "b8c3584aa6d75584289b9bab15f1412905d015a2c241f8fd115674621c2b9ece"
+    },
+    {
+      "path": "research/phase2/common.py",
+      "canonical_utf8_lf_sha256": "1300df239c4be6ae0f3628bba79595bc5203d4aa1b78c8534a5fac95b6a2375e"
+    },
+    {
+      "path": "research/phase2/data_ablation.py",
+      "canonical_utf8_lf_sha256": "10a7c036561e089450a477ddde8fd726f03334beece9c1155c8481bd9d0004fb"
+    },
+    {
+      "path": "research/phase2/diagnose_pilot.py",
+      "canonical_utf8_lf_sha256": "fca49f0e4fd748e311913a106d1fab261a9401b28d4f9b549d3ae4194a29581b"
+    },
+    {
+      "path": "research/phase2/export_candidate.py",
+      "canonical_utf8_lf_sha256": "4e20ce326e653c40e549f91775ebfd21ff09c67d89d0f021fccaa9ed748da0e3"
+    },
+    {
+      "path": "research/phase2/figures.py",
+      "canonical_utf8_lf_sha256": "198d45b4e68a381c6382ce0c4f466d05cda57ce6421376e6927e79ff4de9c781"
+    },
+    {
+      "path": "research/phase2/finish.py",
+      "canonical_utf8_lf_sha256": "bbb04babd9170efc527062b25663280e8c0521772cd57f44a8720d273868379c"
+    },
+    {
+      "path": "research/phase2/io.py",
+      "canonical_utf8_lf_sha256": "de084f322097ea47851920295a9d878dabcef782d5b193d626f950abd2d6b7b3"
+    },
+    {
+      "path": "research/phase2/prepare_audit.py",
+      "canonical_utf8_lf_sha256": "4b773e8128f4a3e4a90afef6c001a340f68c41fa8bd87b3e463cca10e5fd90b0"
+    },
+    {
+      "path": "research/phase2/probe_refit.py",
+      "canonical_utf8_lf_sha256": "d640ed10e0c978ef8ed0c90ab15904ba582a19b1922ba81ae731d67342274205"
+    },
+    {
+      "path": "research/phase2/publish.py",
+      "canonical_utf8_lf_sha256": "609f9d8c331b7d53f28f7579e108c2e3ce34eaeedb9e4acdb983a64cb00999b8"
+    },
+    {
+      "path": "research/phase2/reanalyze.py",
+      "canonical_utf8_lf_sha256": "6fb79c7be3fb0c25231ddc0e066a79a6f56c372465016e05f27ec318b78ea814"
+    },
+    {
+      "path": "research/phase2/reconstruct.py",
+      "canonical_utf8_lf_sha256": "f7f6c00e7e86275fe0e510702e470341740ac73168065f4294a167b666c79ced"
+    },
+    {
+      "path": "research/phase2/rejection.py",
+      "canonical_utf8_lf_sha256": "7f1ec9e440125a93fea02fd4c18dfbef83866da24056451f7046caf850f279bd"
+    },
+    {
+      "path": "research/phase2/report.py",
+      "canonical_utf8_lf_sha256": "6e4f2de9c56b2cb9d61846ed56832f5221668d13cbe383e290bb20f66d912fda"
+    },
+    {
+      "path": "research/phase2/review_cases.py",
+      "canonical_utf8_lf_sha256": "c7234d48314a412b93c6feba54465a2340d6be49e23e23160d50d1266e944467"
+    },
+    {
+      "path": "research/phase2/select.py",
+      "canonical_utf8_lf_sha256": "65d30d92bd5da44b0b77bcc2f34733cd76dc14dbb0747d06171806c651c3c1fc"
+    },
+    {
+      "path": "research/phase2/status.py",
+      "canonical_utf8_lf_sha256": "7961bc80f0e514cb56d3cb55c1154dbe78875348187dc1534c3e8295da31441c"
+    },
+    {
+      "path": "research/phase2/train_cached.py",
+      "canonical_utf8_lf_sha256": "1d87a09e34eac08233fbd360d5bfbd263091b42950fc26ae2175c75b72ac2648"
+    },
+    {
+      "path": "research/phase2/verify_candidate.py",
+      "canonical_utf8_lf_sha256": "85f6d8db8bdaccead848e40d615a16aa6d3bb0730ccb4f7622cd61dceb66a0ea"
+    },
+    {
+      "path": "research/phase2/verify_evidence.py",
+      "canonical_utf8_lf_sha256": "932d9b68657bf03ba200d9e77897b5714d8779aa2f66e463cb07a837793f4777"
+    },
+    {
+      "path": "research/phase2/verify_reconstruction.py",
+      "canonical_utf8_lf_sha256": "651d5538311628e5d957ca27b984cba49dd397a5f4acbb72eff0a501e11a7d88"
+    },
+    {
+      "path": "research/phase3/__init__.py",
+      "canonical_utf8_lf_sha256": "0df3f1deea74ed9f08d0bfd3d0013a054840f7de08e8a536611069fb419179cc"
+    },
+    {
+      "path": "research/phase3/acquire_external.py",
+      "canonical_utf8_lf_sha256": "7930d4214f5c5c29d40cd04e5036944c464355a822f8bd945c02b784a4c31dd8"
+    },
+    {
+      "path": "research/phase3/audit.py",
+      "canonical_utf8_lf_sha256": "79eced85c655beef35fad01b12c88d31ee9b245596899d535de812571d58642a"
+    },
+    {
+      "path": "research/phase3/common.py",
+      "canonical_utf8_lf_sha256": "77f24c86582a1f72c67877a9acbdf8f9961544b95e159f23d3095f5b2ef0983d"
+    },
+    {
+      "path": "research/phase3/evaluate.py",
+      "canonical_utf8_lf_sha256": "191c4a8f39521134c6fba7c9e3ab30591f3aba10bf2c3839c51e9aa03b487234"
+    },
+    {
+      "path": "research/phase3/export_peft.py",
+      "canonical_utf8_lf_sha256": "c0e1eb71249a04511e10c386d36fda40e735f4ddd1ad49fa1f97e69d0a783186"
+    },
+    {
+      "path": "research/phase3/freeze.py",
+      "canonical_utf8_lf_sha256": "b5f38a5acaaebdc62d118e452351dbd9ae97f9af2c45bcab01329a764d0e2056"
+    },
+    {
+      "path": "research/phase3/label_review_decisions.py",
+      "canonical_utf8_lf_sha256": "dc6fe52c3688307fbd23020fcc9f5a18f52fe16af46b825b00f91f8eb0eff748"
+    },
+    {
+      "path": "research/phase3/peft.py",
+      "canonical_utf8_lf_sha256": "112d03f8ee95b2134db73a898e064528fb95d0c219bf0ca446097b56cce910a2"
+    },
+    {
+      "path": "research/phase3/publish.py",
+      "canonical_utf8_lf_sha256": "72411241952a1a09e290abbb9f26fbd7011a13fcb505b7e15e47a4f80b6d285a"
+    },
+    {
+      "path": "research/phase3/report.py",
+      "canonical_utf8_lf_sha256": "91db31f628398c1cab446d6f38a50239f6537042c2a495e281d23901b5d79418"
+    },
+    {
+      "path": "research/phase3/review_external.py",
+      "canonical_utf8_lf_sha256": "89e4cd1c32c1d1e460e066c80770cf7e3d9c6a73ac8ce9b43c017c646fa3d8db"
+    },
+    {
+      "path": "research/phase3/serve.py",
+      "canonical_utf8_lf_sha256": "88d81f9c9b0b205d07accb1b58ea7639240460679a0e42ea94fd181c04fbba4f"
+    },
+    {
+      "path": "research/phase3/statistics.py",
+      "canonical_utf8_lf_sha256": "b3eabd7fe032631c2c94fcc3365ba7c176fdc0e07905d95e4f0ca49d0636b565"
+    },
+    {
+      "path": "research/phase3/stress.py",
+      "canonical_utf8_lf_sha256": "e598cc6111ebda40b015498079d7cb64db0cbdac9e380217ac36333884e44dff"
+    },
+    {
+      "path": "research/phase3/verify_evidence.py",
+      "canonical_utf8_lf_sha256": "1fcbc5133d99a8b100b20655b6d5782f5fa5365203a04db4273418d24f7a738a"
+    },
+    {
+      "path": "research/phase3/verify_http.py",
+      "canonical_utf8_lf_sha256": "71f7430af88c73d55079c50b57ef512be7a9b6d4ce1b46e79c1641baa27e62dc"
+    },
+    {
+      "path": "research/phase4/__init__.py",
+      "canonical_utf8_lf_sha256": "4c15f9de51dcc64ffe8d7cd2553b1e7eab5aa4c23c53678ae65cb5c95bbbebec"
+    },
+    {
+      "path": "research/phase4/acquire.py",
+      "canonical_utf8_lf_sha256": "e0a0327b08414a1afb5fdf5a2d2464f0489af5ef71aa05a86d04f3003a1ed94a"
+    },
+    {
+      "path": "research/phase4/acquire_barcode.py",
+      "canonical_utf8_lf_sha256": "0c427fb4e4b04cf2ebcfe356c04f0efda480c527100eefd0bbb6766765d36838"
+    },
+    {
+      "path": "research/phase4/adapt.py",
+      "canonical_utf8_lf_sha256": "b64757b313d44380d396dbb9f43e38f7b2a69d47f4d4e709cda9be506640d67d"
+    },
+    {
+      "path": "research/phase4/analyze.py",
+      "canonical_utf8_lf_sha256": "69fa9c16ac79e84a91a3f1f0515ec8a78820a4386b4f765ab08ab774b576a51b"
+    },
+    {
+      "path": "research/phase4/analyze_adaptation.py",
+      "canonical_utf8_lf_sha256": "6253c9c059dbf4b95086d9a4cfecc552e3fac697048ce152cea624ccb9446aa7"
+    },
+    {
+      "path": "research/phase4/analyze_rank.py",
+      "canonical_utf8_lf_sha256": "3b4f9ed5485e93f7e54a250e55adba42547532fc6fe437aa1620b11753151bf8"
+    },
+    {
+      "path": "research/phase4/application.py",
+      "canonical_utf8_lf_sha256": "85607c845b71a8ff25882bc1a9d3a81eacc64c0cc28a11e53e0705b8d8094473"
+    },
+    {
+      "path": "research/phase4/audit_data.py",
+      "canonical_utf8_lf_sha256": "d9e8746fa8f4cd29a39b34b7b29ba7cc1b157258ce156a67a212a6b171549487"
+    },
+    {
+      "path": "research/phase4/barcode_check.py",
+      "canonical_utf8_lf_sha256": "cfb96b5bc4381f272c0d553fd90b414f00eded7bce21092fc9930151a4204143"
+    },
+    {
+      "path": "research/phase4/blinded_decisions.py",
+      "canonical_utf8_lf_sha256": "f7cbd290a8e4c569185f0bb510f951f142745c8a28895ecbbe34b3fc3e40151e"
+    },
+    {
+      "path": "research/phase4/camera_barcode.py",
+      "canonical_utf8_lf_sha256": "1ccec85dfd61c8c4314bf17cf00b67ad5e35746db5629e8e71d0e25faa4d7d03"
+    },
+    {
+      "path": "research/phase4/clean_probe.py",
+      "canonical_utf8_lf_sha256": "a7f345d794ad04c22de474af7bb2d4e24e5df376f51b539c75e8a12582f54d91"
+    },
+    {
+      "path": "research/phase4/common.py",
+      "canonical_utf8_lf_sha256": "6b2b7397cec38c5331298ffd7f276d6e6a8277eae05e5475dd9c4012958c4d99"
+    },
+    {
+      "path": "research/phase4/figures.py",
+      "canonical_utf8_lf_sha256": "4fc26cbb5b83363effc2758e2d37418c49c6d6ae6f6ad649db571c8d682d8623"
+    },
+    {
+      "path": "research/phase4/finalize.py",
+      "canonical_utf8_lf_sha256": "29cd7431fac19544f9d10afaef25f9af83a8dce2b0b84b8a00bfda8f72fbfb3c"
+    },
+    {
+      "path": "research/phase4/handoff.py",
+      "canonical_utf8_lf_sha256": "ff05628766ad4ecf0dfee382d8fcce6adbb64796c8544d514f6343eaf899bcf0"
+    },
+    {
+      "path": "research/phase4/infer.py",
+      "canonical_utf8_lf_sha256": "bfcad1d871d4ceae1ba9e4d11e2fac2e6a82da52d1d719e8623b643ca75c02b4"
+    },
+    {
+      "path": "research/phase4/integrate.py",
+      "canonical_utf8_lf_sha256": "db7df34d3fa92f5d5d9a4e0e02a94a90b8a9b708522a4947ca506da9b49ad53e"
+    },
+    {
+      "path": "research/phase4/metrics.py",
+      "canonical_utf8_lf_sha256": "a24d2770d11af81634ddef578ec3a789d10aa2f0042b483e03462cc75f19e306"
+    },
+    {
+      "path": "research/phase4/notebook.py",
+      "canonical_utf8_lf_sha256": "8fb9031702ae90ddb423579e9aacec785af4d62a9271f15266e6485ce4f43413"
+    },
+    {
+      "path": "research/phase4/pipeline_parity.py",
+      "canonical_utf8_lf_sha256": "d132cc979aa502980807ce198b33bd2cede6f2e882371e8f3989740811470dbf"
+    },
+    {
+      "path": "research/phase4/plan.py",
+      "canonical_utf8_lf_sha256": "f1488e04a5e27f354611a36b6e7b23036bd40846064f2d04f73d7271622cdadc"
+    },
+    {
+      "path": "research/phase4/rank_ablation.py",
+      "canonical_utf8_lf_sha256": "9d6b73e2228ce00aae7db138f382f55d6f86a61a05d8f9e5600ac198ccfdef06"
+    },
+    {
+      "path": "research/phase4/record_git_release.py",
+      "canonical_utf8_lf_sha256": "6c34fb8fcd67aa189601a4e245c5c39c1eeff117cb8f07091a47d726342e7de0"
+    },
+    {
+      "path": "research/phase4/resources.py",
+      "canonical_utf8_lf_sha256": "582cfb7aa717e22df4bb0878a998d17863eb178cbfe2934f903f8787da83b961"
+    },
+    {
+      "path": "research/phase4/review.py",
+      "canonical_utf8_lf_sha256": "2eaa9af370e8a3096e01fe8d3de48736be35251eb0254870e547aa9df3000942"
+    },
+    {
+      "path": "research/phase4/robustness.py",
+      "canonical_utf8_lf_sha256": "ea469bb7f0a713660c4ddbc6f6335be10170073753a83b440855a0b9ebe10660"
+    },
+    {
+      "path": "research/phase4/select.py",
+      "canonical_utf8_lf_sha256": "d5922fad2f2021f68d3dcaa3a41cb572e62b69185456daa540b6db5fc6e7c2f2"
+    },
+    {
+      "path": "research/phase4/server.py",
+      "canonical_utf8_lf_sha256": "37a87a73e2a5e1946091f473c87765a2ebc37e90459cd4144c927bfb2ac1e5e0"
+    },
+    {
+      "path": "research/phase4/services.py",
+      "canonical_utf8_lf_sha256": "eae0b3e6cb53dc5269d2bad87125b6479f598f17822739ab2963bf058ea299e4"
+    },
+    {
+      "path": "research/phase4/uncertainty.py",
+      "canonical_utf8_lf_sha256": "d168df4f93a329b7d8718dba19e264290be8fb72780f38d57d323b1e54b928aa"
+    },
+    {
+      "path": "research/phase4/verify_release.py",
+      "canonical_utf8_lf_sha256": "97e1f61ded9615df1cca27b262a7332840a414a990e7c0958d2950cffe8b9497"
+    },
+    {
+      "path": "research/source_inventory.py",
+      "canonical_utf8_lf_sha256": "3d9d8889b9af41a390497f96a87e67db82893b65aa3f51407ba7bf98eec0f8a0"
+    },
+    {
+      "path": "research/verify_evidence.py",
+      "canonical_utf8_lf_sha256": "325d6bc6d89dc8d6efcdd8717742eb428c1df13ec838c02ae4c4ff21527e26f6"
+    },
+    {
+      "path": "research/verify_published_results.py",
+      "canonical_utf8_lf_sha256": "73377f268ae265ca41b819e810f3980c432814c5d96cdc8a467074a24edbe338"
+    },
+    {
+      "path": "research/verify_software.py",
+      "canonical_utf8_lf_sha256": "9ee1bf0749c477ed7feb6bcaae08691933f3514fcd41eadbc0a46f6d811cc363"
+    },
+    {
+      "path": "research/view_score_study.py",
+      "canonical_utf8_lf_sha256": "7bf356f1b4355ea057284e9cae0d43ab128498aeda1cdf2e1075e9b6cd89a29f"
+    },
+    {
+      "path": "tests/__init__.py",
+      "canonical_utf8_lf_sha256": "eb524fbb292ded7e99ccc49499e59a72f09d78b9faea5d791e309906312669a2"
+    },
+    {
+      "path": "tests/smoke_training.py",
+      "canonical_utf8_lf_sha256": "f40b377ec368dbd6e08edeabacd9daf272da68cd2b7a60dd03e0f63277c4c8a0"
+    },
+    {
+      "path": "tests/test_application.py",
+      "canonical_utf8_lf_sha256": "9eae0beb799d185b92502511b93de6b5a8175a46c708c95a8d408a775490a91f"
+    },
+    {
+      "path": "tests/test_final_pipeline.py",
+      "canonical_utf8_lf_sha256": "ea66f69cf49ceb66691c94a0621e4ca0debfd02c083c16c0549f79cfb59c2cfb"
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "canonical_utf8_lf_sha256": "92f1a552ad9aebe4ad23719fbca1b675e640b76334bb01a587de6462cc7d2a16"
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "canonical_utf8_lf_sha256": "968ed7a5f876323e16fcdb0a6252e5828a4e4db75abb9b51a3787fb1d8505fad"
+    },
+    {
+      "path": "tests/test_phase4.py",
+      "canonical_utf8_lf_sha256": "1f97fb008c40df9954c7c562abf2bc856f7ace1af8e0b7e7eaec719b9b5bbc27"
+    },
+    {
+      "path": "tests/test_torch_contract.py",
+      "canonical_utf8_lf_sha256": "007753db68ba3d7dcab2c1af3d7194195c24c58e2b4943a96051834bd4b7641a"
+    },
+    {
+      "path": "research/phase4/CPU_Validation.ipynb",
+      "canonical_utf8_lf_sha256": "6ade4c608e91e55edafdf9cba7794c410b5b80dd8c7192d6240e441b65baef5d"
+    }
+  ]
+}

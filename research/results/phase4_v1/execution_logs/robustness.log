@@ -1,0 +1,40 @@
+python : Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:37
++ ... ch_deps;.'; python -m research.phase4.robustness *> runs/phase4_v1/ro ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Robustness clean complete
+Robustness blur_1 complete
+Robustness blur_2 complete
+Robustness blur_4 complete
+Robustness resolution_112 complete
+Robustness resolution_56 complete
+Robustness resolution_28 complete
+Robustness jpeg_60 complete
+Robustness jpeg_30 complete
+Robustness jpeg_10 complete
+Robustness brightness_0.4 complete
+Robustness brightness_0.7 complete
+Robustness brightness_1.4 complete
+Robustness brightness_1.8 complete
+Robustness warm_mild complete
+Robustness warm_strong complete
+Robustness cool_mild complete
+Robustness cool_strong complete
+Robustness occlusion_0.1 complete
+Robustness occlusion_0.25 complete
+Robustness occlusion_0.4 complete
+Robustness border_gray complete
+Robustness border_noise complete

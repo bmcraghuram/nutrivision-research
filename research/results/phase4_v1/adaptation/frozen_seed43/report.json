@@ -1,0 +1,117 @@
+{
+  "configuration": {
+    "methods": [
+      "frozen",
+      "lora",
+      "adapter",
+      "partial",
+      "progressive",
+      "discriminative"
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "train_per_class": 25,
+    "selection_per_class": 15,
+    "epochs": 8,
+    "batch_size": 16,
+    "head_lr": 0.0003,
+    "late_lr": 3e-05,
+    "early_lr": 3e-06,
+    "peft_lr": 0.0003,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.1,
+    "initialization": "Same Phase2 official encoder and seed42 trained head for every method; seed changes ordering and PEFT initialization only; no new end-to-end head training claim",
+    "scope": "250 training / 150 select / remaining known development audit; warm-start adaptation, not a larger-data independent classifier benchmark. Frozen features and frozen encoder prefix cached exactly; eight epochs with curves, no convergence claim.",
+    "method": "frozen",
+    "seed": 43,
+    "records_sha256": "2fd4a9767092fc477d22c58ca6265ba48784cb5e18f74c0a7de03663bb5ab3bf",
+    "train_n": 250,
+    "select_n": 150,
+    "audit_n": 380,
+    "selection": "Maximum development select macro-F1; ties earliest epoch; no confirmation use"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6567607860565186,
+      "selection_macro_f1": 0.9866518353726363,
+      "selection_nll": 0.22910899718224134,
+      "seconds": 0.06127509998623282,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.655455192565918,
+      "selection_macro_f1": 0.9866518353726363,
+      "selection_nll": 0.22918927609715373,
+      "seconds": 0.049194599996553734,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6545346574783325,
+      "selection_macro_f1": 0.9866518353726363,
+      "selection_nll": 0.22917834705134651,
+      "seconds": 0.053249399992637336,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6536761920452118,
+      "selection_macro_f1": 0.9866518353726363,
+      "selection_nll": 0.22919433079898605,
+      "seconds": 0.051535200007492676,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6531428494453431,
+      "selection_macro_f1": 0.9799925843529849,
+      "selection_nll": 0.2292562052469752,
+      "seconds": 0.05877179998788051,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.652640659570694,
+      "selection_macro_f1": 0.9799925843529849,
+      "selection_nll": 0.22925163270392934,
+      "seconds": 0.06548140000086278,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6523952758312226,
+      "selection_macro_f1": 0.9799925843529849,
+      "selection_nll": 0.2292633426903885,
+      "seconds": 0.07905800000298768,
+      "trainable_parameters": 3850
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6522762463092804,
+      "selection_macro_f1": 0.9799925843529849,
+      "selection_nll": 0.22926511818611256,
+      "seconds": 0.05642129998886958,
+      "trainable_parameters": 3850
+    }
+  ],
+  "selected_macro_f1": 0.9866518353726363,
+  "audit": {
+    "macro_f1": 0.9579986381785183,
+    "accuracy": 0.9578947368421052,
+    "nll": 0.25681041716106745,
+    "brier": 0.09064565643126571,
+    "ece": 0.13436294168242277,
+    "known_coverage": 1.0,
+    "accepted_known_error": 0.042105263157894736,
+    "unknown_acceptance": null,
+    "ood_auroc": null
+  },
+  "selected_sha256": "da544e17689ab00829b9619a89175262d7786cfd86e06cc53fc4a70fad1fa417",
+  "last_sha256": "3e60ff443efbd422cae3555b37ab56d97669df4c6c88ee678e09f6a653d61fb0",
+  "scope": "Warm-start adaptation; previously inspected development audit only; not confirmation or converged full-data training."
+}

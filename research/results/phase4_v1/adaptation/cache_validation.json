@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "n": 780,
+  "dimensions": [
+    257,
+    384
+  ],
+  "depths": [
+    6,
+    10
+  ],
+  "seconds_this_resume": 13.892277200007811,
+  "maximum_logit_difference": 0.0,
+  "scope": "Frozen prefix caching is numerically equivalent before adaptation; cache reused only for blocks that remain frozen."
+}

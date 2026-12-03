@@ -1,0 +1,338 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0"
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0"
+  },
+  {
+    "name": "asttokens",
+    "version": "3.0.2"
+  },
+  {
+    "name": "attrs",
+    "version": "26.1.0"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20"
+  },
+  {
+    "name": "click",
+    "version": "8.5.1"
+  },
+  {
+    "name": "cloudpickle",
+    "version": "3.1.3"
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6"
+  },
+  {
+    "name": "comm",
+    "version": "0.2.3"
+  },
+  {
+    "name": "contourpy",
+    "version": "1.4.0"
+  },
+  {
+    "name": "cycler",
+    "version": "0.12.1"
+  },
+  {
+    "name": "debugpy",
+    "version": "1.8.22"
+  },
+  {
+    "name": "executing",
+    "version": "2.3.0"
+  },
+  {
+    "name": "fastapi",
+    "version": "0.165.0"
+  },
+  {
+    "name": "fastjsonschema",
+    "version": "2.22.3"
+  },
+  {
+    "name": "filelock",
+    "version": "4.3.2"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.69.1"
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.9.0"
+  },
+  {
+    "name": "greenlet",
+    "version": "3.5.6"
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0"
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9"
+  },
+  {
+    "name": "httpx",
+    "version": "0.29.0"
+  },
+  {
+    "name": "idna",
+    "version": "3.20"
+  },
+  {
+    "name": "ipykernel",
+    "version": "7.4.0"
+  },
+  {
+    "name": "ipython",
+    "version": "9.19.1"
+  },
+  {
+    "name": "ipython_pygments_lexers",
+    "version": "1.1.1"
+  },
+  {
+    "name": "jedi",
+    "version": "0.20.1"
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6"
+  },
+  {
+    "name": "joblib",
+    "version": "1.6.0"
+  },
+  {
+    "name": "jsonschema",
+    "version": "4.26.0"
+  },
+  {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1"
+  },
+  {
+    "name": "jupyter_client",
+    "version": "8.10.0"
+  },
+  {
+    "name": "jupyter_core",
+    "version": "5.9.1"
+  },
+  {
+    "name": "kiwisolver",
+    "version": "1.5.1"
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.4"
+  },
+  {
+    "name": "matplotlib",
+    "version": "3.11.2"
+  },
+  {
+    "name": "matplotlib-inline",
+    "version": "0.2.2"
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0"
+  },
+  {
+    "name": "narwhals",
+    "version": "2.30.0"
+  },
+  {
+    "name": "nbclient",
+    "version": "0.11.0"
+  },
+  {
+    "name": "nbformat",
+    "version": "5.11.1"
+  },
+  {
+    "name": "nest-asyncio2",
+    "version": "1.7.4"
+  },
+  {
+    "name": "networkx",
+    "version": "3.7"
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.5"
+  },
+  {
+    "name": "nutrivision-research",
+    "version": "3.0.0"
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.1.0.95"
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.45.3"
+  },
+  {
+    "name": "packaging",
+    "version": "26.4"
+  },
+  {
+    "name": "parso",
+    "version": "0.8.7"
+  },
+  {
+    "name": "pillow",
+    "version": "12.3.0"
+  },
+  {
+    "name": "pip",
+    "version": "26.2.1"
+  },
+  {
+    "name": "platformdirs",
+    "version": "4.14.9"
+  },
+  {
+    "name": "playwright",
+    "version": "1.65.3"
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.53"
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2"
+  },
+  {
+    "name": "pure_eval",
+    "version": "0.2.4"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4"
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5"
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0"
+  },
+  {
+    "name": "pyparsing",
+    "version": "3.3.3"
+  },
+  {
+    "name": "python-barcode",
+    "version": "0.16.1"
+  },
+  {
+    "name": "python-dateutil",
+    "version": "4.0.0"
+  },
+  {
+    "name": "python-multipart",
+    "version": "0.0.34"
+  },
+  {
+    "name": "pyzbar",
+    "version": "0.1.9"
+  },
+  {
+    "name": "pyzmq",
+    "version": "27.3.0"
+  },
+  {
+    "name": "referencing",
+    "version": "0.37.0"
+  },
+  {
+    "name": "rpds-py",
+    "version": "2026.9.1"
+  },
+  {
+    "name": "scikit-learn",
+    "version": "1.9.1"
+  },
+  {
+    "name": "scipy",
+    "version": "1.18.1"
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1"
+  },
+  {
+    "name": "stack-data",
+    "version": "0.6.3"
+  },
+  {
+    "name": "starlette",
+    "version": "1.10.0"
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0"
+  },
+  {
+    "name": "threadpoolctl",
+    "version": "3.8.0"
+  },
+  {
+    "name": "torch",
+    "version": "2.15.0"
+  },
+  {
+    "name": "torchvision",
+    "version": "0.29.2"
+  },
+  {
+    "name": "tornado",
+    "version": "6.6.2"
+  },
+  {
+    "name": "traitlets",
+    "version": "5.16.1"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0"
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5"
+  },
+  {
+    "name": "tzdata",
+    "version": "2026.6"
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.55.0"
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.9.5"
+  }
+]

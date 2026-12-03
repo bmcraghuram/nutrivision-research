@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "expected_visible_code": "8885011233881",
+  "default_codes": [
+    "8885011233881"
+  ],
+  "opencv_fallback_codes": [
+    "8885011233881"
+  ],
+  "photo": {
+    "path": "data/phase4_barcodes/199092270.jpg",
+    "sample_id": "commons:199092270",
+    "sha256": "cb8293ead667b6ea762c3c4c25861c53423f03c0043583cb97d3971684ff2408",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Justanothersgwikieditor",
+      "credit": "Own work",
+      "capture_date": "2026-09-06",
+      "camera_metadata": {
+        "Make": "Google",
+        "Model": "Pixel 9",
+        "DateTime": "2026:09:06 18:43:06",
+        "DateTimeOriginal": "2026:09:06 18:43:06",
+        "DateTimeDigitized": "2026:09:06 18:43:06"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "BCRS eligible bottles with a sticker printed with a barcode and \"10\u20b5 SG return\" Deposit Mark",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "1cc2b9b053ccb70a8cd78faa5e0ab45b8be923f4",
+      "upload_timestamp": "2026-09-08T04:31:57Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg/1920px-PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 199092270,
+      "title": "File:PET bottles with BCRS return mark and barcode on a sticker JASWE.jpg"
+    }
+  },
+  "candidate_count": 12,
+  "image_sha256": "cb8293ead667b6ea762c3c4c25861c53423f03c0043583cb97d3971684ff2408",
+  "scope": "One purposively chosen genuine package photograph with visible text; observed decoder output corroborated visually. Retrospective functional check, not a blinded accuracy study, independent food cohort or camera-device acquisition test. Most title-query candidates were unrelated Oslo buildings."
+}

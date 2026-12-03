@@ -1,0 +1,2652 @@
+[
+  {
+    "sample_id": "commons:156370936",
+    "path": "data/phase4_external/156370936.jpg",
+    "source_class": "apple_pie",
+    "kind": "known",
+    "label": 0,
+    "sha256": "372085831d3d223d1706c36a9fddd9db3ae6b0b67b256c85324014257e2dabb2",
+    "fingerprints": {
+      "sha256": "372085831d3d223d1706c36a9fddd9db3ae6b0b67b256c85324014257e2dabb2",
+      "pixel_sha256": "46c301fb340e122bc32dbdc02c4c9de75caaa97adb1feb57eb3d4e05f46e2bfc",
+      "dhash": "17387444454567703539",
+      "width": 1280,
+      "height": 1700
+    },
+    "group": "c852e354831cf139",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Andy Li",
+      "credit": "Own work",
+      "capture_date": "2024-11-27",
+      "camera_metadata": {
+        "Make": "Google",
+        "Model": "Pixel 8 Pro",
+        "DateTime": "2024:11:27 16:35:00",
+        "DateTimeOriginal": "2024:11:27 16:35:00",
+        "DateTimeDigitized": "2024:11:27 16:35:00"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Cafe 't Papeneiland's homemade apple pie with whipped cream",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Homemade_apple_pie_with_whipped_cream_-_Cafe%27t_Papeneiland_2024-11-27.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Homemade_apple_pie_with_whipped_cream_-_Cafe%27t_Papeneiland_2024-11-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "48c4993703f81094ec4f2912e765acc0012c4333",
+      "upload_timestamp": "2024-12-06T22:53:12Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Homemade_apple_pie_with_whipped_cream_-_Cafe%27t_Papeneiland_2024-11-27.jpg/1280px-Homemade_apple_pie_with_whipped_cream_-_Cafe%27t_Papeneiland_2024-11-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 156370936,
+      "title": "File:Homemade apple pie with whipped cream - Cafe't Papeneiland 2024-11-27.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 8,
+      "known_labels": [
+        "apple_pie"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:152900820",
+    "path": "data/phase4_external/152900820.jpg",
+    "source_class": "apple_pie",
+    "kind": "known",
+    "label": 0,
+    "sha256": "a63ce0c1c15fb8e03ca46a9e42dd2feddfb6659039e07d05d8110ea5b9739175",
+    "fingerprints": {
+      "sha256": "a63ce0c1c15fb8e03ca46a9e42dd2feddfb6659039e07d05d8110ea5b9739175",
+      "pixel_sha256": "1e2d4cb72f92aae545fcd746da2b7397d86a2a1a203951a5155b9ef276888a6f",
+      "dhash": "16489563773467686953",
+      "width": 1280,
+      "height": 721
+    },
+    "group": "0032584424c75396",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Alexis Doine",
+      "credit": "Own work",
+      "capture_date": "2024-09-13",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 15",
+        "DateTime": "2024:09:19 21:53:17",
+        "DateTimeOriginal": "2024:09:13 17:12:02",
+        "DateTimeDigitized": "2024:09:13 17:12:02"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Apple pie, The Apple Pan (Sept. 2024).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Apple_pie,_The_Apple_Pan_(Sept._2024).JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Apple_pie%2C_The_Apple_Pan_%28Sept._2024%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "6ae645aa9f9087e9dc28d4ca88caaffe14f5f888",
+      "upload_timestamp": "2024-09-20T05:00:22Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Apple_pie%2C_The_Apple_Pan_%28Sept._2024%29.JPG/1280px-Apple_pie%2C_The_Apple_Pan_%28Sept._2024%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 152900820,
+      "title": "File:Apple pie, The Apple Pan (Sept. 2024).JPG"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 11,
+      "known_labels": [
+        "apple_pie",
+        "ice_cream"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:185591547",
+    "path": "data/phase4_external/185591547.jpg",
+    "source_class": "chicken_curry",
+    "kind": "known",
+    "label": 2,
+    "sha256": "0ebe0250876a64c155f0ed920b7c00806873a33fc9c1fec93de91293fce53fd6",
+    "fingerprints": {
+      "sha256": "0ebe0250876a64c155f0ed920b7c00806873a33fc9c1fec93de91293fce53fd6",
+      "pixel_sha256": "baafc0f6f9cfdf36f92dcb8935a165900b7fe03f8ab0e2703e73c21b5fde701a",
+      "dhash": "3695715399482563548",
+      "width": 1280,
+      "height": 964
+    },
+    "group": "e742a790b795c294",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ralff Nestor Nacor",
+      "credit": "Own work",
+      "capture_date": "2026-03-03",
+      "camera_metadata": {
+        "Model": "moto g34 5G",
+        "Make": "motorola",
+        "DateTime": "2026:03:03 22:34:45",
+        "DateTimeOriginal": "2026:03:03 22:34:45",
+        "DateTimeDigitized": "2026:03:03 22:34:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Chicken Curry Meal, Mar 2026",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Curry_Meal,_Mar_2026.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chicken_Curry_Meal%2C_Mar_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "1e0e856c137837413cf9d4af88e90fb6fd114351",
+      "upload_timestamp": "2026-03-06T14:51:14Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Chicken_Curry_Meal%2C_Mar_2026.jpg/1280px-Chicken_Curry_Meal%2C_Mar_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 185591547,
+      "title": "File:Chicken Curry Meal, Mar 2026.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 21,
+      "known_labels": [
+        "chicken_curry"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:178097551",
+    "path": "data/phase4_external/178097551.jpg",
+    "source_class": "chicken_curry",
+    "kind": "known",
+    "label": 2,
+    "sha256": "fb44f97280a22e18c820be92da6d9e8a44c46559ee23d2f5546159aae6cb851b",
+    "fingerprints": {
+      "sha256": "fb44f97280a22e18c820be92da6d9e8a44c46559ee23d2f5546159aae6cb851b",
+      "pixel_sha256": "9d9c797b335757d29a71ae6e0093ff07dfa6d7b6ae282690093c05f443c23f5c",
+      "dhash": "14356559369311093535",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "b7f2e990e88739e8",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "JIP",
+      "credit": "Own work",
+      "capture_date": "2024-08-28",
+      "camera_metadata": {
+        "Make": "OLYMPUS IMAGING CORP.  ",
+        "Model": "E-M1            ",
+        "DateTime": "2024:08:28 10:56:47",
+        "DateTimeOriginal": "2024:08:28 10:56:47",
+        "DateTimeDigitized": "2024:08:28 10:56:47"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Chicken curry bought as a convenience food from a grocery store and eaten for lunch at the break room of an office in Vantaa, Finland in August 2024.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_curry_at_the_office.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Chicken_curry_at_the_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "9ed5b5ffbf12e021dd17d67a10d6fdd4dbc7a648",
+      "upload_timestamp": "2025-11-09T00:13:49Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chicken_curry_at_the_office.jpg/1280px-Chicken_curry_at_the_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 178097551,
+      "title": "File:Chicken curry at the office.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 25,
+      "known_labels": [
+        "chicken_curry"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:174495535",
+    "path": "data/phase4_external/174495535.jpg",
+    "source_class": "chicken_curry",
+    "kind": "known",
+    "label": 2,
+    "sha256": "4f09e9e038dd8adb7704e301cad8f7bc37dfe3ce69555eac1a0be44a3fce26c6",
+    "fingerprints": {
+      "sha256": "4f09e9e038dd8adb7704e301cad8f7bc37dfe3ce69555eac1a0be44a3fce26c6",
+      "pixel_sha256": "e744fa0f13c3d3aa575b0992353314b5aede962bcca1f82897923a9852ffa383",
+      "dhash": "17362769580269561907",
+      "width": 1280,
+      "height": 964
+    },
+    "group": "ba167f08e56ce8ec",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ralff Nestor Nacor",
+      "credit": "Own work",
+      "capture_date": "2025-09-02",
+      "camera_metadata": {
+        "Model": "moto g34 5G",
+        "Make": "motorola",
+        "DateTime": "2025:09:02 12:42:44",
+        "DateTimeOriginal": "2025:09:02 12:42:44",
+        "DateTimeDigitized": "2025:09:02 12:42:44"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Chicken Curry, Sep 2025",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Curry,_Sep_2025.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chicken_Curry%2C_Sep_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "d19e443a88e0b1600892e1dcc3e7ce97bdc88241",
+      "upload_timestamp": "2025-09-06T08:25:15Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Chicken_Curry%2C_Sep_2025.jpg/1280px-Chicken_Curry%2C_Sep_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 174495535,
+      "title": "File:Chicken Curry, Sep 2025.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 26,
+      "known_labels": [
+        "chicken_curry"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203335090",
+    "path": "data/phase4_external/203335090.jpg",
+    "source_class": "french_fries",
+    "kind": "known",
+    "label": 3,
+    "sha256": "4146eb6bfaf79d347ca0826c9758a224a247700ea554721bc81e7f30aa211bff",
+    "fingerprints": {
+      "sha256": "4146eb6bfaf79d347ca0826c9758a224a247700ea554721bc81e7f30aa211bff",
+      "pixel_sha256": "5b106144735219225d376e26f1caa4b31998146565a748c52cf381ea9740e947",
+      "dhash": "1707874257741067023",
+      "width": 1280,
+      "height": 1988
+    },
+    "group": "4e157094e5270359",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-10-12",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "This satisfying meal pairs tender, lightly charred boneless chicken pieces coated in fresh green herbs, garlic, and mild spices with crispy potato fries. Widely available in cafes, grill houses, and casual dining restaurants across India, grilled chicken skewers served with fries are popular protein-rich choices for light meals and starters.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Herb-Marinated_Chicken_Skewers_with_French_Fries.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Herb-Marinated_Chicken_Skewers_with_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "632d307e9c82b418bb1f91edfc5eebaba1b6cb39",
+      "upload_timestamp": "2026-11-16T17:30:23Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Herb-Marinated_Chicken_Skewers_with_French_Fries.jpg/1280px-Herb-Marinated_Chicken_Skewers_with_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203335090,
+      "title": "File:Herb-Marinated Chicken Skewers with French Fries.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 35,
+      "known_labels": [
+        "french_fries"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": [
+        0,
+        0.15,
+        0.5,
+        0.95
+      ],
+      "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+    }
+  },
+  {
+    "sample_id": "commons:203333106",
+    "path": "data/phase4_external/203333106.jpg",
+    "source_class": "french_fries",
+    "kind": "known",
+    "label": 3,
+    "sha256": "4183a7f7cdb35f30add3e0a5673f246ed2ebce0bd3052e42235657215e79573a",
+    "fingerprints": {
+      "sha256": "4183a7f7cdb35f30add3e0a5673f246ed2ebce0bd3052e42235657215e79573a",
+      "pixel_sha256": "14e92b675874dd29362178bc30ad4e42656351e70b87528228f241fa22d0c94b",
+      "dhash": "13945286952552874955",
+      "width": 480,
+      "height": 509
+    },
+    "group": "f418fce0201ab7ea",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-08-03",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "This satisfying meal pairs a golden-baked pizza loaded with melted mozzarella, spiced chicken, and colorful peppers with crunchy, chili-seasoned fries and a rich dipping sauce. Widely available in cafes, pizzerias, and casual eateries across India, pizza and seasoned fries are classic favorites for casual hangouts and shared meals.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Spiced_Chicken_Pizza_%26_Peri-Peri_French_Fries.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Spiced_Chicken_Pizza_%26_Peri-Peri_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "c26a7b6f6d5ebbb65d6e8a7afceb9c077e437f87",
+      "upload_timestamp": "2026-11-16T16:45:17Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Spiced_Chicken_Pizza_%26_Peri-Peri_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 203333106,
+      "title": "File:Spiced Chicken Pizza & Peri-Peri French Fries.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 37,
+      "known_labels": [
+        "french_fries",
+        "pizza"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": [
+        0.5,
+        0.25,
+        1,
+        1
+      ],
+      "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+    }
+  },
+  {
+    "sample_id": "commons:194434003",
+    "path": "data/phase4_external/194434003.jpg",
+    "source_class": "french_fries",
+    "kind": "known",
+    "label": 3,
+    "sha256": "34b73535d876818aed40efb27cd8e63a97692a1a2ed6bea5a7e2c458210bcd8a",
+    "fingerprints": {
+      "sha256": "34b73535d876818aed40efb27cd8e63a97692a1a2ed6bea5a7e2c458210bcd8a",
+      "pixel_sha256": "3b3d8a050d87130bbceeb0575df63cfc915cbd0bfead5acf0164fa4bdcf19734",
+      "dhash": "17402388018724156390",
+      "width": 1280,
+      "height": 1974
+    },
+    "group": "eb9ab4c4addf2f7c",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "TaurusEmerald",
+      "credit": "Own work",
+      "capture_date": "2026-06-23",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 13 Pro",
+        "DateTime": "2026:06:23 17:10:43",
+        "DateTimeOriginal": "2026:06:23 17:10:43",
+        "DateTimeDigitized": "2026:06:23 17:10:43"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A large order of McDonald's french fries in a special holder to promote the World Cup.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_World_Cup_French_Fries.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/McDonald%27s_World_Cup_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "52094bde2f316170bc3fc47b4d4b7d8eda17fb83",
+      "upload_timestamp": "2026-06-24T01:51:40Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/McDonald%27s_World_Cup_French_Fries.jpg/1280px-McDonald%27s_World_Cup_French_Fries.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 194434003,
+      "title": "File:McDonald's World Cup French Fries.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 46,
+      "known_labels": [
+        "french_fries"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:186613792",
+    "path": "data/phase4_external/186613792.jpg",
+    "source_class": "french_fries",
+    "kind": "known",
+    "label": 3,
+    "sha256": "fca80e72674dc446ff4a3f5dc34359ff69e6b35cd3d9723bcc274f01f58abb22",
+    "fingerprints": {
+      "sha256": "fca80e72674dc446ff4a3f5dc34359ff69e6b35cd3d9723bcc274f01f58abb22",
+      "pixel_sha256": "c67363762c3c9a6145dfb5c11b12a9715d984430b24577294c26fdee9ef674ab",
+      "dhash": "537143801964159239",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "c506f798ca2f1c16",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "\u8305\u91ce\u3075\u305f\u3070",
+      "credit": "Own work",
+      "capture_date": "2025-11-13",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 17",
+        "DateTime": "2025:11:13 17:12:04",
+        "DateTimeOriginal": "2025:11:13 17:12:04",
+        "DateTimeDigitized": "2025:11:13 17:12:04"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "KFC french fries.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:KFC_french_fries_(Nov_13,_2025).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/KFC_french_fries_%28Nov_13%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "50ccb94b469fbf0013ee969fa0f3dfc2576e1c01",
+      "upload_timestamp": "2026-03-21T04:46:08Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/KFC_french_fries_%28Nov_13%2C_2025%29.jpg/1280px-KFC_french_fries_%28Nov_13%2C_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 186613792,
+      "title": "File:KFC french fries (Nov 13, 2025).jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 53,
+      "known_labels": [
+        "french_fries"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": [
+        0,
+        0.2,
+        1,
+        1
+      ],
+      "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+    }
+  },
+  {
+    "sample_id": "commons:200261669",
+    "path": "data/phase4_external/200261669.jpg",
+    "source_class": "hamburger",
+    "kind": "known",
+    "label": 4,
+    "sha256": "29bf844f0f07a9134fe97b815bb63202260e5667c86e4bde800caa7bfb2b485a",
+    "fingerprints": {
+      "sha256": "29bf844f0f07a9134fe97b815bb63202260e5667c86e4bde800caa7bfb2b485a",
+      "pixel_sha256": "24b32d8b8090c2c8ad728b4ceba846659f345ad9b14ba0b89069200123dd1710",
+      "dhash": "17363897541075087276",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "f395f280ffb83519",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "credit": "Own work",
+      "capture_date": "2026-04-10",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 17 Pro Max",
+        "DateTime": "2026:04:10 18:02:38",
+        "DateTimeOriginal": "2026:04:10 18:02:38",
+        "DateTimeDigitized": "2026:04:10 18:02:38"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "McDonald's Big Mac hamburger",
+      "page_url": "https://commons.wikimedia.org/wiki/File:McDonald%27s_Big_Mac_hamburger.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/McDonald%27s_Big_Mac_hamburger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "9eb59080192edf8e23f2c1321be01157167a9893",
+      "upload_timestamp": "2026-09-26T01:36:31Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/McDonald%27s_Big_Mac_hamburger.jpg/1280px-McDonald%27s_Big_Mac_hamburger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 200261669,
+      "title": "File:McDonald's Big Mac hamburger.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 67,
+      "known_labels": [
+        "hamburger"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203832073",
+    "path": "data/phase4_external/203832073.jpg",
+    "source_class": "ice_cream",
+    "kind": "known",
+    "label": 5,
+    "sha256": "fb3183f82e90b198c7a37d67eac61e68d5d28ab675afd34dfda64f3509115229",
+    "fingerprints": {
+      "sha256": "fb3183f82e90b198c7a37d67eac61e68d5d28ab675afd34dfda64f3509115229",
+      "pixel_sha256": "cbb576887fe821a36d7f938a1da7d90174737c24c45d2ababf698020fcb2e11d",
+      "dhash": "507020006168543503",
+      "width": 720,
+      "height": 889
+    },
+    "group": "1ab99570aef4c571",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-11-25",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Across India, especially at wedding receptions, festive buffets, and family celebrations nationwide, serving warm gajar ka halwa over cold vanilla ice cream is a crowd-favorite dessert pairing. Fresh red or orange carrots are finely grated and slow-cooked in milk, pure ghee, sugar, and cardamom powder until rich and tender, then spooned warm directly over a cold slab or scoop of vanilla ice cream so the creamy ice cream melts slightly into the spiced carrot pudding.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_with_Carrot_Halwa.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vanilla_Ice_Cream_with_Carrot_Halwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "b0754976727d5dcf1710c6d4a65aa030346894a6",
+      "upload_timestamp": "2026-11-26T17:23:58Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Vanilla_Ice_Cream_with_Carrot_Halwa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 203832073,
+      "title": "File:Vanilla Ice Cream with Carrot Halwa.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 76,
+      "known_labels": [
+        "ice_cream"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203813489",
+    "path": "data/phase4_external/203813489.jpg",
+    "source_class": "ice_cream",
+    "kind": "known",
+    "label": 5,
+    "sha256": "15cd9bc2868fc92423b7b10085d65eea4a0ea5a5e34d077fdec32cc0183df9b2",
+    "fingerprints": {
+      "sha256": "15cd9bc2868fc92423b7b10085d65eea4a0ea5a5e34d077fdec32cc0183df9b2",
+      "pixel_sha256": "29543297aa4bce478c67f555cfec0da6ae827f571d4e34185f5c30140642bfb8",
+      "dhash": "3318248281205427677",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "9b1ae9e012942612",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Reema Jalihal",
+      "credit": "Own work",
+      "capture_date": "2026-11-26",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Naturals Jamun Ice cream scoops in waffle cones, held up by friends outdoors.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jamun_Ice_cream_in_waffle_cones.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jamun_Ice_cream_in_waffle_cones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "715a722a819522ff36cbb8d917145c7ea98271e6",
+      "upload_timestamp": "2026-11-26T08:23:45Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jamun_Ice_cream_in_waffle_cones.jpg/1280px-Jamun_Ice_cream_in_waffle_cones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203813489,
+      "title": "File:Jamun Ice cream in waffle cones.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 79,
+      "known_labels": [
+        "ice_cream"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203679301",
+    "path": "data/phase4_external/203679301.jpg",
+    "source_class": "ice_cream",
+    "kind": "known",
+    "label": 5,
+    "sha256": "f02aac124d404d890a5be4f0601c751125d764db82ca0bad5b263a25c5a9addc",
+    "fingerprints": {
+      "sha256": "f02aac124d404d890a5be4f0601c751125d764db82ca0bad5b263a25c5a9addc",
+      "pixel_sha256": "906111b0d6b99e36b3da5a62514f4d2b05a87db73e3aa8c63c0137b348301468",
+      "dhash": "2021611776098634032",
+      "width": 1280,
+      "height": 1700
+    },
+    "group": "1a74240c9018386a",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-11-08",
+      "camera_metadata": {
+        "Make": "OPPO",
+        "Model": "OPPO A38",
+        "DateTime": "2026:11:08 15:35:26",
+        "DateTimeDigitized": "2026:11:08 15:35:26",
+        "DateTimeOriginal": "2026:11:08 15:35:26"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Across India, especially during the summer monsoon season when ripe jamuns are harvested, jamun ice cream is a seasonal favorite at natural ice cream parlors nationwide. Deseeded purple jamun fruit is pureed with its skin to give the ice cream its characteristic lavender hue and tangy, mildly astringent sweetness, then churned with fresh cream and milk into a smooth scoop served chilled in a cup with a wooden spoon.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jamun_Ice_Cream.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Jamun_Ice_Cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "a26a65ee15a47f57cdd8d68a58a5d64ffcc13c4e",
+      "upload_timestamp": "2026-11-23T16:47:45Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jamun_Ice_Cream.jpg/1280px-Jamun_Ice_Cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203679301,
+      "title": "File:Jamun Ice Cream.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 92,
+      "known_labels": [
+        "ice_cream"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203678685",
+    "path": "data/phase4_external/203678685.jpg",
+    "source_class": "ice_cream",
+    "kind": "known",
+    "label": 5,
+    "sha256": "80b91a18f6f16c07c0714b1baaef010a80b91f37278a86d347c4a4cb63e71d68",
+    "fingerprints": {
+      "sha256": "80b91a18f6f16c07c0714b1baaef010a80b91f37278a86d347c4a4cb63e71d68",
+      "pixel_sha256": "20b805b67ee990ccaf0752cf540c0c7431477bc768eb27b7aa7fa7fbf0ecd4d7",
+      "dhash": "11901929912197320672",
+      "width": 1280,
+      "height": 1225
+    },
+    "group": "1a74240c9018386a",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-11-08",
+      "camera_metadata": {
+        "Make": "OPPO",
+        "Model": "OPPO A38",
+        "DateTimeOriginal": "2026:11:08 15:35:57",
+        "DateTimeDigitized": "2026:11:08 15:35:57"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Across South India and artisanal natural ice cream parlors in major cities, jaggery and coconut ice cream is prized for its earthy, traditional flavor profile inspired by classic Indian sweets. To prepare it, fresh coconut milk, cream, and grated or tender coconut bits are simmered gently with melted palm or sugarcane jaggery and a hint of cardamom until rich and smooth, then churned and frozen into a velvety scoop served in a cup with a wooden spoon.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jaggery_and_Coconut_Ice_Cream.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jaggery_and_Coconut_Ice_Cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "c2b1f2586bfa969e5651b434ac68984e83c3b83b",
+      "upload_timestamp": "2026-11-23T16:33:41Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Jaggery_and_Coconut_Ice_Cream.jpg/1280px-Jaggery_and_Coconut_Ice_Cream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203678685,
+      "title": "File:Jaggery and Coconut Ice Cream.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 93,
+      "known_labels": [
+        "ice_cream"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:200132371",
+    "path": "data/phase4_external/200132371.jpg",
+    "source_class": "omelette",
+    "kind": "known",
+    "label": 6,
+    "sha256": "0feb80f8a69a2d2b94dfd46395f9d86ed61883ad723fcf52a57ecfdb6a5b8a26",
+    "fingerprints": {
+      "sha256": "0feb80f8a69a2d2b94dfd46395f9d86ed61883ad723fcf52a57ecfdb6a5b8a26",
+      "pixel_sha256": "4f7fdb9f8b27d64ae7fc7f7d5341139ebb847ba1d537646e326722155d694dfa",
+      "dhash": "10250030850690547712",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "e90f780ca2337392",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Malini Chandrasekar",
+      "credit": "Own work",
+      "capture_date": "2026-09-24",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Tasty snack",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Spicy_Bread_omelette.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Spicy_Bread_omelette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "538e3a9569d78d067d76fc4ea2319520a32a6228",
+      "upload_timestamp": "2026-09-24T10:35:13Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Spicy_Bread_omelette.jpg/1280px-Spicy_Bread_omelette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 200132371,
+      "title": "File:Spicy Bread omelette.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 96,
+      "known_labels": [
+        "omelette"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": [
+        0.1,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+    }
+  },
+  {
+    "sample_id": "commons:177675899",
+    "path": "data/phase4_external/177675899.jpg",
+    "source_class": "omelette",
+    "kind": "known",
+    "label": 6,
+    "sha256": "ba3935b96c9662a539d637d555fd8ab4b3a4798267151f7127419fc7176a43a4",
+    "fingerprints": {
+      "sha256": "ba3935b96c9662a539d637d555fd8ab4b3a4798267151f7127419fc7176a43a4",
+      "pixel_sha256": "32878b8792900be19e9a143fcbefab235f8b953cc57bef580a05ba61cf74414d",
+      "dhash": "1095304674768139151",
+      "width": 1280,
+      "height": 1012
+    },
+    "group": "e8c6c24006df2426",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Acabashi",
+      "credit": "Own work",
+      "capture_date": "2025-10-31",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S24 Ultra",
+        "DateTime": "2025:11:01 12:17:57",
+        "DateTimeOriginal": "2025:10:31 15:44:03",
+        "DateTimeDigitized": "2025:10:31 15:44:03"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Chicken and cheese omelette, with chips and salad, seasoned with black pepper, at the Enjoy Cafe on Tottenham High Road in Haringey, London, England.Wikimedia (2025) makes it difficult to immediately view photo groups related to this image. To see the most relevant allied images, click on the category links at the bottom of this page, or this uploader's photos.This image is one of a series of date and/or subject allied consecutive photographs kept in progression or location by file name number and/or time marking.\nCamera: Samsung Galaxy S24 Ultra.Software\u02d0 DxO PhotoLab 7 Elite.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_cheese_omelette_chips_salad_Enjoy_Cafe_Tottenham_High_Road_Haringey_London_England.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Chicken_cheese_omelette_chips_salad_Enjoy_Cafe_Tottenham_High_Road_Haringey_London_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "9ea8228d815132c89ec261645f387a2e623e7ae6",
+      "upload_timestamp": "2025-11-01T12:39:55Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Chicken_cheese_omelette_chips_salad_Enjoy_Cafe_Tottenham_High_Road_Haringey_London_England.jpg/1280px-Chicken_cheese_omelette_chips_salad_Enjoy_Cafe_Tottenham_High_Road_Haringey_London_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 177675899,
+      "title": "File:Chicken cheese omelette chips salad Enjoy Cafe Tottenham High Road Haringey London England.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 108,
+      "known_labels": [
+        "omelette",
+        "french_fries"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": [
+        0.25,
+        0.4,
+        1,
+        1
+      ],
+      "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+    }
+  },
+  {
+    "sample_id": "commons:204057932",
+    "path": "data/phase4_external/204057932.jpg",
+    "source_class": "pizza",
+    "kind": "known",
+    "label": 7,
+    "sha256": "66db126f54fa6abc05624f76808eead7e347546c57045c31b214bd6f1d2015a1",
+    "fingerprints": {
+      "sha256": "66db126f54fa6abc05624f76808eead7e347546c57045c31b214bd6f1d2015a1",
+      "pixel_sha256": "96e8bf345e67f8854db3afe86bdc4b0bdd21e1bcbeb489780150f15298cd651d",
+      "dhash": "10781173749203617585",
+      "width": 1280,
+      "height": 2276
+    },
+    "group": "0b63ceecab0ce87c",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Kavaljeet Singh",
+      "credit": "Own work",
+      "capture_date": "2026-11-01",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Sweet Corn Chesse Pizza and Colddrink",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sweet_Corn_Chesse_Pizza_and_Colddrink.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Sweet_Corn_Chesse_Pizza_and_Colddrink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "b1a675bcfc6b7327229311f1024a9ba491981aa8",
+      "upload_timestamp": "2026-11-30T17:16:43Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sweet_Corn_Chesse_Pizza_and_Colddrink.jpg/1280px-Sweet_Corn_Chesse_Pizza_and_Colddrink.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204057932,
+      "title": "File:Sweet Corn Chesse Pizza and Colddrink.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 115,
+      "known_labels": [
+        "pizza"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204055297",
+    "path": "data/phase4_external/204055297.jpg",
+    "source_class": "pizza",
+    "kind": "known",
+    "label": 7,
+    "sha256": "b8e5d3fa5ec6d9fab93545b34b3b0d1899f2b8ac8bf45ae68e6810eb8fe1db96",
+    "fingerprints": {
+      "sha256": "b8e5d3fa5ec6d9fab93545b34b3b0d1899f2b8ac8bf45ae68e6810eb8fe1db96",
+      "pixel_sha256": "738c1b786fe9e1c7c206b5b5126b47d12833def68140a6a4e052a8b1c41a1730",
+      "dhash": "12425849390601584543",
+      "width": 760,
+      "height": 1600
+    },
+    "group": "b6a199f04ef2f95d",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Kavaljeet Singh",
+      "credit": "Own work",
+      "capture_date": "2026-11-08",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Cheesy Veg Pizza Slice",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cheesy_Veg_Pizza_Slice.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cheesy_Veg_Pizza_Slice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "b294862d59c33f1189b2e057b91b252328711701",
+      "upload_timestamp": "2026-11-30T16:19:19Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cheesy_Veg_Pizza_Slice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 204055297,
+      "title": "File:Cheesy Veg Pizza Slice.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 116,
+      "known_labels": [
+        "pizza"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203219573",
+    "path": "data/phase4_external/203219573.jpg",
+    "source_class": "sushi",
+    "kind": "known",
+    "label": 9,
+    "sha256": "37441274707e85422316b04cbca0429da10e21a7ac52811087fffdd2f66f5657",
+    "fingerprints": {
+      "sha256": "37441274707e85422316b04cbca0429da10e21a7ac52811087fffdd2f66f5657",
+      "pixel_sha256": "cee92097e39c54bf1dacfe1e509ba19e7274f1f3fe4b1c979f0547c4b367e705",
+      "dhash": "12965560860106896185",
+      "width": 720,
+      "height": 1280
+    },
+    "group": "576ac8909e8f28f2",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Mardika Novianti",
+      "credit": "Own work",
+      "capture_date": "2026-11-14",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "salmon sushi mentai",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sushi_tokyo_rock_jogja.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sushi_tokyo_rock_jogja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "f0ea945a806f8d66f846a390b645ce4ba2dae609",
+      "upload_timestamp": "2026-11-14T06:41:37Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Sushi_tokyo_rock_jogja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 203219573,
+      "title": "File:Sushi tokyo rock jogja.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 144,
+      "known_labels": [
+        "sushi"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:202795202",
+    "path": "data/phase4_external/202795202.jpg",
+    "source_class": "sushi",
+    "kind": "known",
+    "label": 9,
+    "sha256": "56d1fb5df28847000b7b9d0caee23ac68b666d707842020130ad54bc73821911",
+    "fingerprints": {
+      "sha256": "56d1fb5df28847000b7b9d0caee23ac68b666d707842020130ad54bc73821911",
+      "pixel_sha256": "8ed37719e5d49ad84ae86f925608e5154ac77798b94d104001a5195bce2bb8aa",
+      "dhash": "10693249823279014813",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "da3b2f14996378fd",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Lauren Stephan",
+      "credit": "Own work",
+      "capture_date": "2026-11-04",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "SM-G973F",
+        "DateTime": "2026:06:23 19:01:15",
+        "DateTimeOriginal": "2026:06:23 19:01:15",
+        "DateTimeDigitized": "2026:06:23 19:01:15"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Sushi and other fish dish",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sushi_and_other_fish_dish.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sushi_and_other_fish_dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "64d5e2e7125303a1f4c96afbee2602103f9348b3",
+      "upload_timestamp": "2026-11-04T13:19:54Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sushi_and_other_fish_dish.jpg/1280px-Sushi_and_other_fish_dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202795202,
+      "title": "File:Sushi and other fish dish.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 146,
+      "known_labels": [
+        "sushi"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:202439191",
+    "path": "data/phase4_external/202439191.jpg",
+    "source_class": "sushi",
+    "kind": "known",
+    "label": 9,
+    "sha256": "7c0b57206ede615d9c65b98149156811b04fe094871080612e10fd9f98031779",
+    "fingerprints": {
+      "sha256": "7c0b57206ede615d9c65b98149156811b04fe094871080612e10fd9f98031779",
+      "pixel_sha256": "cf8c0af8a32631de3352b44757eb957e07470784586eaa3debded3711d7388be",
+      "dhash": "8166741607665712409",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "7b15b9e89183390f",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "KUCHWIM hameo GAONWP",
+      "credit": "Own work",
+      "capture_date": "2026-10-23",
+      "camera_metadata": {
+        "Make": "Xiaomi",
+        "DateTime": "2026:10:23 19:58:08",
+        "Model": "Redmi Note 13 Pro",
+        "DateTimeOriginal": "2026:10:23 19:58:08",
+        "DateTimeDigitized": "2026:10:23 19:58:08"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "HK KTD \u8475\u9752\u5340 Kwai Tsing \u9752\u8863\u57ce Maritime Square mall shop in October 2026",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HK_KTD_%E8%91%B5%E9%9D%92%E5%8D%80_Kwai_Tsing_%E9%9D%92%E8%A1%A3%E5%9F%8E_Maritime_Square_mall_shop_Sushi_Take-Out_food_October_2026_N13P_03.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/HK_KTD_%E8%91%B5%E9%9D%92%E5%8D%80_Kwai_Tsing_%E9%9D%92%E8%A1%A3%E5%9F%8E_Maritime_Square_mall_shop_Sushi_Take-Out_food_October_2026_N13P_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "e02508946bd9d51f0c499d1ffa342436bd706066",
+      "upload_timestamp": "2026-10-30T02:09:05Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/HK_KTD_%E8%91%B5%E9%9D%92%E5%8D%80_Kwai_Tsing_%E9%9D%92%E8%A1%A3%E5%9F%8E_Maritime_Square_mall_shop_Sushi_Take-Out_food_October_2026_N13P_03.jpg/1280px-HK_KTD_%E8%91%B5%E9%9D%92%E5%8D%80_Kwai_Tsing_%E9%9D%92%E8%A1%A3%E5%9F%8E_Maritime_Square_mall_shop_Sushi_Take-Out_food_October_2026_N13P_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202439191,
+      "title": "File:HK KTD \u8475\u9752\u5340 Kwai Tsing \u9752\u8863\u57ce Maritime Square mall shop Sushi Take-Out food October 2026 N13P 03.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 147,
+      "known_labels": [
+        "sushi"
+      ],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:202196237",
+    "path": "data/phase4_external/202196237.jpg",
+    "source_class": "sushi",
+    "kind": "known",
+    "label": 9,
+    "sha256": "d5adac8d2f5cd4118bea069d2123cedc468a8add4dadd7757f2fad5a388d1381",
+    "fingerprints": {
+      "sha256": "d5adac8d2f5cd4118bea069d2123cedc468a8add4dadd7757f2fad5a388d1381",
+      "pixel_sha256": "adbabd3e8c071b95c6de4cba72010a8042a58db033ea3de53ae4c533e0fe44e0",
+      "dhash": "1406685037115423643",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "b702712c877cd525",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "JIP",
+      "credit": "Own work",
+      "capture_date": "2026-05-25",
+      "camera_metadata": {
+        "Make": "OLYMPUS IMAGING CORP.  ",
+        "Model": "E-M1            ",
+        "DateTime": "2026:05:25 11:34:09",
+        "DateTimeOriginal": "2026:05:25 11:34:09",
+        "DateTimeDigitized": "2026:05:25 11:34:09"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A plate of ten nigirizushi served for lunch at restaurant Jufu in central Helsinki, Finland in May 2026.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sushi_at_restaurant_Jufu_in_May_2026.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Sushi_at_restaurant_Jufu_in_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "64b73501436becedb63ef4c653bba403d912bae0",
+      "upload_timestamp": "2026-10-25T00:06:40Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sushi_at_restaurant_Jufu_in_May_2026.jpg/1280px-Sushi_at_restaurant_Jufu_in_May_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202196237,
+      "title": "File:Sushi at restaurant Jufu in May 2026.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 149,
+      "known_labels": [
+        "sushi"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203802110",
+    "path": "data/phase4_external/203802110.jpg",
+    "source_class": "croissant",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "7b530429ccdef45fc02280f2e4493cf6945068fcecd04edec62f491cfa134e8f",
+    "fingerprints": {
+      "sha256": "7b530429ccdef45fc02280f2e4493cf6945068fcecd04edec62f491cfa134e8f",
+      "pixel_sha256": "bac00cccfa41b69be361033e0778583966454242e80b47227d593f38c1d796c1",
+      "dhash": "1380149356953753143",
+      "width": 1280,
+      "height": 964
+    },
+    "group": "2f29c8c0226a27a7",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Andy Li",
+      "credit": "Own work",
+      "capture_date": "2026-11-25",
+      "camera_metadata": {
+        "Make": "Google",
+        "Model": "Pixel 8 Pro",
+        "DateTime": "2026:11:25 12:42:58",
+        "DateTimeOriginal": "2026:11:25 12:42:58",
+        "DateTimeDigitized": "2026:11:25 12:42:58"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "almond croissant",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Almond_croissant_-_Vios_2026-11-25.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Almond_croissant_-_Vios_2026-11-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "e0f80f5687ee4fca8eac7074cd58cc49dccc1c7f",
+      "upload_timestamp": "2026-11-25T23:16:32Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Almond_croissant_-_Vios_2026-11-25.jpg/1280px-Almond_croissant_-_Vios_2026-11-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203802110,
+      "title": "File:Almond croissant - Vios 2026-11-25.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 162,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203461902",
+    "path": "data/phase4_external/203461902.jpg",
+    "source_class": "croissant",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "04849a4c6fa0a04036f9a48b9a20ad7198822cdeba313abe5593caacf4f53649",
+    "fingerprints": {
+      "sha256": "04849a4c6fa0a04036f9a48b9a20ad7198822cdeba313abe5593caacf4f53649",
+      "pixel_sha256": "f419d59735449b20754dfd225c81dd634c0ad4b0de0bc9867419c13241536b66",
+      "dhash": "8463657988338355762",
+      "width": 1280,
+      "height": 1328
+    },
+    "group": "397bdf08922d7d9b",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ioanairinciuc",
+      "credit": "Own work",
+      "capture_date": "2026-11-18",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Cappuccino \u0219i croissant cu fistic",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cappuccino_%C8%99i_croissant_cu_fistic.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Cappuccino_%C8%99i_croissant_cu_fistic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "d83263d1aa9af437bb56054e2967df217cec677e",
+      "upload_timestamp": "2026-11-19T10:03:15Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cappuccino_%C8%99i_croissant_cu_fistic.jpg/1280px-Cappuccino_%C8%99i_croissant_cu_fistic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203461902,
+      "title": "File:Cappuccino \u0219i croissant cu fistic.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 163,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:200816464",
+    "path": "data/phase4_external/200816464.jpg",
+    "source_class": "croissant",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "fbd9d16d3595f669d3202bedb240dd5845d8773aaea84d9aededbbe0fe6abe7b",
+    "fingerprints": {
+      "sha256": "fbd9d16d3595f669d3202bedb240dd5845d8773aaea84d9aededbbe0fe6abe7b",
+      "pixel_sha256": "2203f2e33570c58333e6671f69a71cf5482167da9e9fec86a573b2cb01310dd0",
+      "dhash": "16700124596792431593",
+      "width": 1280,
+      "height": 964
+    },
+    "group": "33e1f8e8e7f5a092",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Andy Li",
+      "credit": "Own work",
+      "capture_date": "2026-09-29",
+      "camera_metadata": {
+        "Make": "Google",
+        "Model": "Pixel 8 Pro",
+        "DateTime": "2026:09:29 10:35:29",
+        "DateTimeOriginal": "2026:09:29 10:35:29",
+        "DateTimeDigitized": "2026:09:29 10:35:29"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Coffee Caramel Croissant (bottom-left), Nutella Cookie (bottom-right), Flat White(top-left), Latte (top-right)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Coffee_Caramel_Croissant,_Nutella_Cookie,_Flat_White,_Latte_-_Bee_May_Bakery_2026-09-29.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Coffee_Caramel_Croissant%2C_Nutella_Cookie%2C_Flat_White%2C_Latte_-_Bee_May_Bakery_2026-09-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "b6627a6f123c932c00c7e379850b775de7add3a9",
+      "upload_timestamp": "2026-10-02T10:29:47Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Coffee_Caramel_Croissant%2C_Nutella_Cookie%2C_Flat_White%2C_Latte_-_Bee_May_Bakery_2026-09-29.jpg/1280px-Coffee_Caramel_Croissant%2C_Nutella_Cookie%2C_Flat_White%2C_Latte_-_Bee_May_Bakery_2026-09-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 200816464,
+      "title": "File:Coffee Caramel Croissant, Nutella Cookie, Flat White, Latte - Bee May Bakery 2026-09-29.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 169,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:191776737",
+    "path": "data/phase4_external/191776737.jpg",
+    "source_class": "donut",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "6a256958ea349512fc294398713a1574b8b7d8fda3d415d39af1e9c568de7230",
+    "fingerprints": {
+      "sha256": "6a256958ea349512fc294398713a1574b8b7d8fda3d415d39af1e9c568de7230",
+      "pixel_sha256": "86d9c8a80f2a62ef6061fe9f3533379cf94137507ff4a6654d6b51e8a4fdc83b",
+      "dhash": "3499313434873523058",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "2fb69320471939f4",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Brassluff",
+      "credit": "Own work",
+      "capture_date": "2024-11-23",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 8",
+        "DateTime": "2024:11:23 13:57:13",
+        "DateTimeOriginal": "2024:11:23 13:57:13",
+        "DateTimeDigitized": "2024:11:23 13:57:13"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Many Kinds of Doughnuts with different Colours on Disolay At the Doughnut Shop West of Melbourne",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Many_Kinds_of_Doughnuts_on_Disolay_At_the_Doughnut_Shop_West_of_Melbourne.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Many_Kinds_of_Doughnuts_on_Disolay_At_the_Doughnut_Shop_West_of_Melbourne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "1ec656cfb84294c6b653ac2ff8f21063fc892ee4",
+      "upload_timestamp": "2026-05-11T08:36:00Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Many_Kinds_of_Doughnuts_on_Disolay_At_the_Doughnut_Shop_West_of_Melbourne.jpg/1280px-Many_Kinds_of_Doughnuts_on_Disolay_At_the_Doughnut_Shop_West_of_Melbourne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 191776737,
+      "title": "File:Many Kinds of Doughnuts on Disolay At the Doughnut Shop West of Melbourne.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 177,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:178948267",
+    "path": "data/phase4_external/178948267.jpg",
+    "source_class": "donut",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "9955a9cbddae51db922e35964f60db4b85f2cb2dbc486b62ef6a9150c7a7ce3d",
+    "fingerprints": {
+      "sha256": "9955a9cbddae51db922e35964f60db4b85f2cb2dbc486b62ef6a9150c7a7ce3d",
+      "pixel_sha256": "e50be5b7461f62c5e4de7fb8f84fabc92cc93855d8308e7a13faaf80ffccbc8b",
+      "dhash": "17423561147196433465",
+      "width": 1280,
+      "height": 964
+    },
+    "group": "2c2683802ab881cd",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "MOs810",
+      "credit": "Own work",
+      "capture_date": "2025-10-22",
+      "camera_metadata": {
+        "Make": "OPPO",
+        "Model": "OPPO A40m",
+        "DateTimeOriginal": "2025:10:22 12:11:01",
+        "DateTimeDigitized": "2025:10:22 12:11:01"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "P\u0105czek w Poznaniu.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Doughnut_of_Poland.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Doughnut_of_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "d4bd32192ac880473b4132b70d8b6ee6ebf9e46e",
+      "upload_timestamp": "2025-11-25T17:06:52Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Doughnut_of_Poland.jpg/1280px-Doughnut_of_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 178948267,
+      "title": "File:Doughnut of Poland.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 179,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203187197",
+    "path": "data/phase4_external/203187197.jpg",
+    "source_class": "ramen",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "b34160956b1b551f6102bdf3241ff31aef5818271f163daae88e10394b89b70c",
+    "fingerprints": {
+      "sha256": "b34160956b1b551f6102bdf3241ff31aef5818271f163daae88e10394b89b70c",
+      "pixel_sha256": "dee485693070ba73ee4129592898705467a4dd924838c94137d17bc58e17259c",
+      "dhash": "5080919417779850841",
+      "width": 1200,
+      "height": 1600
+    },
+    "group": "81930d14c9ac87b3",
+    "role": "development",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Greibike",
+      "credit": "Own work",
+      "capture_date": "2025-09-26",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Ramen served at Kolm Sibulat restaurant in Tallinn, Estonia.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ramen_at_Kolm_Sibulat_restaurant_in_Tallinn.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ramen_at_Kolm_Sibulat_restaurant_in_Tallinn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "9830ab46471e771841fa60aed15c71c1ebdd2aaa",
+      "upload_timestamp": "2026-11-13T12:55:49Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ramen_at_Kolm_Sibulat_restaurant_in_Tallinn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 203187197,
+      "title": "File:Ramen at Kolm Sibulat restaurant in Tallinn.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 193,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:202700295",
+    "path": "data/phase4_external/202700295.jpg",
+    "source_class": "ramen",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "ab0fe27c2a71259246a0a801b214334c891ced519e3fb72f54fb9f2263065f1b",
+    "fingerprints": {
+      "sha256": "ab0fe27c2a71259246a0a801b214334c891ced519e3fb72f54fb9f2263065f1b",
+      "pixel_sha256": "61b7e03d7a0f7c07570e9393f873e5a536a5e2a176ab06d0635e489cbb060ad9",
+      "dhash": "15043265423456232251",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "bb4ef604aa3411be",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "MagdaBarascu",
+      "credit": "Own work",
+      "capture_date": "2024-05-15",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 7",
+        "DateTime": "2024:05:15 13:43:52",
+        "DateTimeOriginal": "2024:05:15 13:43:52",
+        "DateTimeDigitized": "2024:05:15 13:43:52"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Best ramen ever",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cel_mai_bun_ramen_din_lume.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Cel_mai_bun_ramen_din_lume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "0ce1e78933c84a8136bcf37a44dfca62fe0ee8cc",
+      "upload_timestamp": "2026-11-02T20:37:57Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cel_mai_bun_ramen_din_lume.jpg/1280px-Cel_mai_bun_ramen_din_lume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202700295,
+      "title": "File:Cel mai bun ramen din lume.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 197,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:192164910",
+    "path": "data/phase4_external/192164910.jpg",
+    "source_class": "sashimi",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "0eb7655e5438ba35f863f877205480f9e78b98c8055606bd95ed5e81a54e47c1",
+    "fingerprints": {
+      "sha256": "0eb7655e5438ba35f863f877205480f9e78b98c8055606bd95ed5e81a54e47c1",
+      "pixel_sha256": "68ba0ea7ccc45c94020215477a2ba38f23d750edbdb65af84c775ad747606ac8",
+      "dhash": "4345111953544603143",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "cb74e52486de169c",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "\u30ce\u30dc\u30db\u30b7\u30e7\u30b3\u30ed\u30c8\u30bd",
+      "credit": "Own work",
+      "capture_date": "2025-09-22",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14 Pro",
+        "DateTime": "2025:09:22 19:31:32",
+        "DateTimeOriginal": "2025:09:22 19:31:32",
+        "DateTimeDigitized": "2025:09:22 19:31:32"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "\u30b5\u30b1\u306e\u523a\u8eab",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Salmon_Sashimi_02.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Salmon_Sashimi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "6f6024deb65d83aaa5ce9231551b704f8dfd5b73",
+      "upload_timestamp": "2026-05-17T02:10:55Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Salmon_Sashimi_02.jpg/1280px-Salmon_Sashimi_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 192164910,
+      "title": "File:Salmon Sashimi 02.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 205,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:183777138",
+    "path": "data/phase4_external/183777138.jpg",
+    "source_class": "sashimi",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "b4220d15d962588fe020ca28156c9b023dd9c944c0c7deb679968d1d1e3ed086",
+    "fingerprints": {
+      "sha256": "b4220d15d962588fe020ca28156c9b023dd9c944c0c7deb679968d1d1e3ed086",
+      "pixel_sha256": "511707cf9da916f58528f7bd562c91b899de658648b98344237935a91f14a89a",
+      "dhash": "10636266272942447582",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "07fd85702c0cf10f",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Luca.favorido",
+      "credit": "Own work",
+      "capture_date": "2024-04-06",
+      "camera_metadata": {
+        "Make": "HUAWEI",
+        "Model": "LLD-L31",
+        "DateTime": "2024:04:06 19:46:17",
+        "DateTimeOriginal": "2024:04:06 19:46:17",
+        "DateTimeDigitized": "2024:04:06 19:46:17"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Sashimi mix",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sashimi_mix.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Sashimi_mix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "baed76988554d2115389a1fb56aa5ec12329d3b3",
+      "upload_timestamp": "2026-02-11T20:58:42Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sashimi_mix.jpg/1280px-Sashimi_mix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 183777138,
+      "title": "File:Sashimi mix.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 208,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:183418884",
+    "path": "data/phase4_external/183418884.jpg",
+    "source_class": "sashimi",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "12d850e36a631f9dcca1d7826b02445cb6ac8f79aa2efc01373edde8e1c9aa62",
+    "fingerprints": {
+      "sha256": "12d850e36a631f9dcca1d7826b02445cb6ac8f79aa2efc01373edde8e1c9aa62",
+      "pixel_sha256": "194077519031025531e9d508a2042bc8e4aabddd642c8f3e9d31051ebbe37ef8",
+      "dhash": "1101088450015371191",
+      "width": 1280,
+      "height": 853
+    },
+    "group": "0b783eb82b9659db",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "TurnOnTheNight",
+      "credit": "Own work",
+      "capture_date": "2025-12-27",
+      "camera_metadata": {
+        "Make": "Panasonic",
+        "Model": "DC-S5M2X",
+        "DateTime": "2026:02:07 23:12:43",
+        "DateTimeOriginal": "2025:12:27 19:45:23",
+        "DateTimeDigitized": "2025:12:27 19:45:23"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Sashimi combo include salmon, hokkigai, tobiko, etc.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sashimi_combo_20251227194523.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sashimi_combo_20251227194523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "35f4fb1e77ad6ec6dbdb79afe252d426cef09790",
+      "upload_timestamp": "2026-02-07T15:37:40Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sashimi_combo_20251227194523.jpg/1280px-Sashimi_combo_20251227194523.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 183418884,
+      "title": "File:Sashimi combo 20251227194523.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 209,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:181936651",
+    "path": "data/phase4_external/181936651.jpg",
+    "source_class": "sashimi",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "04256be858c258d24585d381da75cb3b03a8bf33f588be2164f5d712f306ff8f",
+    "fingerprints": {
+      "sha256": "04256be858c258d24585d381da75cb3b03a8bf33f588be2164f5d712f306ff8f",
+      "pixel_sha256": "2163eb966445c0c76676f8e6a21e3e289b18051f16a6b3d0c988874f752e600e",
+      "dhash": "15002731059288464211",
+      "width": 1280,
+      "height": 646
+    },
+    "group": "1be803e472e282a4",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "ActivBowser9177",
+      "credit": "Own work",
+      "capture_date": "2025-07-05",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14 Plus",
+        "DateTimeOriginal": "2025:07:05 20:56:58",
+        "DateTimeDigitized": "2025:07:05 20:56:58"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "plate with sushi rolls, sashimi, ginger, and wasabi",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Sushi_and_Sashimi.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sushi_and_Sashimi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "bcb88d10f7f0d0516d7b0360c743eca89c72d0ad",
+      "upload_timestamp": "2026-01-16T23:16:26Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Sushi_and_Sashimi.jpg/1280px-Sushi_and_Sashimi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 181936651,
+      "title": "File:Sushi and Sashimi.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 210,
+      "known_labels": [
+        "sushi"
+      ],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:181280168",
+    "path": "data/phase4_external/181280168.jpg",
+    "source_class": "sashimi",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "647173776ed67837eaeb7be99b178b3ef7a3737499ff98d280d53a922c551a29",
+    "fingerprints": {
+      "sha256": "647173776ed67837eaeb7be99b178b3ef7a3737499ff98d280d53a922c551a29",
+      "pixel_sha256": "77190b3ba4b517ac3139030ef490123dd723ad3d0626311f61a535dd65ab9034",
+      "dhash": "2516062801050569619",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "27a1d6202dab7c27",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "LN9267",
+      "credit": "Own work",
+      "capture_date": "2026-01-05",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 15 Pro Max",
+        "DateTime": "2026:01:05 18:28:08",
+        "DateTimeOriginal": "2026:01:05 18:28:08",
+        "DateTimeDigitized": "2026:01:05 18:28:08"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "\u200b\u9019\u5f35\u7167\u7247\u5728\u77f3\u6392\u7063\u62cd\u651d\u3002",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Seac_Pai_Van_San_Miu_Supermarket_Cooked_Food_Centre_Salmon_Sashimi_05-01-2026.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Seac_Pai_Van_San_Miu_Supermarket_Cooked_Food_Centre_Salmon_Sashimi_05-01-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "06f75386ac8edae6bbf352f861d23ca2d29dc56c",
+      "upload_timestamp": "2026-01-05T11:09:08Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Seac_Pai_Van_San_Miu_Supermarket_Cooked_Food_Centre_Salmon_Sashimi_05-01-2026.jpg/1280px-Seac_Pai_Van_San_Miu_Supermarket_Cooked_Food_Centre_Salmon_Sashimi_05-01-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 181280168,
+      "title": "File:Seac Pai Van San Miu Supermarket Cooked Food Centre Salmon Sashimi 05-01-2026.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 211,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:169590407",
+    "path": "data/phase4_external/169590407.jpg",
+    "source_class": "spaghetti_carbonara",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "c60e904f803633104530bafa3ded585d4bc39c35174453f50b10ebcef47726d0",
+    "fingerprints": {
+      "sha256": "c60e904f803633104530bafa3ded585d4bc39c35174453f50b10ebcef47726d0",
+      "pixel_sha256": "c7b57fccf368045dff07959ef482d3144a8d3a8315d9e182116891f67a8a58c7",
+      "dhash": "10306209721439160094",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "d65565fcb67be886",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "JIP",
+      "credit": "Own work",
+      "capture_date": "2025-02-22",
+      "camera_metadata": {
+        "Make": "OLYMPUS IMAGING CORP.  ",
+        "Model": "E-M1            ",
+        "DateTime": "2025:02:22 20:58:56",
+        "DateTimeOriginal": "2025:02:22 20:58:56",
+        "DateTimeDigitized": "2025:02:22 20:58:56"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A bowl of spaghetti carbonara bought as a convenience meal from a Lidl grocery store with rawit chili added, eaten as an evening meal at a private apartment in Helsinki, Finland in February 2025.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Lidl_spaghetti_carbonara_with_rawit_chili_as_an_evening_meal_at_home.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Lidl_spaghetti_carbonara_with_rawit_chili_as_an_evening_meal_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "6bdc6906e189afccc8e56fe007eceef1739fca9d",
+      "upload_timestamp": "2025-07-09T23:14:16Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Lidl_spaghetti_carbonara_with_rawit_chili_as_an_evening_meal_at_home.jpg/1280px-Lidl_spaghetti_carbonara_with_rawit_chili_as_an_evening_meal_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 169590407,
+      "title": "File:Lidl spaghetti carbonara with rawit chili as an evening meal at home.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 215,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:152444711",
+    "path": "data/phase4_external/152444711.jpg",
+    "source_class": "spaghetti_carbonara",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "3dbac4090849286e296f8306fcbc7cfda7f36957fd0ddb587129307805a90869",
+    "fingerprints": {
+      "sha256": "3dbac4090849286e296f8306fcbc7cfda7f36957fd0ddb587129307805a90869",
+      "pixel_sha256": "6719ab9a6373e51da635fd70cdc1c2214ba00b3c282a094745eafd2761911b37",
+      "dhash": "17360433829055970063",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "c7cabc00d9620c72",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "JIP",
+      "credit": "Own work",
+      "capture_date": "2024-08-08",
+      "camera_metadata": {
+        "Make": "OLYMPUS IMAGING CORP.  ",
+        "Model": "E-M1            ",
+        "DateTime": "2024:08:08 11:24:45",
+        "DateTimeOriginal": "2024:08:08 11:24:45",
+        "DateTimeDigitized": "2024:08:08 11:24:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A plate of spaghetti carbonara served for lunch at restaurant Makaronitehdas at the Redi shopping centre in Kalasatama, Helsinki, Finland.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Spaghetti_carbonara_at_Makaronitehdas_Redi.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Spaghetti_carbonara_at_Makaronitehdas_Redi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "ae5f5136e625385f65bca33d7ebdfa30dc0ee89f",
+      "upload_timestamp": "2024-09-09T23:32:20Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spaghetti_carbonara_at_Makaronitehdas_Redi.jpg/1280px-Spaghetti_carbonara_at_Makaronitehdas_Redi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 152444711,
+      "title": "File:Spaghetti carbonara at Makaronitehdas Redi.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 220,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203829462",
+    "path": "data/phase4_external/203829462.jpg",
+    "source_class": "dosa",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "bd3c65db213278204024e60693698c56f9b1e5eb38dda74cd62157b33997dd58",
+    "fingerprints": {
+      "sha256": "bd3c65db213278204024e60693698c56f9b1e5eb38dda74cd62157b33997dd58",
+      "pixel_sha256": "70192bab2c70b9aaed528a6a918fddce86d86cce0430f23722297f0a12662e69",
+      "dhash": "10094584381712509966",
+      "width": 900,
+      "height": 1074
+    },
+    "group": "1ab99570aef4c571",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sannidhishetty",
+      "credit": "Own work",
+      "capture_date": "2026-11-25",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Across Karnataka, Tulu Nadu, Kerala, and South Indian tiffin centers, spongy dosas like set dosa and surnoli are beloved morning staples enjoyed with coconut chutney or sambar. To prepare them, soaked rice, urad dal, and beaten rice (poha or avalakki)\u2014often with fenugreek seeds\u2014are ground into a smooth batter, fermented overnight until airy, poured thickly onto a hot greased griddle without spreading thin, and cooked until golden on the bottom and dotted with tiny pores on top before serving with freshly ground coconut chutney tempered with mustard seeds.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Dosa_with_Coconut_Chutney.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Dosa_with_Coconut_Chutney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "9d5e67a8caf3381b9a23d11d60d526e40ea4b6fb",
+      "upload_timestamp": "2026-11-26T16:30:46Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Dosa_with_Coconut_Chutney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 203829462,
+      "title": "File:Dosa with Coconut Chutney.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 232,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203976487",
+    "path": "data/phase4_external/203976487.jpg",
+    "source_class": "idli",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "1d094694b356a837c2187560d281acf82c01d3ca84dc9260a115d8dc4439bdcd",
+    "fingerprints": {
+      "sha256": "1d094694b356a837c2187560d281acf82c01d3ca84dc9260a115d8dc4439bdcd",
+      "pixel_sha256": "7bc943a9838ee4ec455ff620a17be3fcbab3f17585c3e4de3ebceee48520ecd6",
+      "dhash": "17351329661154620355",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "96f598c453b43d89",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Compassfoodie",
+      "credit": "Own work",
+      "capture_date": "2026-10-23",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 15 Pro",
+        "DateTime": "2026:10:23 22:03:00",
+        "DateTimeOriginal": "2026:10:23 22:03:00",
+        "DateTimeDigitized": "2026:10:23 22:03:00"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A pillowy, plate-sized steamed Thatte Idli rests on a fresh green banana leaf, generously blanketed in fiery roasted lentil podi and aromatic ghee.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Authentic_South_Indian_Ghee_Podi_Thatte_Idli_Served_on_a_Banana_Leaf_with_Chutneys.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Authentic_South_Indian_Ghee_Podi_Thatte_Idli_Served_on_a_Banana_Leaf_with_Chutneys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "e67867e922d30fef5ed78921c2adb850a144e710",
+      "upload_timestamp": "2026-11-29T13:44:00Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Authentic_South_Indian_Ghee_Podi_Thatte_Idli_Served_on_a_Banana_Leaf_with_Chutneys.jpg/1280px-Authentic_South_Indian_Ghee_Podi_Thatte_Idli_Served_on_a_Banana_Leaf_with_Chutneys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203976487,
+      "title": "File:Authentic South Indian Ghee Podi Thatte Idli Served on a Banana Leaf with Chutneys.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 235,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203714527",
+    "path": "data/phase4_external/203714527.jpg",
+    "source_class": "idli",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "71747e5e410f1ff5e77f2dd72ece479160c2ce041137021389378d08560056b2",
+    "fingerprints": {
+      "sha256": "71747e5e410f1ff5e77f2dd72ece479160c2ce041137021389378d08560056b2",
+      "pixel_sha256": "4a4b4273e21391d663f86fa96437f7bf0aca00ae244f7cf530eedad594f00058",
+      "dhash": "13397308208694529577",
+      "width": 1280,
+      "height": 2274
+    },
+    "group": "748dbb788051f0dd",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dev Jadiya",
+      "credit": "Own work",
+      "capture_date": "2026-10-03",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S26 Ultra",
+        "DateTime": "2026:10:03 09:11:22",
+        "DateTimeOriginal": "2026:10:03 09:11:22",
+        "DateTimeDigitized": "2026:10:03 09:11:22"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Dining table at Bloom Hotel in Gurugram set with a red breakfast plate holding steamed white idli, a steel bowl of sambar, savory vada, and sliced watermelon and papaya alongside a glass of orange juice in Haryana, India.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hotel_breakfast_plate_with_steamed_idli,_sambar,_vada,_and_fresh_cut_fruit_at_Bloom_Hotel_in_Gurugram,_India_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Hotel_breakfast_plate_with_steamed_idli%2C_sambar%2C_vada%2C_and_fresh_cut_fruit_at_Bloom_Hotel_in_Gurugram%2C_India_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "bdb0341e4030468b5cae846baf3e1921dfce4b85",
+      "upload_timestamp": "2026-11-24T06:03:30Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hotel_breakfast_plate_with_steamed_idli%2C_sambar%2C_vada%2C_and_fresh_cut_fruit_at_Bloom_Hotel_in_Gurugram%2C_India_01.jpg/1280px-Hotel_breakfast_plate_with_steamed_idli%2C_sambar%2C_vada%2C_and_fresh_cut_fruit_at_Bloom_Hotel_in_Gurugram%2C_India_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203714527,
+      "title": "File:Hotel breakfast plate with steamed idli, sambar, vada, and fresh cut fruit at Bloom Hotel in Gurugram, India 01.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 238,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203714502",
+    "path": "data/phase4_external/203714502.jpg",
+    "source_class": "idli",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "d43cbc533890138613de2b1d86fa7006b9e54eb5229b8e4bef5ceeb1559c0336",
+    "fingerprints": {
+      "sha256": "d43cbc533890138613de2b1d86fa7006b9e54eb5229b8e4bef5ceeb1559c0336",
+      "pixel_sha256": "33a8ccb1563065df054386239eeef4040c8c6ce262650d47e92cf90ff447d213",
+      "dhash": "5087687870921491905",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "50d69bac28531a98",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dev Jadiya",
+      "credit": "Own work",
+      "capture_date": "2026-07-11",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S26 Ultra",
+        "DateTimeOriginal": "2026:07:11 08:47:04",
+        "DateTimeDigitized": "2026:07:11 08:47:04"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Overhead view of a vegetarian breakfast plate in Hyderabad featuring turmeric poha, a bowl of sambar, idli, triangle bread slices, saut\u00e9ed vegetables, and chutney alongside a glass of pineapple juice in Telangana, India.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Indian_vegetarian_breakfast_plate_with_yellow_poha,_sambar,_steamed_idli,_bread,_and_fruit_juice_in_Hyderabad,_India.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Indian_vegetarian_breakfast_plate_with_yellow_poha%2C_sambar%2C_steamed_idli%2C_bread%2C_and_fruit_juice_in_Hyderabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "0fee48567bcca941ddf0b44c04821e39871ac514",
+      "upload_timestamp": "2026-11-24T06:03:03Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Indian_vegetarian_breakfast_plate_with_yellow_poha%2C_sambar%2C_steamed_idli%2C_bread%2C_and_fruit_juice_in_Hyderabad%2C_India.jpg/1280px-Indian_vegetarian_breakfast_plate_with_yellow_poha%2C_sambar%2C_steamed_idli%2C_bread%2C_and_fruit_juice_in_Hyderabad%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203714502,
+      "title": "File:Indian vegetarian breakfast plate with yellow poha, sambar, steamed idli, bread, and fruit juice in Hyderabad, India.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 239,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204057667",
+    "path": "data/phase4_external/204057667.jpg",
+    "source_class": "biryani",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "1742fff1fd8c663f79b5ffea67ac63062c924cffd43ea2810f1a292bbc64c0b8",
+    "fingerprints": {
+      "sha256": "1742fff1fd8c663f79b5ffea67ac63062c924cffd43ea2810f1a292bbc64c0b8",
+      "pixel_sha256": "e199f13f6fd4e4aadf6a951dcee385f40c3482dc9f24b5c587e78307d1dd4cdc",
+      "dhash": "8210260654898730081",
+      "width": 1280,
+      "height": 1279
+    },
+    "group": "92cc2010b4c7bdff",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Gannu03",
+      "credit": "Own work",
+      "capture_date": "2026-11-28",
+      "camera_metadata": {
+        "Make": "samsung",
+        "DateTime": "2026:11:28 14:50:52",
+        "Model": "Galaxy S25",
+        "DateTimeOriginal": "2026:11:28 14:50:52",
+        "DateTimeDigitized": "2026:11:28 14:50:52"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Thalassery Biryani from Kerala.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Thalassery_Biryani.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Thalassery_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "777641874242da7e963fcbc9f25a35a794ab1232",
+      "upload_timestamp": "2026-11-30T17:09:35Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Thalassery_Biryani.jpg/1280px-Thalassery_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204057667,
+      "title": "File:Thalassery Biryani.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 246,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203686833",
+    "path": "data/phase4_external/203686833.jpg",
+    "source_class": "biryani",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "b369ebca030fc6071735dd568446393bcef9e775e5847fdea180e55de0e62072",
+    "fingerprints": {
+      "sha256": "b369ebca030fc6071735dd568446393bcef9e775e5847fdea180e55de0e62072",
+      "pixel_sha256": "d951c4439de084ebd5d628ef79784d79bdcddd92b8f4d526da14c565025d43a0",
+      "dhash": "13580785069376674153",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "e66390c87487da45",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sushant.raj0",
+      "credit": "Own work",
+      "capture_date": "2025-11-09",
+      "camera_metadata": {
+        "Make": "motorola",
+        "Model": "motorola edge 40 neo",
+        "DateTime": "2025:11:09 13:01:09",
+        "DateTimeDigitized": "2025:11:09 13:01:06",
+        "DateTimeOriginal": "2025:11:09 13:01:06"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "usual chicken biryani and chicken chilli in normal tier 3 cities",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Biryani_and_Chicken_chilli.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Chicken_Biryani_and_Chicken_chilli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "5efb7b46bccaec36186b5c83bdfd667bd32d8664",
+      "upload_timestamp": "2026-11-23T19:05:42Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Chicken_Biryani_and_Chicken_chilli.jpg/1280px-Chicken_Biryani_and_Chicken_chilli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203686833,
+      "title": "File:Chicken Biryani and Chicken chilli.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 251,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203685114",
+    "path": "data/phase4_external/203685114.jpg",
+    "source_class": "biryani",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "ca2fc5fa45b7cbac913b161cb833e32766e2eefe56d4892780291e3c4117367a",
+    "fingerprints": {
+      "sha256": "ca2fc5fa45b7cbac913b161cb833e32766e2eefe56d4892780291e3c4117367a",
+      "pixel_sha256": "0bf7cdc110c3758b66cae61fc507842b99d6638967a81635c7c3bc9116b47daf",
+      "dhash": "8098144440299370753",
+      "width": 1280,
+      "height": 1707
+    },
+    "group": "ff6dbd0cde80069d",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dev Jadiya",
+      "credit": "Own work",
+      "capture_date": "2026-07-09",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S26 Ultra",
+        "DateTime": "2026:07:09 19:52:24",
+        "DateTimeOriginal": "2026:07:09 19:52:24",
+        "DateTimeDigitized": "2026:07:09 19:52:24"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Black earthen handi pot filled with saffron-hued vegetarian dum biryani and metal serving spoons beside a plated portion and a water bottle on a restaurant table in India.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Hyderabadi_vegetarian_dum_biryani_served_in_a_black_clay_handi_pot_with_serving_spoons_in_a_restaurant_in_India.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Hyderabadi_vegetarian_dum_biryani_served_in_a_black_clay_handi_pot_with_serving_spoons_in_a_restaurant_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "bb5962c77a98d89cb3d45de0b59acd10589c8841",
+      "upload_timestamp": "2026-11-23T18:42:21Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Hyderabadi_vegetarian_dum_biryani_served_in_a_black_clay_handi_pot_with_serving_spoons_in_a_restaurant_in_India.jpg/1280px-Hyderabadi_vegetarian_dum_biryani_served_in_a_black_clay_handi_pot_with_serving_spoons_in_a_restaurant_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203685114,
+      "title": "File:Hyderabadi vegetarian dum biryani served in a black clay handi pot with serving spoons in a restaurant in India.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 252,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:203939628",
+    "path": "data/phase4_external/203939628.jpg",
+    "source_class": "samosa",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "f9498b6a88f57cd8eaea8b3af50afa7cd242681441909f8fb01d8935752c01e8",
+    "fingerprints": {
+      "sha256": "f9498b6a88f57cd8eaea8b3af50afa7cd242681441909f8fb01d8935752c01e8",
+      "pixel_sha256": "11701f2721b47017d267be7383aeeafa09d0242797f927ddcada5559c7bc6a59",
+      "dhash": "1829348948534022376",
+      "width": 1280,
+      "height": 1249
+    },
+    "group": "83f1a0bc7a168b0e",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Rangan Datta Wiki",
+      "credit": "Own work",
+      "capture_date": "2025-10-15",
+      "camera_metadata": {
+        "Make": "samsung",
+        "DateTime": "2025:10:15 07:38:46",
+        "Model": "SM-A127F",
+        "DateTimeOriginal": "2025:10:15 07:38:46",
+        "DateTimeDigitized": "2025:10:15 07:38:46"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Mini Samosa with chili, Charminar, Hyderabad",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mini_Samosa_with_chili,_Charminar,_Hyderabad.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mini_Samosa_with_chili%2C_Charminar%2C_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "3d35aa2c49fc16ab1cb3b79d91b54690b30347ee",
+      "upload_timestamp": "2026-11-28T17:37:13Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mini_Samosa_with_chili%2C_Charminar%2C_Hyderabad.jpg/1280px-Mini_Samosa_with_chili%2C_Charminar%2C_Hyderabad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203939628,
+      "title": "File:Mini Samosa with chili, Charminar, Hyderabad.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 255,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:186922199",
+    "path": "data/phase4_external/186922199.jpg",
+    "source_class": "samosa",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "232a07e8b3fdbd56e4148d07fcad5c9cb13fa7bd1864e8cdc9f8bbaef7338226",
+    "fingerprints": {
+      "sha256": "232a07e8b3fdbd56e4148d07fcad5c9cb13fa7bd1864e8cdc9f8bbaef7338226",
+      "pixel_sha256": "6511152151354b80cc9c6c56058031f914c78f0cbbe50644699974f75cd2d088",
+      "dhash": "4579390970853157639",
+      "width": 677,
+      "height": 1200
+    },
+    "group": "06934eb8d2e3753c",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Fatimah Bello",
+      "credit": "Own work",
+      "capture_date": "2026-03-06",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "Fried samosa",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fried_Samosa_snack.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Fried_Samosa_snack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "fc05e07c1a5066374c438cd1ea18b0ca11f2d1af",
+      "upload_timestamp": "2026-03-24T18:35:35Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Fried_Samosa_snack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 186922199,
+      "title": "File:Fried Samosa snack.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 262,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:177796607",
+    "path": "data/phase4_external/177796607.jpg",
+    "source_class": "bibimbap",
+    "kind": "unfamiliar",
+    "label": -1,
+    "sha256": "69143b6b820018c0ff6efe61d642478141fff8130d20139217ab5dc4f514a4ab",
+    "fingerprints": {
+      "sha256": "69143b6b820018c0ff6efe61d642478141fff8130d20139217ab5dc4f514a4ab",
+      "pixel_sha256": "eb031c9ea56da2cebfe62882754b946342c7570939a3aca029dd2fcc367b6dcd",
+      "dhash": "14432283804184258339",
+      "width": 1280,
+      "height": 577
+    },
+    "group": "4bf95f54c2fcac89",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Stinglehammer",
+      "credit": "Own work",
+      "capture_date": "2025-10-16",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "SM-G991B",
+        "DateTime": "2025:10:16 14:01:41",
+        "DateTimeOriginal": "2025:10:16 14:01:41",
+        "DateTimeDigitized": "2025:10:16 14:01:41"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Kimchi and bibimbap",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kimchi_and_bibimbap.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kimchi_and_bibimbap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "ca0f42f4d4e9d2ba7c17cf6b82f84c2dbd8f8674",
+      "upload_timestamp": "2025-11-03T18:31:13Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Kimchi_and_bibimbap.jpg/1280px-Kimchi_and_bibimbap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 177796607,
+      "title": "File:Kimchi and bibimbap.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 281,
+      "known_labels": [],
+      "multiple_foods": true,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204083917",
+    "path": "data/phase4_external/204083917.jpg",
+    "source_class": "dog",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "faca16e8a249c8c4296e19b93390e31a14415a4b62d85fefa7c0bdf54ccbace5",
+    "fingerprints": {
+      "sha256": "faca16e8a249c8c4296e19b93390e31a14415a4b62d85fefa7c0bdf54ccbace5",
+      "pixel_sha256": "c1e06c18954ed76b66cdcc89180f0f5b603527fe07a280a3b01ace62f5e4867b",
+      "dhash": "11283095481204722467",
+      "width": 1280,
+      "height": 803
+    },
+    "group": "513a96d88d8458b5",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Slyronit",
+      "credit": "Own work",
+      "capture_date": "2026-11-21",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone Duo",
+        "DateTime": "2026:11:21 17:43:44",
+        "DateTimeOriginal": "2026:11:21 17:43:44",
+        "DateTimeDigitized": "2026:11:21 17:43:44"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Coco the Beagle with a friend at Paw Yard, Bangkok",
+      "page_url": "https://commons.wikimedia.org/wiki/File:A_Beagle_with_a_friend_at_the_dog_park_09.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/A_Beagle_with_a_friend_at_the_dog_park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "73ad6dc7fc72cff9c8dd9aa2afef38b382f0f01e",
+      "upload_timestamp": "2026-12-01T02:58:37Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/A_Beagle_with_a_friend_at_the_dog_park_09.jpg/1280px-A_Beagle_with_a_friend_at_the_dog_park_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204083917,
+      "title": "File:A Beagle with a friend at the dog park 09.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 285,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204047133",
+    "path": "data/phase4_external/204047133.jpg",
+    "source_class": "dog",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "4888ec98e6267dfb3a58b5b9087b0e4e650f103289743e940de04bd6f7e68959",
+    "fingerprints": {
+      "sha256": "4888ec98e6267dfb3a58b5b9087b0e4e650f103289743e940de04bd6f7e68959",
+      "pixel_sha256": "9ca54d1b4df2af2fd001e774c74096fe1a7ed886181d711396fe8b7ba40413ab",
+      "dhash": "805981381332657510",
+      "width": 1280,
+      "height": 960
+    },
+    "group": "408e93d82a7f8890",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "KotaiB",
+      "credit": "Own work",
+      "capture_date": "2026-11-29",
+      "camera_metadata": {
+        "Make": "OM Digital Solutions   ",
+        "Model": "OM-1MarkII      ",
+        "DateTime": "2026:11:29 11:12:08",
+        "DateTimeOriginal": "2026:11:29 11:12:08",
+        "DateTimeDigitized": "2026:11:29 11:12:08"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Siberian Husky pulls a sled",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Siberian_Husky_dog_sled.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Siberian_Husky_dog_sled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "be0e2e0863c8c24f891c2374c6a3275a63aadeaf",
+      "upload_timestamp": "2026-11-30T13:50:49Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Siberian_Husky_dog_sled.jpg/1280px-Siberian_Husky_dog_sled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204047133,
+      "title": "File:Siberian Husky dog sled.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 288,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204067966",
+    "path": "data/phase4_external/204067966.jpg",
+    "source_class": "cat",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "732959a9f7082bfadbe9239eb8cf884e6b5bf1eddddec7a6cbeeb503b727340c",
+    "fingerprints": {
+      "sha256": "732959a9f7082bfadbe9239eb8cf884e6b5bf1eddddec7a6cbeeb503b727340c",
+      "pixel_sha256": "f4dad20976646a1ce81b52422152894a2ce054b91f4fa3917ea0d6de54d4eb22",
+      "dhash": "988427265684764009",
+      "width": 1280,
+      "height": 1700
+    },
+    "group": "e914ec1428e52387",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Wiki leylek",
+      "credit": "Own work",
+      "capture_date": "2026-11-28",
+      "camera_metadata": {
+        "Make": "Xiaomi",
+        "DateTime": "2026:11:28 17:30:35",
+        "Model": "REDMI Note 15 Pro",
+        "DateTimeOriginal": "2026:11:28 17:30:35",
+        "DateTimeDigitized": "2026:11:28 17:30:35"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A cat in the garden of Fatih Mosque.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:A_cat_in_%C4%B0stanbul_28.11.2026.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/A_cat_in_%C4%B0stanbul_28.11.2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "551f40e11eac474e88f5032b92a9b47d4d520479",
+      "upload_timestamp": "2026-11-30T21:01:02Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/A_cat_in_%C4%B0stanbul_28.11.2026.jpg/1280px-A_cat_in_%C4%B0stanbul_28.11.2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204067966,
+      "title": "File:A cat in \u0130stanbul 28.11.2026.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 299,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204113624",
+    "path": "data/phase4_external/204113624.jpg",
+    "source_class": "flower",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "a7523c21667d356a513e586cb1872e7522559fe065e0051578201c5c4f1c250c",
+    "fingerprints": {
+      "sha256": "a7523c21667d356a513e586cb1872e7522559fe065e0051578201c5c4f1c250c",
+      "pixel_sha256": "e067b5b07153636f1086d1b3480c947c27fcc98437adc850ecb356323e19f105",
+      "dhash": "1614232361936894259",
+      "width": 1280,
+      "height": 1920
+    },
+    "group": "97effc240d8fb38d",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Gangulybiswarup",
+      "credit": "Own work",
+      "capture_date": "2026-11-29",
+      "camera_metadata": {
+        "Make": "SONY",
+        "Model": "ILCE-7C",
+        "DateTime": "2026:11:30 14:24:00",
+        "DateTimeOriginal": "2026:11:29 11:36:29",
+        "DateTimeDigitized": "2026:11:29 11:36:29"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "KOLKATA, INDIA. 29 NOVEMBER, 2026: The **Wikipedia 25th Birthday Celebration cum Workshop**, organised by the West Bengal Wikimedians User Group, was held at the Birla Industrial & Technological Museum (BITM), Kolkata. The day-long event brought together Wikimedia contributors, volunteers and invited guests to celebrate Wikipedia's 25th anniversary through discussions, presentations, live editing, interactive workshops and experience sharing. Highlights included a panel discussion on the Wikimedia Foundation, an interactive session with noted Bengali writer Parimal Bhattacharya, birthday cake-cutting and group photography, presentations on Wikimedia projects, Wiki Loves Butterfly and Wiki Exploration Program, and discussions on recent Wikimedia events, including Wikimania 2026, Wiki Conference India 2026, Bangla WikiConference 2026 and Train the Trainer 2026. The programme also featured practical troubleshooting and discussions on future community initiatives. **The attendees included Amitabh Gupta, Ananya Mondal, Anupam Dutta, Biswarup Ganguly, Chitraparna Singha, Joyshreeram Sarkar, Kazi Mizanur Rahaman, Kingshuk Mondal, Lakhikanta Manna, Parimal Bhattacharya, Paramanu Sarkar, Pinaki Biswas, Rangan Datta, Runa Bhattacharjee, Saikat Surai, Salil Kumar Mukherjee, Sanchari Purkait, Shourya Mukherjee, Shah Alam Biswas, Shubhajit Biswas, Soma Sengupta, Sourav Biswas, Sujata Nettime, Sumit Surai, Swarajit Ghosh, Tarun Samanta, Tisha Mukherjee and Tushar Kanti Sannigrahi.** The celebration fostered community bonding, knowledge sharing and renewed commitment to free knowledge and open collaboration. (Photo: Biswarup Ganguly)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Parimal_Bhattacharya_With_Memento_And_Flower_Bouquet_As_Guest_-_Wikipedia_25th_Birthday_Celebration_-_Kolkata_2026-11-29_01280.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Parimal_Bhattacharya_With_Memento_And_Flower_Bouquet_As_Guest_-_Wikipedia_25th_Birthday_Celebration_-_Kolkata_2026-11-29_01280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "7c20f20701baed15a82b32a90c60d1c68543caa2",
+      "upload_timestamp": "2026-12-01T15:50:49Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Parimal_Bhattacharya_With_Memento_And_Flower_Bouquet_As_Guest_-_Wikipedia_25th_Birthday_Celebration_-_Kolkata_2026-11-29_01280.jpg/1280px-Parimal_Bhattacharya_With_Memento_And_Flower_Bouquet_As_Guest_-_Wikipedia_25th_Birthday_Celebration_-_Kolkata_2026-11-29_01280.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204113624,
+      "title": "File:Parimal Bhattacharya With Memento And Flower Bouquet As Guest - Wikipedia 25th Birthday Celebration - Kolkata 2026-11-29 01280.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 304,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204111236",
+    "path": "data/phase4_external/204111236.jpg",
+    "source_class": "flower",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "1d8d9b5a33f2d6fb1b56d5d93aa5c21b42502572f2261b73ec90f568ab57042d",
+    "fingerprints": {
+      "sha256": "1d8d9b5a33f2d6fb1b56d5d93aa5c21b42502572f2261b73ec90f568ab57042d",
+      "pixel_sha256": "3e39818bfc3c508f6357bd7df651f95770a82f9125167fe9c3c57c011f8af507",
+      "dhash": "12437850533680467213",
+      "width": 1280,
+      "height": 1920
+    },
+    "group": "90fc2fdc79418042",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Steffen Bauer (www.saatpilot.de)",
+      "credit": "Own work",
+      "capture_date": "2026-11-17",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 16 Pro",
+        "DateTime": "2026:11:17 18:47:09",
+        "DateTimeOriginal": "2026:11:17 18:47:09",
+        "DateTimeDigitized": "2026:11:17 18:47:09"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Salvia sclarea 'Vatican White' (German: Muskatellersalbei 'Vatican White') is a white-flowered selection of clary sage, a biennial native to the Mediterranean and central Asia. It forms large broad leaves and tall spikes of white flowers with pale bracts. Family: Lamiaceae. This photograph shows: tall white flower spikes with pale bracts above large broad leaves.Scientific name: Salvia sclarea 'Vatican White'Family: LamiaceaeCommon names: clary sage 'Vatican White', Muskatellersalbei 'Vatican White'Seeds of this variety: SaatPilot \u2013 www.saatpilot.de",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Salvia_sclarea_%27Vatican_White%27_(clary_sage),_tall_white_flower_spikes_with_pale_bracts_above_large_broad_leaves_(SaatPilot).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Salvia_sclarea_%27Vatican_White%27_%28clary_sage%29%2C_tall_white_flower_spikes_with_pale_bracts_above_large_broad_leaves_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "6d7278a09b2a48e48ac25f95d222c60ae567a716",
+      "upload_timestamp": "2026-12-01T14:57:36Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Salvia_sclarea_%27Vatican_White%27_%28clary_sage%29%2C_tall_white_flower_spikes_with_pale_bracts_above_large_broad_leaves_%28SaatPilot%29.jpg/1280px-Salvia_sclarea_%27Vatican_White%27_%28clary_sage%29%2C_tall_white_flower_spikes_with_pale_bracts_above_large_broad_leaves_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204111236,
+      "title": "File:Salvia sclarea 'Vatican White' (clary sage), tall white flower spikes with pale bracts above large broad leaves (SaatPilot).jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 308,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  },
+  {
+    "sample_id": "commons:204146150",
+    "path": "data/phase4_external/204146150.jpg",
+    "source_class": "building",
+    "kind": "nonfood",
+    "label": -1,
+    "sha256": "b495bf7bdd907aea8eca6ef5b47f83aaa751cb978b8611e1a52116225b965802",
+    "fingerprints": {
+      "sha256": "b495bf7bdd907aea8eca6ef5b47f83aaa751cb978b8611e1a52116225b965802",
+      "pixel_sha256": "532b66dc1c2ea0e30abe55c4c44603e894d6471969874cf462c1be054724cb95",
+      "dhash": "17341468029858701737",
+      "width": 1280,
+      "height": 723
+    },
+    "group": "3a79b490260c4f05",
+    "role": "development",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Alexis Jazz",
+      "credit": "Own work",
+      "capture_date": "2024-07-02",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone SE (2nd generation)",
+        "DateTime": "2026:12:01 17:17:13",
+        "DateTimeOriginal": "2024:07:02 10:32:54",
+        "DateTimeDigitized": "2024:07:02 10:32:54"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Laundry building on an RV park",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Preferred_RV_Resort,_Laundry_building.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pahrump%2C_Nevada_-_Preferred_RV_Resort%2C_Laundry_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "d97beddfe71e58bf46dbbc46a16b7679f30d0921",
+      "upload_timestamp": "2026-12-02T10:01:46Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pahrump%2C_Nevada_-_Preferred_RV_Resort%2C_Laundry_building.jpg/1280px-Pahrump%2C_Nevada_-_Preferred_RV_Resort%2C_Laundry_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 204146150,
+      "title": "File:Pahrump, Nevada - Preferred RV Resort, Laundry building.jpg"
+    },
+    "annotation_status": "blinded_before_new_inference",
+    "annotation": {
+      "status": "include",
+      "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+      "contact_sheet_ordinal": 327,
+      "known_labels": [],
+      "multiple_foods": false,
+      "multilabel_eligible": true,
+      "primary_box": null,
+      "box_scope": null
+    }
+  }
+]

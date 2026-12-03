@@ -1,0 +1,102 @@
+python : test_invalid_upload_and_missing_model (test_application.APITests.test_invalid_upload_and_missing_model) ... ok
+At line:2 char:142
++ ... ch_deps;.'; python -m unittest discover -s tests -v *> runs/phase4_v1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_invalid_up...g_model) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_nutrition_notfound_and_external_failure (test_application.APITests.test_nutrition_notfound_and_external_failure) 
+... ok
+test_prediction_and_metadata_only_history (test_application.APITests.test_prediction_and_metadata_only_history) ... ok
+test_static_health_and_openapi (test_application.APITests.test_static_health_and_openapi) ... ok
+test_abstention_entropy_and_output_shape (test_application.CoreTests.test_abstention_entropy_and_output_shape) ... ok
+test_bad_and_oversized_uploads (test_application.CoreTests.test_bad_and_oversized_uploads) ... ok
+test_bootstrap_reproducibility_and_degenerate_perfect_case 
+(test_application.CoreTests.test_bootstrap_reproducibility_and_degenerate_perfect_case) ... ok
+test_calibration_registry_validation (test_application.CoreTests.test_calibration_registry_validation) ... ok
+test_decode_and_efficientnet_input (test_application.CoreTests.test_decode_and_efficientnet_input) ... ok
+test_temperature_and_exact_target_coverage (test_application.CoreTests.test_temperature_and_exact_target_coverage) ... 
+ok
+test_archive_to_real_manifest (test_application.DatasetTests.test_archive_to_real_manifest) ... ok
+test_overlap_and_path_traversal_rejected (test_application.DatasetTests.test_overlap_and_path_traversal_rejected) ... 
+ok
+test_reproducible_official_test_isolation (test_application.DatasetTests.test_reproducible_official_test_isolation) 
+... ok
+test_api_and_evaluator_export_identical_probabilities_and_decisions 
+(test_final_pipeline.FinalPipelineTests.test_api_and_evaluator_export_identical_probabilities_and_decisions) ... ok
+test_average_is_mean_of_probabilities_not_logits 
+(test_final_pipeline.FinalPipelineTests.test_average_is_mean_of_probabilities_not_logits) ... ok
+test_changed_model_calibration_policy_rejected 
+(test_final_pipeline.FinalPipelineTests.test_changed_model_calibration_policy_rejected) ... ok
+test_failed_evaluation_and_existing_output_are_not_reported_complete 
+(test_final_pipeline.FinalPipelineTests.test_failed_evaluation_and_existing_output_are_not_reported_complete) ... ok
+test_manifest_ids_hashes_overlap_and_traversal 
+(test_final_pipeline.FinalPipelineTests.test_manifest_ids_hashes_overlap_and_traversal) ... ok
+test_only_complete_evaluations_are_visible 
+(test_final_pipeline.FinalPipelineTests.test_only_complete_evaluations_are_visible) ... ok
+test_optical_barcode_route_and_missing_dependency 
+(test_final_pipeline.FinalPipelineTests.test_optical_barcode_route_and_missing_dependency) ... ok
+test_mixed_and_nonfinite_score_domains_rejected 
+(test_phase2.DecisionScoreTests.test_mixed_and_nonfinite_score_domains_rejected) ... ok
+test_negative_distance_threshold_is_not_a_probability 
+(test_phase2.DecisionScoreTests.test_negative_distance_threshold_is_not_a_probability) ... ok
+test_distances_agree_with_explicit_reference_formulas 
+(test_phase2.GeometryTests.test_distances_agree_with_explicit_reference_formulas) ... ok
+test_threshold_preserves_ties_and_orientation 
+(test_phase2.GeometryTests.test_threshold_preserves_ties_and_orientation) ... ok
+test_extreme_wrong_logits_preserve_raw_nll_instead_of_clipping 
+(test_phase2.PublishedAnalysisTests.test_extreme_wrong_logits_preserve_raw_nll_instead_of_clipping) ... ok
+test_float32_saved_logits_are_analyzed_in_float64 
+(test_phase2.PublishedAnalysisTests.test_float32_saved_logits_are_analyzed_in_float64) ... ok
+test_rank_auc_gives_half_credit_to_cross_class_ties 
+(test_phase2.PublishedAnalysisTests.test_rank_auc_gives_half_credit_to_cross_class_ties) ... ok
+test_zero_observed_errors_do_not_imply_zero_binomial_uncertainty 
+(test_phase2.PublishedAnalysisTests.test_zero_observed_errors_do_not_imply_zero_binomial_uncertainty) ... ok
+test_progressive_stages_and_bn_statistics_are_explicit 
+(test_phase2.RecoveryAndUnfreezingTests.test_progressive_stages_and_bn_statistics_are_explicit) ... ok
+test_reader_retries_windows_share_locks_but_rejects_corrupt_json 
+(test_phase2.RecoveryAndUnfreezingTests.test_reader_retries_windows_share_locks_but_rejects_corrupt_json) ... ok
+test_temporary_windows_lock_retried_but_permanent_failure_raised 
+(test_phase2.RecoveryAndUnfreezingTests.test_temporary_windows_lock_retried_but_permanent_failure_raised) ... ok
+test_duplicate_banding_catches_four_bit_change_across_bands 
+(test_phase3.ExternalContracts.test_duplicate_banding_catches_four_bit_change_across_bands) ... ok
+test_license_capture_and_camera_checks (test_phase3.ExternalContracts.test_license_capture_and_camera_checks) ... ok
+test_adapter_identity_and_zero_initialized_up_projection 
+(test_phase3.PeftContracts.test_adapter_identity_and_zero_initialized_up_projection) ... ok
+test_lora_identity_and_gradient_flow_keep_base_frozen 
+(test_phase3.PeftContracts.test_lora_identity_and_gradient_flow_keep_base_frozen) ... ok
+test_offline_lookup_never_calls_network (test_phase4.OfflineContracts.test_offline_lookup_never_calls_network) ... ok
+test_product_http404_is_not_an_upstream_outage 
+(test_phase4.OfflineContracts.test_product_http404_is_not_an_upstream_outage) ... ok
+test_transient_upstream_failure_has_one_bounded_retry 
+(test_phase4.OfflineContracts.test_transient_upstream_failure_has_one_bounded_retry) ... ok
+test_fingerprints_support_valid_small_official_images 
+(test_phase4.StatisticalContracts.test_fingerprints_support_valid_small_official_images) ... ok
+test_single_geometry_score_does_not_require_other_detector_banks 
+(test_phase4.StatisticalContracts.test_single_geometry_score_does_not_require_other_detector_banks) ... ok
+test_temperature_fit_is_invariant_to_float32_storage 
+(test_phase4.StatisticalContracts.test_temperature_fit_is_invariant_to_float32_storage) ... ok
+test_tied_average_precision_matches_threshold_groups 
+(test_phase4.StatisticalContracts.test_tied_average_precision_matches_threshold_groups) ... ok
+test_unknown_only_scope_has_no_invented_accuracy 
+(test_phase4.StatisticalContracts.test_unknown_only_scope_has_no_invented_accuracy) ... ok
+test_weighted_f1_and_perclass_denominators 
+(test_phase4.StatisticalContracts.test_weighted_f1_and_perclass_denominators) ... ok
+test_missing_deployment_falls_back_to_historical 
+(test_torch_contract.DeploymentContractTests.test_missing_deployment_falls_back_to_historical) ... ok
+test_pilot_cannot_be_exported_as_selected_model 
+(test_torch_contract.DeploymentContractTests.test_pilot_cannot_be_exported_as_selected_model) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 35.058s
+
+OK
+{
+  "manifest": "C:\\Users\\RR\\AppData\\Local\\Temp\\tmpmmhr8h2f\\output\\manifest.csv",
+  "counts": {
+    "train": 32,
+    "calibration": 4,
+    "validation": 4,
+    "test": 12
+  }
+}

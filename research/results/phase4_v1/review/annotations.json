@@ -1,0 +1,3917 @@
+{
+  "commons:186110934": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 1,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178192316": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 2,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:175975294": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 3,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:175975292": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 4,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:174323998": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 5,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:162287331": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 6,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:159487196": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 7,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:156370936": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 8,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:154995792": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 9,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:154105345": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 10,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:152900820": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 11,
+    "known_labels": [
+      "apple_pie",
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:152607159": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 12,
+    "known_labels": [
+      "apple_pie"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:149740243": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 13,
+    "known_labels": [
+      "caesar_salad"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:146980983": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 14,
+    "known_labels": [
+      "caesar_salad"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203570408": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 15,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203335306": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 16,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194025984": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 17,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:187754047": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 18,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:186607888": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 19,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:185759469": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 20,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:185591547": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 21,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181054949": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 22,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181000710": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 23,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181000706": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 24,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178097551": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 25,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:174495535": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 26,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:162052111": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 27,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:162052112": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 28,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:159796436": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 29,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:157606872": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 30,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:157606868": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 31,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:157052306": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 32,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:156659222": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 33,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:155761408": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 34,
+    "known_labels": [
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203335090": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 35,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.15,
+      0.5,
+      0.95
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:203333368": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 36,
+    "known_labels": [
+      "french_fries",
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.05,
+      0,
+      1,
+      0.5
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:203333106": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 37,
+    "known_labels": [
+      "french_fries",
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.5,
+      0.25,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:203330824": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 38,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.05,
+      0.1,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:202532033": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 39,
+    "known_labels": [
+      "french_fries",
+      "hamburger"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.55,
+      0.1,
+      1,
+      0.9
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:201815093": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 40,
+    "known_labels": [
+      "french_fries",
+      "hamburger"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.05,
+      0.65,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:201754815": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 41,
+    "known_labels": [
+      "french_fries",
+      "hamburger"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:201256989": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 42,
+    "known_labels": [
+      "french_fries",
+      "hamburger"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.2,
+      0.65,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:200622168": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 43,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:196465662": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 44,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:195956377": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 45,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194434003": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 46,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:193510317": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 47,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:191638171": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 48,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0,
+      0.5,
+      0.7
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:190362750": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 49,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:188888717": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 50,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": false,
+    "primary_box": [
+      0.02,
+      0.3,
+      0.55,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:187362966": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 51,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:186975775": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 52,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.05,
+      0.05,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:186613792": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 53,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.2,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:186201234": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 54,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.35,
+      0.9,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:203376086": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 55,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203376081": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 56,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203061535": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 57,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202955826": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 58,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202927019": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 59,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202341008": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 60,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202269935": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 61,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201505535": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 62,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201505534": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 63,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201406180": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 64,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201406178": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 65,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200698591": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 66,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200261669": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 67,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200084474": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 68,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200084473": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 69,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199039407": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 70,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199039222": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 71,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198797580": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 72,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198797579": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 73,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198679622": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 74,
+    "known_labels": [
+      "hamburger",
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.05,
+      0.2,
+      0.95,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:203942711": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 75,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203832073": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 76,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203813543": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 77,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203813539": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 78,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203813489": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 79,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203732775": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 80,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203732232": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 81,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203714478": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 82,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": false,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203714477": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 83,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203712757": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 84,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203712410": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 85,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203684218": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 86,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203684196": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 87,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203684194": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 88,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203683441": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 89,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203683438": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 90,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203682409": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 91,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203679301": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 92,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203678685": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 93,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203636089": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 94,
+    "known_labels": [
+      "ice_cream"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201134250": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 95,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.2,
+      0.35,
+      0.85,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:200132371": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 96,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.1,
+      0.15,
+      0.95,
+      0.95
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:200131446": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 97,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.1,
+      0.05,
+      0.95,
+      0.95
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:192624116": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 98,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.3,
+      0.1,
+      0.95,
+      0.8
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:192624115": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 99,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:191729032": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 100,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.25,
+      0.75,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:191555913": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 101,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.1,
+      0.05,
+      0.9,
+      0.95
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:187627349": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 102,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.2,
+      0.15,
+      0.8,
+      0.9
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:185404983": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 103,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.15,
+      0.25,
+      0.9,
+      0.9
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:183835966": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 104,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.05,
+      0.05,
+      0.95,
+      0.95
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:181823726": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 105,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181469346": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 106,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:179703358": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 107,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.15,
+      0.3,
+      0.95,
+      0.75
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:177675899": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 108,
+    "known_labels": [
+      "omelette",
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.25,
+      0.4,
+      1,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:175198161": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 109,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0,
+      0.2,
+      0.6,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:173726775": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 110,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:172759599": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 111,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:164341640": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 112,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.2,
+      0.2,
+      0.85,
+      0.85
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:164327052": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 113,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.1,
+      0.35,
+      0.95,
+      1
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:163688851": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 114,
+    "known_labels": [
+      "omelette",
+      "chicken_curry"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": [
+      0.3,
+      0.05,
+      0.85,
+      0.6
+    ],
+    "box_scope": "Coarse AI-assisted visible extent, no human/expert box adjudication; diagnostic only"
+  },
+  "commons:204057932": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 115,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204055297": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 116,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204022930": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 117,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203970530": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 118,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203969277": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 119,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203969276": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 120,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203932127": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 121,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203903286": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 122,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203866020": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 123,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203833773": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 124,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203833770": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 125,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203832272": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 126,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203801131": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 127,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203762561": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 128,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203762560": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 129,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203762450": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 130,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203762448": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 131,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203743664": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 132,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203741297": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 133,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203722529": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 134,
+    "known_labels": [
+      "pizza"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": false,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:174988781": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 135,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:174988777": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 136,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:171921813": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 137,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:164163450": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 138,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:163574851": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 139,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:159735080": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 140,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:146167273": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 141,
+    "known_labels": [
+      "spaghetti_bolognese"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203615018": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 142,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203615017": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 143,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203219573": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 144,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202996049": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 145,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202795202": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 146,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202439191": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 147,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202439184": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 148,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202196237": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 149,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202173302": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 150,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201449294": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 151,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201224922": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 152,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201028291": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 153,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200089965": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 154,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199369605": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 155,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199250772": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 156,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199025682": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 157,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198856419": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 158,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198576130": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 159,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198529458": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 160,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198527174": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 161,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203802110": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 162,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203461902": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 163,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203424302": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 164,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203259333": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 165,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202698806": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 166,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202603699": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 167,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201890295": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 168,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200816464": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 169,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199123217": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 170,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198634381": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 171,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203661067": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 172,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203661064": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 173,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203329100": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 174,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202196181": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 175,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201227254": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 176,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:191776737": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 177,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:187821569": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 178,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178948267": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 179,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178022052": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 180,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:175404660": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 181,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:200153698": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 182,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198576981": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 183,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:198079475": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 184,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:196980924": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 185,
+    "known_labels": [
+      "hamburger"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": false,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:196980169": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 186,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:196980158": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 187,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:195576267": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 188,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194026519": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 189,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:187627265": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 190,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181693544": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 191,
+    "known_labels": [
+      "french_fries"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203270297": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 192,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203187197": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 193,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203067476": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 194,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202916251": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 195,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202916249": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 196,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202700295": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 197,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202452399": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 198,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202237820": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 199,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:202172651": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 200,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201992305": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 201,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:195668411": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 202,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194805668": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 203,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:193121892": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 204,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:192164910": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 205,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:184239022": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 206,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:184239013": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 207,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:183777138": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 208,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:183418884": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 209,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181936651": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 210,
+    "known_labels": [
+      "sushi"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:181280168": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 211,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178145502": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 212,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:171236293": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 213,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:171236294": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 214,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:169590407": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 215,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:159259746": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 216,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:158656575": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 217,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:154823648": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 218,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:154084524": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 219,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:152444711": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 220,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:152148900": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 221,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:156451635": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 222,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204057556": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 223,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204057391": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 224,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204022352": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 225,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204021927": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 226,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203963709": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 227,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203960308": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 228,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203960305": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 229,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203941225": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 230,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203941226": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 231,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203829462": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 232,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203978677": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 233,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203976503": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 234,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203976487": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 235,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203942122": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 236,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203942123": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 237,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203714527": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 238,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203714502": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 239,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203685210": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 240,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203685209": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 241,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203685117": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 242,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204061409": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 243,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204061347": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 244,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204061296": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 245,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204057667": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 246,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204043766": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 247,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203965869": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 248,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203727201": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 249,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203723112": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 250,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203686833": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 251,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203685114": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 252,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204067302": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 253,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204055603": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 254,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203939628": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 255,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203819504": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 256,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203685223": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 257,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203619955": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 258,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203438404": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 259,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203152805": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 260,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:201513010": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 261,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:186922199": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 262,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203146876": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 263,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203146877": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 264,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199356753": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 265,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199356752": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 266,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194951553": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 267,
+    "known_labels": [
+      "omelette"
+    ],
+    "multiple_foods": true,
+    "multilabel_eligible": false,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:194296238": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 268,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:180115568": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 269,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:180115567": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 270,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:179428367": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 271,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:179428366": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 272,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:199464690": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 273,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:197319223": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 274,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:191638186": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 275,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:186203682": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 276,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:186200743": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 277,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:182107358": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 278,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178708392": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 279,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:178016264": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 280,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:177796607": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 281,
+    "known_labels": [],
+    "multiple_foods": true,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:177796606": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 282,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204109442": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 283,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204109435": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 284,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204083917": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 285,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204083911": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 286,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204083905": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 287,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204047133": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 288,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204047062": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 289,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204043756": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 290,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203997390": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 291,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203993409": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 292,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204145711": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 293,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204121390": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 294,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204102262": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 295,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204085798": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 296,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204068277": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 297,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204068276": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 298,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204067966": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 299,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204060874": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 300,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204054141": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 301,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204053687": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 302,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204148960": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 303,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204113624": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 304,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204113618": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 305,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204111614": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 306,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204111608": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 307,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204111236": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 308,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204110354": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 309,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204110300": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 310,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204104170": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 311,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204067528": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 312,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204035776": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 313,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204035772": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 314,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203977104": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 315,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203977100": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 316,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203949219": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 317,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203949216": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 318,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203875954": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 319,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203875957": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 320,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203821362": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 321,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203821358": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 322,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204168069": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 323,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204167842": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 324,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204167841": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 325,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204162293": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 326,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204146150": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 327,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204143832": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 328,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204143831": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 329,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204138897": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 330,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204138898": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 331,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:204138060": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 332,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203958963": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 333,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203923428": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 334,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203661035": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 335,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203565843": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 336,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203559496": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 337,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203438349": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 338,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203438348": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 339,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203322198": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 340,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203152047": {
+    "status": "include",
+    "reason": "Natural photograph visibly supports source-named primary class; single AI-assisted metadata/visual review.",
+    "contact_sheet_ordinal": 341,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  },
+  "commons:203126422": {
+    "status": "exclude",
+    "reason": "Wrong search referent, non-food representation, uncertain primary label, unfinished dish, or visually redundant prior/current scene.",
+    "contact_sheet_ordinal": 342,
+    "known_labels": [],
+    "multiple_foods": false,
+    "multilabel_eligible": true,
+    "primary_box": null,
+    "box_scope": null
+  }
+}

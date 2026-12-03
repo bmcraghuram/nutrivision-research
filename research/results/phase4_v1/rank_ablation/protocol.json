@@ -1,0 +1,23 @@
+{
+  "ranks": [
+    2,
+    8
+  ],
+  "existing_rank4_control": "Main Phase4 lora_seed42/43/44, not retrained",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 8,
+  "train_n": 250,
+  "select_n": 150,
+  "audit_n": 380,
+  "alpha_over_rank": 2,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "gradient_clip": 10.0,
+  "batch_rule": "same balanced chunks, maximum16",
+  "records_sha256": "2fd4a9767092fc477d22c58ca6265ba48784cb5e18f74c0a7de03663bb5ab3bf",
+  "scope": "Additional exploratory development ablation after confirmation inspection; no confirmation images/results used in fitting or selection, no independent confirmation/promotion claim."
+}

@@ -1,0 +1,7 @@
+# Contributions and AI assistance
+
+This release was extensively AI assisted: source/research auditing, acquisition and duplicate checks, the first visual/metadata annotation pass, exact frozen-prefix engineering, training/inference orchestration, bug fixes, statistical code, software/browser/clean-install validation, figures and technical handoff preparation. The single AI-assisted annotation pass is not independent human/expert adjudication.
+
+The repository contains user-supplied historical source/evidence and subsequent AI-assisted implementation. Ownership, Git identity and execution logs do not establish which lines the applicant personally authored. No new applicant-authored work is independently certified here. The applicant should personally verify and explain the code, hypotheses, data splits, licenses, uncertainty and negative findings and disclose assistance under institutional requirements.
+
+Architectures/pretrained encoders, temperature scaling, entropy/energy/prototype/Mahalanobis/nearest-neighbor scoring, bootstrap, LoRA and adapters are established methods. The defensible contributions are empirical comparisons, controlled investigations, negative results, traceable artifacts and research software engineering. The after-block adapter and patch-component heuristic are implementation variants, not evidence of an original validated algorithm. No manuscript/poster/presentation was produced for this phase; a separate assistant is responsible for academic deliverables.

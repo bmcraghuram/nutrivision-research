@@ -1,0 +1,134 @@
+{
+  "checks": [
+    {
+      "name": "actual_http_nutrition_retry",
+      "status": "passed",
+      "code": "3017620422003",
+      "status_code": 200,
+      "response": {
+        "code": "3017620422003",
+        "name": "Nutella",
+        "brand": "Ferrero, Nutella",
+        "nutrients": [
+          {
+            "Nutrient": "Energy",
+            "Value": 539,
+            "Unit": "kcal"
+          },
+          {
+            "Nutrient": "Protein",
+            "Value": 6.3,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Carbohydrates",
+            "Value": 57.5,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Sugars",
+            "Value": 56.3,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Fat",
+            "Value": 30.9,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Saturated fat",
+            "Value": 10.6,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Fiber",
+            "Value": 0,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Sodium",
+            "Value": 0.0428,
+            "Unit": "g"
+          }
+        ],
+        "basis": "per 100 g or 100 ml as recorded; verify package label"
+      }
+    },
+    {
+      "name": "actual_http_nutrition_retry",
+      "status": "passed",
+      "code": "5449000000996",
+      "status_code": 200,
+      "response": {
+        "code": "5449000000996",
+        "name": "Coca-Cola Original",
+        "brand": "COCA-COLA SERVICES SA/NV",
+        "nutrients": [
+          {
+            "Nutrient": "Energy",
+            "Value": 44,
+            "Unit": "kcal"
+          },
+          {
+            "Nutrient": "Protein",
+            "Value": 0,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Carbohydrates",
+            "Value": 10.9,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Sugars",
+            "Value": 10.9,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Fat",
+            "Value": 0,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Saturated fat",
+            "Value": 0,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Fiber",
+            "Value": null,
+            "Unit": "g"
+          },
+          {
+            "Nutrient": "Sodium",
+            "Value": 0,
+            "Unit": "g"
+          }
+        ],
+        "basis": "per 100 g or 100 ml as recorded; verify package label"
+      }
+    },
+    {
+      "name": "offline_nutrition_behavior",
+      "status": "passed",
+      "response": {
+        "detail": "Nutrition lookup is unavailable in offline mode. Local food recognition remains available."
+      }
+    },
+    {
+      "name": "offline_actual_food_prediction",
+      "status": "passed",
+      "status_code": 200,
+      "note": "Explicit application offline flag + cached model. No OS-wide network blockade was applied."
+    },
+    {
+      "name": "opencv_actual_decoder_fixture",
+      "status": "passed",
+      "codes": [
+        "3017620422003"
+      ],
+      "scope": "Generated barcode software fixture; actual OpenCV algorithm, not a mocked decoder or food-performance experiment."
+    }
+  ],
+  "scope": "Original upstream failure retained in application/result.json; these are separate actual retry/offline checks."
+}

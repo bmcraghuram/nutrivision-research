@@ -1,0 +1,7 @@
+# Phase 4 external dataset card
+
+This is a bounded convenience collection of appropriately licensed Commons photographs for external food recognition research. It is not a population sample or a food safety benchmark. Of 342 acquired candidates, 208 were retained after source/visual review: 52 development and 156 capture-session-disjoint confirmation. Confirmation includes 75 known-food, 60 unfamiliar-food and 21 nonfood images. All ten known categories are represented, sparsely and unequally.
+
+[Dataset provenance](../technical_handoff/DATASET_PROVENANCE.md) specifies acquisition, mappings, license/date rules, partitions, duplicate screening and limitations. The [attribution table](../research/results/phase4_v1/external_attribution.csv) links per-image authors, licenses and source URLs. Manifests contain hashes and labels; raw photographs are not redistributed. Source-supported primary, visible-label and coarse-box annotations have one AI-assisted reviewer and are not expert gold standards.
+
+The development selection was sealed before confirmation outputs; the historical official and Phase 3 cohorts remain inspected evidence. No tuning on confirmation is authorized. Any new acquisition, relabeling or exploratory analysis must be separately versioned and must disclose prior result inspection. Source metadata does not prove complete pretraining/instance disjointness. English-query and own-work constraints introduce selection bias.

@@ -1,0 +1,86 @@
+{
+  "generated_at_utc": "2026-12-03T04:50:56.946463+00:00",
+  "checks": [
+    {
+      "test": "JavaScript syntax",
+      "status": "passed",
+      "command": "node --check nutrivision/web/app.js",
+      "returncode": 0
+    },
+    {
+      "test": "unit_tests_release.log",
+      "status": "passed",
+      "count": 46,
+      "evidence": "research/results/phase4_v1/execution_logs/unit_tests_release.log",
+      "scope": "Software/fixture checks; not food-performance evaluation"
+    },
+    {
+      "test": "benchmark_tests_release.log",
+      "status": "passed",
+      "count": 5,
+      "evidence": "research/results/phase4_v1/execution_logs/benchmark_tests_release.log",
+      "scope": "Software/fixture checks; not food-performance evaluation"
+    },
+    {
+      "test": "Installed wheel, three real photos, geometry and pinned-policy tamper rejection",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/clean_install_validation.json"
+    },
+    {
+      "test": "Actual HTTP parity on all156 confirmation photos",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/application/pipeline_parity/report.json"
+    },
+    {
+      "test": "Executable real-evidence notebook",
+      "status": "passed",
+      "evidence": "research/phase4/CPU_Validation.ipynb"
+    },
+    {
+      "test": "Full101000 image byte-hash validation and208 external metadata/fingerprint validation",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/data_audit.json"
+    },
+    {
+      "test": "Original model and policy unchanged",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/protocol.json"
+    },
+    {
+      "test": "Docker build/run",
+      "status": "blocked",
+      "reason": "Docker executable/engine absent"
+    },
+    {
+      "test": "Hosted private CI",
+      "status": "skipped",
+      "reason": "No paid computing; existing private-repository guard retained"
+    },
+    {
+      "test": "Optional self-hosted manual CI",
+      "status": "not run",
+      "reason": "No registered runner provisioned"
+    },
+    {
+      "test": "Independent expert food/box annotation",
+      "status": "not available",
+      "reason": "Single AI-assisted reviewer only"
+    },
+    {
+      "test": "Representative camera-barcode benchmark",
+      "status": "not executed",
+      "reason": "Single purposive genuine-photo functional check and software fixture only"
+    },
+    {
+      "test": "GPU/full101-class convergence",
+      "status": "not executed",
+      "reason": "No GPU; CPU evidence is ten-known-class bounded optimization, not convergence"
+    },
+    {
+      "test": "Independent sklearn/math table recomputation, tensor reconstruction and paired identities",
+      "status": "passed",
+      "evidence": "research/results/phase4_v1/independent_verification.json"
+    }
+  ],
+  "prior_failures": "Initial OpenCV fixture and manual Pillow dependency mismatch corrected; intermittent upstream service failures preserved. See execution logs and application records. No claim that every historical attempt passed."
+}

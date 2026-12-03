@@ -1,5 +1,9 @@
 # Contributions and provenance
 
+## Phase 4 technical extension
+
+Codex assisted the complete image-byte/source audit, prospective external acquisition and single-reviewer weak annotations, actual CPU training/inference, region and rejection comparisons, robustness and statistical reanalysis, application fixes, browser/service/installed-wheel verification, figures and technical handoff. The extension includes 18 matched adaptation fits plus six exploratory LoRA rank fits; it preserves the existing selected model and decision policy. See [the contribution record](technical_handoff/CONTRIBUTION_RECORD.md) and [actual evidence inventory](technical_handoff/EXPERIMENT_INVENTORY.csv). No applicant-only authorship, independent expert review, algorithmic novelty or academic publication is certified. Academic deliverables are delegated to a separate assistant by the user's instruction.
+
 ## Frozen evaluation and independent-source external extension
 
 Codex assisted Phase 3 artifact auditing, pre-inference manifest/policy sealing, actual reserved official inference, licensed Commons acquisition, full Food-101 duplicate screening, a blinded review of 199 retrieved candidates, external labels and co-occurrence flags, actual external inference, paired image perturbations, LoRA/adapter optimization, uncertainty and failure analysis, figures, learned-tensor exports, real localhost FastAPI validation and research/faculty documentation. No independent expert label adjudication or human verification is implied. All 98 retained labels were frozen before external model inference. The selected model and thresholds were preserved despite external degradation.

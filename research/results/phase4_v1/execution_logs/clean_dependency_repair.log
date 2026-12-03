@@ -1,0 +1,19 @@
+Collecting Pillow<13,>=10
+  Using cached pillow-12.3.0-cp314-cp314-win_amd64.whl.metadata (9.3 kB)
+Using cached pillow-12.3.0-cp314-cp314-win_amd64.whl (7.2 MB)
+Installing collected packages: Pillow
+  Attempting uninstall: Pillow
+    Found existing installation: pillow 13.0.0
+    Uninstalling pillow-13.0.0:
+      Successfully uninstalled pillow-13.0.0
+Successfully installed Pillow-12.3.0
+python.exe : 
+At line:2 char:216
++ ... ython.exe'; & $phase4Python -m pip install 'Pillow>=10,<13' *> runs/p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: <WORKSPACE>\runs\phase4_v1\clean_env\Scripts\python.exe -m pip install 
+--upgrade pip

@@ -3,6 +3,7 @@ import hashlib
 import json
 import logging
 import math
+import os
 from pathlib import Path
 from threading import Lock
 from .core import Calibration, summarize_probabilities
@@ -43,6 +44,8 @@ class FeatureModelService:
             from research.phase2.common import FeatureClassifier, KNOWN, tfms
             from research.phase2.rejection import METHODS
             raw=(self.run_dir/'deployment.json').read_bytes();data=json.loads(raw)
+            expected=os.environ.get('NUTRIVISION_EXPECTED_POLICY_SHA256')
+            if expected and hashlib.sha256(raw).hexdigest()!=expected:raise ValueError('Deployment metadata differs from the configured policy hash')
             if data['schema_version']!=2 or data['kind']!='frozen_feature_classifier':raise ValueError('Unsupported feature contract')
             if data['preprocessing']!='EXIF RGB resize256 center224 ImageNet; L2 encoder vector':raise ValueError('Unsupported feature preprocessing')
             if tuple(data['classes'])!=KNOWN or data['rejection_method'] not in METHODS:raise ValueError('Unsupported class order or decision score')
@@ -79,7 +82,7 @@ class FeatureModelService:
             features=self.model.embed(self.transform(image.convert('RGB')).unsqueeze(0))
             logits=self.model.head(features).numpy();probabilities=softmax(logits,self.calibration.temperature)[0]
             method=self.data['rejection_method']
-            scores=classifier_scores(logits,self.calibration.temperature) if method in ('confidence','inverse_entropy','energy') else geometry_scores(features.numpy(),self.geometry)
+            scores=classifier_scores(logits,self.calibration.temperature) if method in ('confidence','inverse_entropy','energy') else geometry_scores(features.numpy(),self.geometry,methods=(method,))
             value=float(scores[method][0]);cutoff=self.data['rejection_threshold']
             result=summarize_probabilities(probabilities,self.calibration)
             result.update(decision='accepted' if value>=cutoff else 'abstained',acceptance_score=value,acceptance_threshold=cutoff,acceptance_method=method,

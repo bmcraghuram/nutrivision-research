@@ -1,0 +1,16 @@
+python : Traceback (most recent call last):
+At line:2 char:123
++ ... y_evidence; python -m research.verify_published_results *> runs/phase ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<WORKSPACE>\research\verify_published_results.py", line 37, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "<WORKSPACE>\research\verify_published_results.py", line 21, in main
+    if scratch.exists():raise FileExistsError('Preserve prior reanalysis; use a new scratch destination')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: Preserve prior reanalysis; use a new scratch destination

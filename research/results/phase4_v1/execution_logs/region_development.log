@@ -1,0 +1,28 @@
+python : Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:37
++ ... ch_deps;.'; python -m research.phase4.infer *> runs/phase4_v1/region_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Region inference food101_development 1 / 75
+Region inference food101_development 21 / 75
+Region inference food101_development 41 / 75
+Region inference food101_development 61 / 75
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Region inference prior_external_development 1 / 98
+Region inference prior_external_development 21 / 98
+Region inference prior_external_development 41 / 98
+Region inference prior_external_development 61 / 98
+Region inference prior_external_development 81 / 98

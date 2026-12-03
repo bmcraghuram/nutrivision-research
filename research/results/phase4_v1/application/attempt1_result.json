@@ -1,0 +1,238 @@
+{
+  "created_utc": "2026-12-03T02:52:16.861851+00:00",
+  "checks": [
+    {
+      "name": "model_loading",
+      "status": "passed",
+      "seconds": 44.14795739998226
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:204065571",
+      "decision": "abstained",
+      "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64"
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:189509861",
+      "decision": "abstained",
+      "image_sha256": "a9811b8a1c1f2dccc424ec343e70a336a15ac2d6ce3b474ff5d18a3a1c482f1b"
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:204056708",
+      "decision": "abstained",
+      "image_sha256": "65504531a09aa2770b708948e54970a5d623534606d32e6dc84912bf125a25e6"
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:203826118",
+      "decision": "abstained",
+      "image_sha256": "c5a440078212c7d389cc4fb371a419f366a0d3d375951ab0487c09f19a8a09db"
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:203920393",
+      "decision": "abstained",
+      "image_sha256": "660db29c26517dcf65b4b6ba9a9137b404a00f7766d631ed4c6436dc45a359f6"
+    },
+    {
+      "name": "real_photo_prediction",
+      "status": "passed",
+      "sample_id": "commons:203963706",
+      "decision": "abstained",
+      "image_sha256": "8a6d0f14c110b7a0eb0c7eaa4b16efa1d8cc01f19434b64a2ccd22c68265c09f"
+    },
+    {
+      "name": "concurrent_requests",
+      "status": "passed",
+      "status_codes": [
+        200,
+        429,
+        429,
+        200,
+        429,
+        429
+      ],
+      "seconds": 1.460981799988076,
+      "rss_mb": 599.62890625,
+      "note": "Admission limited to two; model lock serializes accepted predictions; 429 is intentional backpressure."
+    },
+    {
+      "name": "history",
+      "status": "passed"
+    },
+    {
+      "name": "invalid_image",
+      "status": "passed"
+    },
+    {
+      "name": "oversized_upload",
+      "status": "passed"
+    },
+    {
+      "name": "evaluation_reports",
+      "status": "passed"
+    },
+    {
+      "name": "invalid_barcode",
+      "status": "passed"
+    },
+    {
+      "name": "live_nutrition_lookup",
+      "status": "failed",
+      "status_code": 502,
+      "response": {
+        "detail": "Product lookup failed. Please try again later."
+      },
+      "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+    },
+    {
+      "name": "live_product_search",
+      "status": "passed",
+      "status_code": 200,
+      "response": {
+        "items": [
+          {
+            "code": "3017620422003",
+            "name": "Nutella",
+            "brand": "Ferrero, Nutella"
+          },
+          {
+            "code": "3017620425035",
+            "name": "Nutella",
+            "brand": "Nutella, FERRERO FRANCE COMMERCIALE"
+          },
+          {
+            "code": "3017620429484",
+            "name": "Nutella",
+            "brand": "Nutella, Ferrero"
+          },
+          {
+            "code": "8000500426494",
+            "name": "Nutella Plant-Based",
+            "brand": "Ferrero"
+          },
+          {
+            "code": "80176800",
+            "name": "Nutella",
+            "brand": "Ferrero"
+          }
+        ]
+      },
+      "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+    },
+    {
+      "name": "optical_barcode_decoder_fixture",
+      "status": "passed",
+      "status_code": 200,
+      "response": {
+        "codes": [
+          "3017620422003"
+        ],
+        "image_sha256": "f0668e45a981da25f6ee5a2676015763463d9307965af28a34d49dfac752e87c"
+      },
+      "scope": "Generated EAN-13 software fixture; no camera-photographed package barcode validated."
+    },
+    {
+      "name": "browser_actual_upload",
+      "status": "passed",
+      "javascript_errors": []
+    },
+    {
+      "name": "browser_invalid_input_message",
+      "status": "passed"
+    },
+    {
+      "name": "browser_network_loss_message",
+      "status": "passed"
+    },
+    {
+      "name": "mobile_horizontal_overflow",
+      "status": "passed",
+      "viewport_width": 390,
+      "scroll_width": 390
+    },
+    {
+      "name": "browser_javascript",
+      "status": "passed",
+      "errors": []
+    }
+  ],
+  "resources": [
+    {
+      "name": "startup",
+      "seconds": 44.14795739998226,
+      "rss_mb": 626.41796875
+    },
+    {
+      "name": "prediction",
+      "seconds": 0.8464938999968581,
+      "rss_mb": 617.5234375,
+      "service_ms": 720.1
+    },
+    {
+      "name": "prediction",
+      "seconds": 1.0670500999840442,
+      "rss_mb": 618.015625,
+      "service_ms": 1009.3
+    },
+    {
+      "name": "prediction",
+      "seconds": 0.9647386000142433,
+      "rss_mb": 618.8359375,
+      "service_ms": 904.1
+    },
+    {
+      "name": "prediction",
+      "seconds": 0.9281773999973666,
+      "rss_mb": 619.76953125,
+      "service_ms": 808.0
+    },
+    {
+      "name": "prediction",
+      "seconds": 0.7919837000081316,
+      "rss_mb": 619.8125,
+      "service_ms": 729.0
+    },
+    {
+      "name": "prediction",
+      "seconds": 0.665932600008091,
+      "rss_mb": 619.87109375,
+      "service_ms": 586.4
+    }
+  ],
+  "startup_seconds": 44.14795739998226,
+  "latency_median_seconds": 0.8873356499971123,
+  "latency_p95_seconds": 1.041472224991594,
+  "peak_sampled_rss_mb": 626.41796875,
+  "scope": "Resources observed during concurrent research workload; sampled RSS is not a continuously measured peak. Local CPU deployment, not public hosting.",
+  "identity": {
+    "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+    "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+    "temperature": 0.5250806451285579,
+    "method": "embedding_distance",
+    "cutoff": 0.5935642667626342,
+    "confidence_cutoff": 0.9749241185140224,
+    "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+    "classes": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ]
+  }
+}

@@ -2,7 +2,19 @@
 
 **Research software and experimental case study** — food recognition, selective prediction, calibration, and unfamiliar-class rejection. Unpublished; not a clinical nutrition tool.
 
-## Completed frozen-model evaluation and external study
+## CPU technical release and independent external confirmation
+
+Phase 4 adds **208 licensed photographs** (52 development / 156 confirmation), **24 actual eight-epoch adaptation fits**, six fixed rejection comparators, region/multiple-food diagnostics and 23 paired robustness conditions. The original DINOv2 model and policy remain unchanged. On the new confirmation cohort, known accuracy is **76.0% (57/75)**, coverage **58.67% (44/75)** and accepted-known error **13.64% (6/44)**. Nine of 60 unfamiliar foods and zero of 21 nonfood photos are accepted. Small convenience samples and single AI-assisted annotations limit these estimates.
+
+Partial and discriminative full-backbone adaptation degraded the inspected development-audit results; small LoRA/adapter gains do not establish an improvement. Primary crop alternatives failed development safeguards. Region-label unions show exploratory weak-label gains, and calibration worsens under shift. No confirmed model was replaced after inspecting confirmation results.
+
+- [Structured technical handoff](technical_handoff/PROJECT_SUMMARY.md), [final validation report](technical_handoff/FINAL_VALIDATION_REPORT.md), and [release checklist](technical_handoff/RELEASE_CHECKLIST.md)
+- [Actual predictions, statistics, logs and PNG/SVG/PDF figures](research/results/phase4_v1), [executed notebook](research/phase4/CPU_Validation.ipynb), and [CPU implementation/reproduction](research/phase4/README.md)
+- [Application test evidence](technical_handoff/APPLICATION_TEST_RESULTS.json), [limitations](technical_handoff/RESEARCH_LIMITATIONS.md), and [AI assistance](technical_handoff/CONTRIBUTION_RECORD.md)
+
+The release includes real-image HTTP/browser checks and clean installed-wheel reconstruction. Docker runtime is blocked by the absent engine. Local full checkpoints/raw data require separate backup; compact learned tensors and per-image predictions are versioned. No paid compute or GPU was used. Keep the repository private. Academic manuscript/poster/presentation preparation is outside this technical release.
+
+## Preserved Phase 3 frozen-model evaluation and external study
 
 The preserved Phase 2 DINOv2 model and policy have been evaluated without post-result tuning. On 4,997 reserved official images (2,498 known / 2,499 unfamiliar), known accuracy is **97.60%**, coverage **82.55%**, accepted-known error **1.07%**, and unfamiliar acceptance **4.52%**. The official dataset has historical exposure; this is not newly untouched test evidence.
 

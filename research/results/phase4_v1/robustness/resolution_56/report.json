@@ -1,0 +1,471 @@
+{
+  "metrics": {
+    "macro_f1": 0.900909090909091,
+    "accuracy": 0.9,
+    "nll": 0.3279466097947355,
+    "brier": 0.14843204375213306,
+    "ece": 0.07951928725994425,
+    "known_coverage": 0.44,
+    "accepted_known_error": 0.09090909090909091,
+    "unknown_acceptance": 0.02,
+    "ood_auroc": 0.8348,
+    "n": 100,
+    "n_known": 50,
+    "n_unknown": 50,
+    "weighted_f1": 0.9009090909090908,
+    "macro_precision": 0.9147619047619047,
+    "macro_recall": 0.9000000000000001,
+    "confusion": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "per_class": [
+      {
+        "label": 0,
+        "n": 5,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      {
+        "label": 1,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": 2,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": 3,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888
+      },
+      {
+        "label": 4,
+        "n": 5,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8
+      },
+      {
+        "label": 5,
+        "n": 5,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      },
+      {
+        "label": 6,
+        "n": 5,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334
+      },
+      {
+        "label": 7,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "label": 8,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888
+      },
+      {
+        "label": 9,
+        "n": 5,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888
+      }
+    ],
+    "id_aupr": 0.864495867988067,
+    "ood_aupr": 0.8358371713028123,
+    "fpr_at_known_tpr95": 0.58,
+    "fpr95_scope": "Diagnostic ROC operating point only; not a threshold fitted for deployment or applied to another cohort.",
+    "taxonomy": "All ten known labels, including zero-support labels, enter macro metrics; weighted metrics use empirical known support.",
+    "risk_coverage": [
+      {
+        "coverage": 0.02,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.04,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.06,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.08,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.1,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.12,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.14,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.16,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.18,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.2,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.22,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.24,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.26,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.28,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.3,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.32,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.34,
+        "risk": 0.058823529411764705
+      },
+      {
+        "coverage": 0.36,
+        "risk": 0.05555555555555555
+      },
+      {
+        "coverage": 0.38,
+        "risk": 0.05263157894736842
+      },
+      {
+        "coverage": 0.4,
+        "risk": 0.1
+      },
+      {
+        "coverage": 0.42,
+        "risk": 0.09523809523809523
+      },
+      {
+        "coverage": 0.44,
+        "risk": 0.09090909090909091
+      },
+      {
+        "coverage": 0.46,
+        "risk": 0.08695652173913043
+      },
+      {
+        "coverage": 0.48,
+        "risk": 0.08333333333333333
+      },
+      {
+        "coverage": 0.5,
+        "risk": 0.08
+      },
+      {
+        "coverage": 0.52,
+        "risk": 0.07692307692307693
+      },
+      {
+        "coverage": 0.54,
+        "risk": 0.07407407407407407
+      },
+      {
+        "coverage": 0.56,
+        "risk": 0.07142857142857142
+      },
+      {
+        "coverage": 0.58,
+        "risk": 0.06896551724137931
+      },
+      {
+        "coverage": 0.6,
+        "risk": 0.06666666666666667
+      },
+      {
+        "coverage": 0.62,
+        "risk": 0.06451612903225806
+      },
+      {
+        "coverage": 0.64,
+        "risk": 0.09375
+      },
+      {
+        "coverage": 0.66,
+        "risk": 0.09090909090909091
+      },
+      {
+        "coverage": 0.68,
+        "risk": 0.08823529411764706
+      },
+      {
+        "coverage": 0.7,
+        "risk": 0.08571428571428572
+      },
+      {
+        "coverage": 0.72,
+        "risk": 0.08333333333333333
+      },
+      {
+        "coverage": 0.74,
+        "risk": 0.10810810810810811
+      },
+      {
+        "coverage": 0.76,
+        "risk": 0.10526315789473684
+      },
+      {
+        "coverage": 0.78,
+        "risk": 0.1282051282051282
+      },
+      {
+        "coverage": 0.8,
+        "risk": 0.125
+      },
+      {
+        "coverage": 0.82,
+        "risk": 0.12195121951219512
+      },
+      {
+        "coverage": 0.84,
+        "risk": 0.11904761904761904
+      },
+      {
+        "coverage": 0.86,
+        "risk": 0.11627906976744186
+      },
+      {
+        "coverage": 0.88,
+        "risk": 0.11363636363636363
+      },
+      {
+        "coverage": 0.9,
+        "risk": 0.1111111111111111
+      },
+      {
+        "coverage": 0.92,
+        "risk": 0.10869565217391304
+      },
+      {
+        "coverage": 0.94,
+        "risk": 0.10638297872340426
+      },
+      {
+        "coverage": 0.96,
+        "risk": 0.10416666666666667
+      },
+      {
+        "coverage": 0.98,
+        "risk": 0.10204081632653061
+      },
+      {
+        "coverage": 1.0,
+        "risk": 0.1
+      }
+    ],
+    "wilson": {
+      "known_coverage": {
+        "events": 22,
+        "total": 50,
+        "estimate": 0.44,
+        "lower_95": 0.3116219921125717,
+        "upper_95": 0.5769397197834315
+      },
+      "accepted_known_error": {
+        "events": 2,
+        "total": 22,
+        "estimate": 0.09090909090909091,
+        "lower_95": 0.025295428990995267,
+        "upper_95": 0.27814946841605814
+      },
+      "unknown_acceptance": {
+        "events": 1,
+        "total": 50,
+        "estimate": 0.02,
+        "lower_95": 0.003539259271646236,
+        "upper_95": 0.10495443589637815
+      }
+    }
+  },
+  "paired_difference_vs_clean": {
+    "accuracy": {
+      "estimate": -0.07999999999999996,
+      "lower_95": -0.16000000000000003,
+      "upper_95": -0.020000000000000018
+    },
+    "macro_f1": {
+      "estimate": -0.07888888888888879,
+      "lower_95": -0.16230790043290053,
+      "upper_95": -0.02020202020202011
+    },
+    "known_coverage": {
+      "estimate": -0.37999999999999995,
+      "lower_95": -0.5,
+      "upper_95": -0.26
+    },
+    "accepted_known_error": {
+      "estimate": 0.0665188470066519,
+      "lower_95": 0.0,
+      "upper_95": 0.17730321507760516
+    },
+    "unknown_acceptance": {
+      "estimate": -0.06,
+      "lower_95": -0.14,
+      "upper_95": 0.019999999999999997
+    }
+  },
+  "scope": "Paired artificial perturbations of 100 real historical official photos. Not an independent test or natural-background study."
+}

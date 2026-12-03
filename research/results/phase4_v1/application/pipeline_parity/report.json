@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "n": 156,
+  "all_real_images": true,
+  "policy_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+  "max_probability_absolute_difference": 2.626586033560585e-06,
+  "max_score_absolute_difference": 4.0785641597373967e-07,
+  "all_decisions_identical": true,
+  "latency_median_ms": 478.20000000000005,
+  "latency_p95_ms": 591.45,
+  "scope": "Actual localhost HTTP over every new confirmation photo, with original selected model/policy and explicit offline nutrition mode; under concurrent research CPU workload."
+}

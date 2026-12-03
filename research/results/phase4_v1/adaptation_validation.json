@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "method": "frozen",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 2
+    },
+    {
+      "method": "frozen",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 2
+    },
+    {
+      "method": "frozen",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 2
+    },
+    {
+      "method": "lora",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 6
+    },
+    {
+      "method": "lora",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 6
+    },
+    {
+      "method": "lora",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 6
+    },
+    {
+      "method": "adapter",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 10
+    },
+    {
+      "method": "adapter",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 10
+    },
+    {
+      "method": "adapter",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 175,
+      "recovery_epoch": 8,
+      "optimizer_states": 10
+    },
+    {
+      "method": "partial",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 145,
+      "recovery_epoch": 8,
+      "optimizer_states": 32
+    },
+    {
+      "method": "partial",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 145,
+      "recovery_epoch": 8,
+      "optimizer_states": 32
+    },
+    {
+      "method": "partial",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 145,
+      "recovery_epoch": 8,
+      "optimizer_states": 32
+    },
+    {
+      "method": "progressive",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 89,
+      "recovery_epoch": 8,
+      "optimizer_states": 88
+    },
+    {
+      "method": "progressive",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 89,
+      "recovery_epoch": 8,
+      "optimizer_states": 88
+    },
+    {
+      "method": "progressive",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 89,
+      "recovery_epoch": 8,
+      "optimizer_states": 88
+    },
+    {
+      "method": "discriminative",
+      "seed": 42,
+      "unchanged_frozen_tensors_verified": 0,
+      "recovery_epoch": 8,
+      "optimizer_states": 176
+    },
+    {
+      "method": "discriminative",
+      "seed": 43,
+      "unchanged_frozen_tensors_verified": 0,
+      "recovery_epoch": 8,
+      "optimizer_states": 176
+    },
+    {
+      "method": "discriminative",
+      "seed": 44,
+      "unchanged_frozen_tensors_verified": 0,
+      "recovery_epoch": 8,
+      "optimizer_states": 176
+    }
+  ],
+  "cache_validation": {
+    "status": "passed",
+    "n": 780,
+    "dimensions": [
+      257,
+      384
+    ],
+    "depths": [
+      6,
+      10
+    ],
+    "seconds_this_resume": 13.892277200007811,
+    "maximum_logit_difference": 0.0,
+    "scope": "Frozen prefix caching is numerically equivalent before adaptation; cache reused only for blocks that remain frozen."
+  },
+  "interruption": "Controlled interruption after partial-seed42 epoch3, resumed at epoch4 after fixing full-backbone batching before that comparator started. Not a bitwise uninterrupted-control comparison."
+}

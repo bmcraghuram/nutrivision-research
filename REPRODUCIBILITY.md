@@ -124,3 +124,6 @@ Recover the original pilot data and manifest, extension data and manifest, three
 6. Record environment, commit, inputs and outputs. Label any newly trained experiment a new run.
 
 Food-101 images and product records are third-party data. Verify redistribution rights; use acquisition scripts rather than committing images by default. Do not commit tokens, private records or machine-local paths.
+# Phase 4 technical release
+
+Use the [consolidated technical reproduction instructions](technical_handoff/REPRODUCIBILITY.md), [executed CPU notebook](research/phase4/CPU_Validation.ipynb), [versioned evidence manifest](technical_handoff/ARTIFACT_MANIFEST.json) and [exact release test states](technical_handoff/RELEASE_CHECKLIST.md). Prior-phase instructions below remain historical. Reanalysis uses saved per-image predictions; actual image inference additionally requires cached pretrained code/weights and a reconstructed or preserved selected bundle. Full recovery checkpoints/raw photos remain local and require independent backup. No remote backup destination has been configured.

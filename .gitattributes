@@ -7,3 +7,7 @@ research/results/phase2_v1/figures/*.svg -whitespace
 research/results/phase3_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 research/results/phase3_v1/**/*.log -whitespace
 research/results/phase3_v1/figures/*.svg -whitespace
+research/results/phase4_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+research/results/phase4_v1/**/*.log -whitespace
+research/results/phase4_v1/figures/*.svg -whitespace
+technical_handoff/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

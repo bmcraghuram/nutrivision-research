@@ -44,7 +44,6 @@ def fingerprints(raw):
     with Image.open(io.BytesIO(raw)) as source:
         if source.format not in ('JPEG','PNG','WEBP'):raise ValueError('Not a supported natural-photo format')
         image=ImageOps.exif_transpose(source).convert('RGB');width,height=image.size
-        if min(width,height)<256:raise ValueError('Small image')
         pixels=hashlib.sha256(str(image.size).encode()+image.tobytes()).hexdigest()
         gray=np.asarray(image.convert('L').resize((9,8),Image.Resampling.LANCZOS));value=sum(int(v)<<i for i,v in enumerate((gray[:,1:]>gray[:,:-1]).ravel()))
         return dict(sha256=hashlib.sha256(raw).hexdigest(),pixel_sha256=pixels,dhash=str(value),width=width,height=height)
@@ -122,6 +121,7 @@ def acquire(broad=False):
                             if len(raw)>configuration['maximum_image_bytes']:raise ValueError('image_too_large')
                             temporary=path.with_suffix('.part');temporary.write_bytes(raw);temporary.replace(path)
                         raw=path.read_bytes();fp=fingerprints(raw)
+                        if min(fp['width'],fp['height'])<256:raise ValueError('Small image')
                         if index.duplicate(fp):raise ValueError('Food101_or_external_exact_pixel_dhash_duplicate')
                         row=dict(sample_id='commons:'+str(page['pageid']),path=path.as_posix(),source_class=category,label=KNOWN.index(category) if category in KNOWN else -1,
                                  kind='known' if category in KNOWN else 'nonfood' if category in NONFOOD else 'unfamiliar',group=hashlib.sha256(session.encode()).hexdigest()[:16],

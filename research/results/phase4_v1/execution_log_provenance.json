@@ -1,0 +1,401 @@
+[
+  {
+    "local_path": "runs/phase4_v1/acquisition.log",
+    "raw_sha256": "57ca3d7312fcb0da23f2e46778be9ae55fab10232269f44cbc053c3c2c8caaec",
+    "published_path": "research/results/phase4_v1/execution_logs/acquisition.log",
+    "published_sha256": "e8b7025e7148150961b3ada0ef0bcfbe71d19bb1f01bed581ab319cca8f6fe6d",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/adaptation.log",
+    "raw_sha256": "99e932eb5fb3a7c3bb399ab70c360939a889b5aec89b9553686fd2cd77ddab54",
+    "published_path": "research/results/phase4_v1/execution_logs/adaptation.log",
+    "published_sha256": "3821f1923cef9da0699f2958cd79e3b15704cf13442b13ec76bb5e4ec0318e64",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/adaptation_analysis.log",
+    "raw_sha256": "974b5d49b5d782969f40b11e2e9cd06db9d8934cc1dc113fa0b8cae339c56cb7",
+    "published_path": "research/results/phase4_v1/execution_logs/adaptation_analysis.log",
+    "published_sha256": "5799c78498dce3f8513e02fd67c742770cd14b3807faafea442fa6498ed2a0e3",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/adaptation_before_resume.log",
+    "raw_sha256": "99e932eb5fb3a7c3bb399ab70c360939a889b5aec89b9553686fd2cd77ddab54",
+    "published_path": "research/results/phase4_v1/execution_logs/adaptation_before_resume.log",
+    "published_sha256": "3821f1923cef9da0699f2958cd79e3b15704cf13442b13ec76bb5e4ec0318e64",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/adaptation_resumed.log",
+    "raw_sha256": "3b540a0d5c1de6857ffb5656adcbd00d071ff78e58fe480b0b893cae5b78c343",
+    "published_path": "research/results/phase4_v1/execution_logs/adaptation_resumed.log",
+    "published_sha256": "797e2c249427ecd05a7bb39475a152b31b651c35a7ba3fd1602d47b1f7c8270d",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/analysis.log",
+    "raw_sha256": "85e03687edfeb74a7e2a109c2b6650796d7d33124fc9db60e6ddd4e351f29f23",
+    "published_path": "research/results/phase4_v1/execution_logs/analysis.log",
+    "published_sha256": "ca1e6a67deeb4173e0126d7ba8580189176fcb5c23c7750c4923f83debf096bd",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/analysis_with_spatial_evidence.log",
+    "raw_sha256": "85e03687edfeb74a7e2a109c2b6650796d7d33124fc9db60e6ddd4e351f29f23",
+    "published_path": "research/results/phase4_v1/execution_logs/analysis_with_spatial_evidence.log",
+    "published_sha256": "ca1e6a67deeb4173e0126d7ba8580189176fcb5c23c7750c4923f83debf096bd",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/application.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/application.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/application_attempt1.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/application_attempt1.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/application_final.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/application_final.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/barcode_acquisition.log",
+    "raw_sha256": "7af7776883655a858391986d814524a5798e488f07a8acd21a1519bedcd3aaf2",
+    "published_path": "research/results/phase4_v1/execution_logs/barcode_acquisition.log",
+    "published_sha256": "15e8586367688c7dbb2c8bf6467f4bb2f6685e56eb1ae60ae29bcd40ab4b697d",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/benchmark_tests_final.log",
+    "raw_sha256": "1fb99f45923abd007bb19dfa0359799c59e345108ce91e63a5eb7be94d64e030",
+    "published_path": "research/results/phase4_v1/execution_logs/benchmark_tests_final.log",
+    "published_sha256": "33120e2c6180e58d9d397da600dbec99fd8a18132e1934b746c257a8219d466c",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/benchmark_tests_release.log",
+    "raw_sha256": "93412c674cc35b988b9bec204414bef8d817cffb6e635e21b5740035ea65cac0",
+    "published_path": "research/results/phase4_v1/execution_logs/benchmark_tests_release.log",
+    "published_sha256": "5202890c2b35e4041a4687e4f9408f16008a2b0ccb4b0cafff9d5288254b67d6",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/browser_install.log",
+    "raw_sha256": "0be8877a27518f56eb1dd5099aeb72b2e299f0cb559785cc7bdfafff32d1f208",
+    "published_path": "research/results/phase4_v1/execution_logs/browser_install.log",
+    "published_sha256": "9388f38aa779aad65be6ad7a61696fe8dddeb3d1ca6cb73f16a4ccc61a0979f3",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/camera_barcode.log",
+    "raw_sha256": "131eec8fcf6b22b8b9d9bf25e68f3e89a3c74be9ba3c89f7c5a2963156e30aa0",
+    "published_path": "research/results/phase4_v1/execution_logs/camera_barcode.log",
+    "published_sha256": "0080144bde5b0021e1790da37a9ee084658ba6ea8894b964eec2882b48a74084",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/clean_dependency_check.log",
+    "raw_sha256": "6326999b2d47daff6338070efad9139a62dd802f33019eab621859ade33fc907",
+    "published_path": "research/results/phase4_v1/execution_logs/clean_dependency_check.log",
+    "published_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/clean_dependency_check_initial.log",
+    "raw_sha256": "bc39c3bf4a2c404079cddfe10d7433730920b08dfea138cdb54a3560c3d3526d",
+    "published_path": "research/results/phase4_v1/execution_logs/clean_dependency_check_initial.log",
+    "published_sha256": "800508bca4c7614d7483f3b76f987ef9daea9d365eb6ac8ea5358c7750a0bd0e",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/clean_dependency_repair.log",
+    "raw_sha256": "e0c76611ca833bb79ba2f5677af1446beb3cc293b7a5cdfd94b8b55611b5e185",
+    "published_path": "research/results/phase4_v1/execution_logs/clean_dependency_repair.log",
+    "published_sha256": "fbccc85afa5afd4d4b3df1a16de11fdda2980ab6c59f30eb5b9dec38b2068c03",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/clean_install.log",
+    "raw_sha256": "74f5a01b02b6985e2b7bbf2332f7bda87a903b7ba2cc434973fbdaf8ba4c6ee8",
+    "published_path": "research/results/phase4_v1/execution_logs/clean_install.log",
+    "published_sha256": "acb7aa91156acee9dd54abac417bd19597d2e9beed68cffbb2cb37b125b517e1",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/clean_probe.log",
+    "raw_sha256": "4cfdf8e8853dcaf3fdd91374eb389353bde711f9509ee34fea049135e14511a3",
+    "published_path": "research/results/phase4_v1/execution_logs/clean_probe.log",
+    "published_sha256": "e762aa9f8dc37533a377252be6180dc934edd1bee8850ae6c8df8e461ea53f81",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/confirmation.log",
+    "raw_sha256": "31e9608d297b4b4451e56ed58f709ec37c9c1a40c3f4645751ea453325edf7c2",
+    "published_path": "research/results/phase4_v1/execution_logs/confirmation.log",
+    "published_sha256": "9f6507038c4e1800f0693bd0b9a1a82b9bd7a2a2291faf54f57aae80bdf343b4",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/data_audit.log",
+    "raw_sha256": "2034166b28e77a306c358693e2c5c43dd747186eb3804bf9d7a60d0ce0b33f46",
+    "published_path": "research/results/phase4_v1/execution_logs/data_audit.log",
+    "published_sha256": "2f8fb8c20a79a935beabce61efbc1a4e8bb9d1bbf1122477a6dd23acf1fb7ba1",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/dependency_install.log",
+    "raw_sha256": "a61c2997fc16e098c6c38fbe1c0d3559676de7f563a419b27f26f1303a8807da",
+    "published_path": "research/results/phase4_v1/execution_logs/dependency_install.log",
+    "published_sha256": "4700a02208ac38f854afd51cfc783c833e9c4c8787de3498b61539ed9c11978d",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/figures.log",
+    "raw_sha256": "ae59732d914258b806ee879da58c9f7a0208fcb3593ffd437c18613d0758b6c5",
+    "published_path": "research/results/phase4_v1/execution_logs/figures.log",
+    "published_sha256": "801ef6e7c8e91abae9090e7b7dfce0c147cf5735bb8b28241db0b5667b93e5ef",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/figures_final.log",
+    "raw_sha256": "ae59732d914258b806ee879da58c9f7a0208fcb3593ffd437c18613d0758b6c5",
+    "published_path": "research/results/phase4_v1/execution_logs/figures_final.log",
+    "published_sha256": "801ef6e7c8e91abae9090e7b7dfce0c147cf5735bb8b28241db0b5667b93e5ef",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/final_clean_probe.log",
+    "raw_sha256": "599b2ea269908d59ced1c4855cad1e2b42eea9599bd3c81f1108100b213e9c11",
+    "published_path": "research/results/phase4_v1/execution_logs/final_clean_probe.log",
+    "published_sha256": "ea8eeeb755436fc43bbd07fb4afcdb3e0852e4dc1bbbd3d822024b7c26a145e0",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/final_dependency_check.log",
+    "raw_sha256": "6326999b2d47daff6338070efad9139a62dd802f33019eab621859ade33fc907",
+    "published_path": "research/results/phase4_v1/execution_logs/final_dependency_check.log",
+    "published_sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/final_wheel_build.log",
+    "raw_sha256": "32ea827a64ee0821149ec0ca74b4f25beea3fdfebf250735b37a9407932d151e",
+    "published_path": "research/results/phase4_v1/execution_logs/final_wheel_build.log",
+    "published_sha256": "c73e6d4880cb2466ab1a9bb9af40d673e2737dcc552f6d6ff44e2d7bfa0f3c89",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/final_wheel_install.log",
+    "raw_sha256": "a564d4b49076f2cb99dc5df3fc17c1e04759d058bf609dcc972075ff83d9aa6a",
+    "published_path": "research/results/phase4_v1/execution_logs/final_wheel_install.log",
+    "published_sha256": "3ef4117d8ac13455679c21108b758ad9d58f7c2514720792518969a4ada26dc6",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/handoff.log",
+    "raw_sha256": "996c315a83558a119045e737385b708e9250dcca6f8fad283b7dfb147af56f38",
+    "published_path": "research/results/phase4_v1/execution_logs/handoff.log",
+    "published_sha256": "9d4ab09b78f16cae0650ac37e199c1f21d9a0ff09240e6a649fc44fd1b97e873",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/historical_reanalysis.log",
+    "raw_sha256": "28893c1689255cecbffe356f8967758ec51cddbec57919dc3a69f96964cc3ffb",
+    "published_path": "research/results/phase4_v1/execution_logs/historical_reanalysis.log",
+    "published_sha256": "8c9067f5366a2b3b01082f5e0bc02839c764e9e349edc54613db7103ed804bdf",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/javascript_check.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/javascript_check.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/javascript_release.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/javascript_release.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/live_nutrition_retry.log",
+    "raw_sha256": "2d230c79118c6bb48fd7ce68b60126df8a33ba1765903bf2914f3181eeebceb8",
+    "published_path": "research/results/phase4_v1/execution_logs/live_nutrition_retry.log",
+    "published_sha256": "065ac56fabf4e5a6d2e2225a95155ad9e9050f6fbe48530ad589ab533b420a1c",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/notebook_execution.log",
+    "raw_sha256": "f9426461f64165d6dab995e196bdb44d4fcad6b5ef4ddcf4e9763e3c0c03eb2e",
+    "published_path": "research/results/phase4_v1/execution_logs/notebook_execution.log",
+    "published_sha256": "27f6950f9ae30b9e80f232d7e96eb803accade8d5fd780b06ee029ac6b0d3a49",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/package_build.log",
+    "raw_sha256": "23ac01630b81eb9385adb62ef4621235009e67a66530680a38d99c6fc9ce12dd",
+    "published_path": "research/results/phase4_v1/execution_logs/package_build.log",
+    "published_sha256": "c8586daa4f03f788bc54a102c898327431e371df0aa11b8a08b0f788a234ea7f",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/phase2_reanalysis.log",
+    "raw_sha256": "f28cf08c6d7e347cd37fcd4457d962631e96a60c8cc41c625063a1ac81e3e0f5",
+    "published_path": "research/results/phase4_v1/execution_logs/phase2_reanalysis.log",
+    "published_sha256": "57d2ed9082d6404bc39cbb724ca8a4a7c89c0d2012cc9ac2ff00decec382d538",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/pilot_reanalysis.log",
+    "raw_sha256": "4849840f53219eb012968a6591a4836b6c080c560a450357fb66c205d4a62fb1",
+    "published_path": "research/results/phase4_v1/execution_logs/pilot_reanalysis.log",
+    "published_sha256": "2d95224b95da94433f51425aa376eb563bdcd2b225bcbc688e666cb5504d9321",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/pipeline_parity.log",
+    "raw_sha256": "096b5f385d6c920504b0bf142c00cd197f86cfd91c14e050a261ae9e970cfa06",
+    "published_path": "research/results/phase4_v1/execution_logs/pipeline_parity.log",
+    "published_sha256": "cb2c436309b62c81f4a249b9e66ca3254e6bc8efd49b8a0e3baf5a369010a44c",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/rank_ablation.log",
+    "raw_sha256": "874efd9ea9e590dd4c3ec69024965559df21f32cfefd5cd44059a8188811777b",
+    "published_path": "research/results/phase4_v1/execution_logs/rank_ablation.log",
+    "published_sha256": "9a0f029fc2ab84a986958ae5b64937d5006a049864be975c0128174650147bbd",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/rank_analysis.log",
+    "raw_sha256": "1f0f57a332a86a29f406bfd6536f27a3ce1ebee6e253c8b1f581cf18dfa0577b",
+    "published_path": "research/results/phase4_v1/execution_logs/rank_analysis.log",
+    "published_sha256": "304aac2e63407aa7f68425b0b0cd65802f4721aaf11501aac0d6c198dc73530e",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/region_development.log",
+    "raw_sha256": "3a94a680ba0fb18d71832df8ef1ffcd2d15b66c5f72c03b303acc746de88a3c9",
+    "published_path": "research/results/phase4_v1/execution_logs/region_development.log",
+    "published_sha256": "c4a9b21f8da0af513869790c2669ad6b0b4262211512023b0ce9fd317eabab2f",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/region_new_development.log",
+    "raw_sha256": "994842e81a4b9d8410eee8c50bd679b66f8bf659cb29eae92adc2d30b752a0ff",
+    "published_path": "research/results/phase4_v1/execution_logs/region_new_development.log",
+    "published_sha256": "525bf491aa68b52c36b080042f1bd9dc3fc2a4627a90a4bd3791ec69aab1388f",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/release_verification_initial.log",
+    "raw_sha256": "3ca24a43b739ebc2812318a68d806d94991feb79c231e26058f57c9548773afa",
+    "published_path": "research/results/phase4_v1/execution_logs/release_verification_initial.log",
+    "published_sha256": "08cd9605e8de73c3469dc46d3a6aff14cdd5730beb145061f11487af1a4f3187",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/resource_monitor.log",
+    "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "published_path": "research/results/phase4_v1/execution_logs/resource_monitor.log",
+    "published_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/robustness.log",
+    "raw_sha256": "dd5c29236dbaf96c6fd5703aa966c789ab044b5f077d812de7288bbbf6fdb72e",
+    "published_path": "research/results/phase4_v1/execution_logs/robustness.log",
+    "published_sha256": "597f98d79557ffb014e780e9be8da76ff7b50be87e3655b968ce302282e53c96",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/selection.log",
+    "raw_sha256": "72cebb25f5b83108d2cd5eb3cba61280e8feb74daa3d8a8d274b4ec8b5c7a5e7",
+    "published_path": "research/results/phase4_v1/execution_logs/selection.log",
+    "published_sha256": "2a5b56e6ea1484a32bb696d0dff574a28e3686ecfe71569241a3258326f4d6ac",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/services.log",
+    "raw_sha256": "12c998a04c9e92ed90f930723d2de813fe112ef3926ab727ae046f1cede4cfcc",
+    "published_path": "research/results/phase4_v1/execution_logs/services.log",
+    "published_sha256": "9843a95ae77512b6e8b4a0c59e2076245475fde1a36033c1788b25fee8b14c80",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/services_final.log",
+    "raw_sha256": "12c998a04c9e92ed90f930723d2de813fe112ef3926ab727ae046f1cede4cfcc",
+    "published_path": "research/results/phase4_v1/execution_logs/services_final.log",
+    "published_sha256": "9843a95ae77512b6e8b4a0c59e2076245475fde1a36033c1788b25fee8b14c80",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/services_initial.log",
+    "raw_sha256": "12c998a04c9e92ed90f930723d2de813fe112ef3926ab727ae046f1cede4cfcc",
+    "published_path": "research/results/phase4_v1/execution_logs/services_initial.log",
+    "published_sha256": "9843a95ae77512b6e8b4a0c59e2076245475fde1a36033c1788b25fee8b14c80",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/staged_whitespace_check_initial.log",
+    "raw_sha256": "9d8d46d15589f8a5d3aa4620dc1356083386211a35ef64ad5f0e00d013320976",
+    "published_path": "research/results/phase4_v1/execution_logs/staged_whitespace_check_initial.log",
+    "published_sha256": "424dc6edc538a6e2552f301429d03ae7796f5bdc8e89115def16ed6a1863c928",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/uncertainty.log",
+    "raw_sha256": "f17a801f73b353d15910b22d402196c0e4e477b25881144f07a6cb62d737a43c",
+    "published_path": "research/results/phase4_v1/execution_logs/uncertainty.log",
+    "published_sha256": "fce0aae2d9c66e7248fa79dc18739fabf7acea79fe18a75c0745ab541d4a8cd6",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/unit_tests.log",
+    "raw_sha256": "dacfdfcbdce43b593262f0ea4bd06246f6b151363a96ab321235d6d216c079f4",
+    "published_path": "research/results/phase4_v1/execution_logs/unit_tests.log",
+    "published_sha256": "a90c7f1a39909b08dec7f48e14379354e0bf48208afb23dbd5128bae1f5484c5",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/unit_tests_final.log",
+    "raw_sha256": "97626c0d70c67c86166cce94e2aca7cc09983cd7861c200a7b16a531424adc44",
+    "published_path": "research/results/phase4_v1/execution_logs/unit_tests_final.log",
+    "published_sha256": "4115d9806420dcdef40bfacf6c736198eb0edce99d5ba5fded539b1a1f4c87ac",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/unit_tests_initial.log",
+    "raw_sha256": "dacfdfcbdce43b593262f0ea4bd06246f6b151363a96ab321235d6d216c079f4",
+    "published_path": "research/results/phase4_v1/execution_logs/unit_tests_initial.log",
+    "published_sha256": "a90c7f1a39909b08dec7f48e14379354e0bf48208afb23dbd5128bae1f5484c5",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/unit_tests_release.log",
+    "raw_sha256": "7d016606c86e9123ea82de1088bce1fb2dc21c274c760bad5dec0a64ddcb0e40",
+    "published_path": "research/results/phase4_v1/execution_logs/unit_tests_release.log",
+    "published_sha256": "df04d2af8f361f1f6d0c91579e768eb73b0a08f96e9369b6bce290061c2e1341",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  },
+  {
+    "local_path": "runs/phase4_v1/wheel_install.log",
+    "raw_sha256": "35e1619475a4287170ec0d5df4d282905d77e52ea43318358e50a0d7ca4afa46",
+    "published_path": "research/results/phase4_v1/execution_logs/wheel_install.log",
+    "published_sha256": "a51ccd1f187768149954b951def6c92f7d69345f6d4578ceb99674b04dff704e",
+    "transformation": "UTF8 LF; author workspace/home paths replaced by portable placeholders; local raw log retained"
+  }
+]

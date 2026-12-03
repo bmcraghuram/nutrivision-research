@@ -1,0 +1,3269 @@
+{
+  "primary_model": {
+    "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+    "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+    "temperature": 0.5250806451285579,
+    "method": "embedding_distance",
+    "cutoff": 0.5935642667626342,
+    "confidence_cutoff": 0.9749241185140224,
+    "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+    "classes": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ]
+  },
+  "new_confirmation": {
+    "n": 156,
+    "n_known": 75,
+    "n_unfamiliar_food": 60,
+    "n_nonfood": 21,
+    "classes_present": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "primary": {
+      "macro_f1": 0.7483135723925197,
+      "accuracy": 0.76,
+      "nll": 1.060352311145879,
+      "brier": 0.40839619641244923,
+      "ece": 0.1970010503503211,
+      "known_coverage": 0.5866666666666667,
+      "accepted_known_error": 0.13636363636363635,
+      "unknown_acceptance": 0.1111111111111111,
+      "ood_auroc": 0.8307818930041152
+    },
+    "fixed_confidence_secondary": {
+      "macro_f1": 0.7483135723925197,
+      "accuracy": 0.76,
+      "nll": 1.060352311145879,
+      "brier": 0.40839619641244923,
+      "ece": 0.1970010503503211,
+      "known_coverage": 0.5733333333333334,
+      "accepted_known_error": 0.09302325581395349,
+      "unknown_acceptance": 0.09876543209876543,
+      "ood_auroc": 0.8408230452674897
+    },
+    "calibration_raw": {
+      "macro_f1": 0.7483135723925197,
+      "accuracy": 0.76,
+      "nll": 0.8375781124860039,
+      "brier": 0.360542460368479,
+      "ece": 0.1451881936566342,
+      "known_coverage": 0.5866666666666667,
+      "accepted_known_error": 0.13636363636363635,
+      "unknown_acceptance": 0.1111111111111111,
+      "ood_auroc": 0.8307818930041152
+    },
+    "per_category": [
+      {
+        "category": "apple_pie",
+        "n": 5,
+        "kind": "known",
+        "acceptance": 0.4,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 2,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "bibimbap",
+        "n": 6,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "bicycle",
+        "n": 5,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "biryani",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "building",
+        "n": 4,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "caesar_salad",
+        "n": 2,
+        "kind": "known",
+        "acceptance": 1.0,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 2,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "car",
+        "n": 1,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "cat",
+        "n": 5,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "chicken_curry",
+        "n": 15,
+        "kind": "known",
+        "acceptance": 0.6666666666666666,
+        "accuracy": 0.8666666666666667,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 8,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 2,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "croissant",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 0.2,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 1,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "dog",
+        "n": 2,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "donut",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "dosa",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "flower",
+        "n": 4,
+        "kind": "nonfood",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "french_fries",
+        "n": 12,
+        "kind": "known",
+        "acceptance": 0.75,
+        "accuracy": 0.5,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 5,
+          "hamburger": 3,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 1,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "hamburger",
+        "n": 1,
+        "kind": "known",
+        "acceptance": 1.0,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 1,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "hot_dog",
+        "n": 7,
+        "kind": "unfamiliar",
+        "acceptance": 0.14285714285714285,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 1,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "ice_cream",
+        "n": 9,
+        "kind": "known",
+        "acceptance": 0.4444444444444444,
+        "accuracy": 0.6666666666666666,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 4,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "idli",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "omelette",
+        "n": 15,
+        "kind": "known",
+        "acceptance": 0.2,
+        "accuracy": 0.5333333333333333,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 3,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "pad_thai",
+        "n": 4,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "pizza",
+        "n": 7,
+        "kind": "known",
+        "acceptance": 0.8571428571428571,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 6,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "ramen",
+        "n": 2,
+        "kind": "unfamiliar",
+        "acceptance": 0.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "samosa",
+        "n": 7,
+        "kind": "unfamiliar",
+        "acceptance": 0.14285714285714285,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 1,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "sashimi",
+        "n": 4,
+        "kind": "unfamiliar",
+        "acceptance": 0.25,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 1
+        }
+      },
+      {
+        "category": "spaghetti_bolognese",
+        "n": 6,
+        "kind": "known",
+        "acceptance": 0.8333333333333334,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 5,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "spaghetti_carbonara",
+        "n": 5,
+        "kind": "unfamiliar",
+        "acceptance": 1.0,
+        "accuracy": null,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 5,
+          "sushi": 0
+        }
+      },
+      {
+        "category": "sushi",
+        "n": 3,
+        "kind": "known",
+        "acceptance": 0.6666666666666666,
+        "accuracy": 1.0,
+        "accepted_prediction_counts": {
+          "apple_pie": 0,
+          "caesar_salad": 0,
+          "chicken_curry": 0,
+          "french_fries": 0,
+          "hamburger": 0,
+          "ice_cream": 0,
+          "omelette": 0,
+          "pizza": 0,
+          "spaghetti_bolognese": 0,
+          "sushi": 2
+        }
+      }
+    ],
+    "failures": [
+      {
+        "sample_id": "commons:201754815",
+        "source_class": "french_fries",
+        "predicted_class": "hamburger",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.8355906923750386,
+        "confidence": 0.9623992295416208
+      },
+      {
+        "sample_id": "commons:202532033",
+        "source_class": "french_fries",
+        "predicted_class": "hamburger",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.7942986525610468,
+        "confidence": 0.9972368919332177
+      },
+      {
+        "sample_id": "commons:201256989",
+        "source_class": "french_fries",
+        "predicted_class": "hamburger",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.7872598000479902,
+        "confidence": 0.9967691298747043
+      },
+      {
+        "sample_id": "commons:181054949",
+        "source_class": "chicken_curry",
+        "predicted_class": "omelette",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.6739973227603987,
+        "confidence": 0.9214443993609799
+      },
+      {
+        "sample_id": "commons:181000706",
+        "source_class": "chicken_curry",
+        "predicted_class": "omelette",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.6729734640180424,
+        "confidence": 0.9303334799645637
+      },
+      {
+        "sample_id": "commons:203333368",
+        "source_class": "french_fries",
+        "predicted_class": "pizza",
+        "kind": "known_error",
+        "accepted": true,
+        "score": 0.6154164328633702,
+        "confidence": 0.3322095109646775
+      },
+      {
+        "sample_id": "commons:191638171",
+        "source_class": "french_fries",
+        "predicted_class": "chicken_curry",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.5879024092676876,
+        "confidence": 0.9045025639167659
+      },
+      {
+        "sample_id": "commons:185404983",
+        "source_class": "omelette",
+        "predicted_class": "caesar_salad",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.5666104214418037,
+        "confidence": 0.7199728456898179
+      },
+      {
+        "sample_id": "commons:188888717",
+        "source_class": "french_fries",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.520519664714693,
+        "confidence": 0.9102295154121373
+      },
+      {
+        "sample_id": "commons:192624116",
+        "source_class": "omelette",
+        "predicted_class": "apple_pie",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.5192554212201426,
+        "confidence": 0.9793698721430171
+      },
+      {
+        "sample_id": "commons:200131446",
+        "source_class": "omelette",
+        "predicted_class": "apple_pie",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.49490086971787844,
+        "confidence": 0.8670630570148575
+      },
+      {
+        "sample_id": "commons:164341640",
+        "source_class": "omelette",
+        "predicted_class": "french_fries",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.4886961791897543,
+        "confidence": 0.7982905036288075
+      },
+      {
+        "sample_id": "commons:203813539",
+        "source_class": "ice_cream",
+        "predicted_class": "pizza",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.48527646318147555,
+        "confidence": 0.5982126875577957
+      },
+      {
+        "sample_id": "commons:203714478",
+        "source_class": "ice_cream",
+        "predicted_class": "sushi",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.4569269338360489,
+        "confidence": 0.452434166181031
+      },
+      {
+        "sample_id": "commons:203714477",
+        "source_class": "ice_cream",
+        "predicted_class": "omelette",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.441031667887132,
+        "confidence": 0.4224084319171694
+      },
+      {
+        "sample_id": "commons:183835966",
+        "source_class": "omelette",
+        "predicted_class": "apple_pie",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.4021427204965252,
+        "confidence": 0.8788776146487517
+      },
+      {
+        "sample_id": "commons:173726775",
+        "source_class": "omelette",
+        "predicted_class": "chicken_curry",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.3842155150038949,
+        "confidence": 0.9826369542616951
+      },
+      {
+        "sample_id": "commons:201134250",
+        "source_class": "omelette",
+        "predicted_class": "apple_pie",
+        "kind": "known_error",
+        "accepted": false,
+        "score": 0.3667722682089156,
+        "confidence": 0.8315172604945823
+      },
+      {
+        "sample_id": "commons:178145502",
+        "source_class": "spaghetti_carbonara",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.7882985110422646,
+        "confidence": 0.991715200437572
+      },
+      {
+        "sample_id": "commons:171236293",
+        "source_class": "spaghetti_carbonara",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.7783665483862896,
+        "confidence": 0.9967429101780961
+      },
+      {
+        "sample_id": "commons:154823648",
+        "source_class": "spaghetti_carbonara",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.7480946212755926,
+        "confidence": 0.9899889410776197
+      },
+      {
+        "sample_id": "commons:152148900",
+        "source_class": "spaghetti_carbonara",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.7176486152125745,
+        "confidence": 0.9929139741613775
+      },
+      {
+        "sample_id": "commons:196980924",
+        "source_class": "hot_dog",
+        "predicted_class": "hamburger",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.7160162692446864,
+        "confidence": 0.9918620310941897
+      },
+      {
+        "sample_id": "commons:159259746",
+        "source_class": "spaghetti_carbonara",
+        "predicted_class": "spaghetti_bolognese",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.6705077668273205,
+        "confidence": 0.9683198161900008
+      },
+      {
+        "sample_id": "commons:204067302",
+        "source_class": "samosa",
+        "predicted_class": "french_fries",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.6535615690082719,
+        "confidence": 0.9787662615696041
+      },
+      {
+        "sample_id": "commons:201890295",
+        "source_class": "croissant",
+        "predicted_class": "apple_pie",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.6392753328971825,
+        "confidence": 0.9941833690998896
+      },
+      {
+        "sample_id": "commons:193121892",
+        "source_class": "sashimi",
+        "predicted_class": "sushi",
+        "kind": "accepted_unknown",
+        "accepted": true,
+        "score": 0.6218507032866639,
+        "confidence": 0.9912477074602051
+      }
+    ],
+    "wilson_reference": {
+      "known_coverage": {
+        "events": 44,
+        "total": 75,
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.47366515860704367,
+        "upper_95": 0.6912227086959367
+      },
+      "accepted_known_error": {
+        "events": 6,
+        "total": 44,
+        "estimate": 0.13636363636363635,
+        "lower_95": 0.06402954497555872,
+        "upper_95": 0.2670945304851544
+      },
+      "unknown_acceptance": {
+        "events": 9,
+        "total": 81,
+        "estimate": 0.1111111111111111,
+        "lower_95": 0.059567564076505305,
+        "upper_95": 0.19787094681537315
+      }
+    },
+    "unfamiliar_rejection": {
+      "n": 60,
+      "acceptance": 0.15,
+      "auroc_against_known": 0.7715555555555556
+    },
+    "nonfood_rejection": {
+      "n": 21,
+      "acceptance": 0.0,
+      "auroc_against_known": 1.0
+    },
+    "image_intervals": {
+      "accuracy": {
+        "estimate": 0.76,
+        "lower_95": 0.68,
+        "upper_95": 0.84
+      },
+      "macro_f1_all10": {
+        "estimate": 0.7483135723925197,
+        "lower_95": 0.6738489453939237,
+        "upper_95": 0.8415442179366328
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.49333333333333335,
+        "upper_95": 0.68
+      },
+      "accepted_known_error": {
+        "estimate": 0.13636363636363635,
+        "lower_95": 0.04878048780487805,
+        "upper_95": 0.22727272727272727
+      },
+      "unknown_acceptance": {
+        "estimate": 0.1111111111111111,
+        "lower_95": 0.07407407407407407,
+        "upper_95": 0.16049382716049382
+      }
+    },
+    "unknown_difference_vs_fixed_confidence": {
+      "estimate": 0.012345679012345678,
+      "lower_95": 0.0,
+      "upper_95": 0.037037037037037035
+    },
+    "interval_scope": "2000 within-source-category paired image samples, fixed model/policy; no selection, pretraining, capture-group or new-category uncertainty. Wilson supplements zero-event bootstrap.",
+    "group_intervals": {
+      "accuracy": {
+        "estimate": 0.76,
+        "lower_95": 0.6575342465753424,
+        "upper_95": 0.8571428571428571
+      },
+      "macro_f1_all10": {
+        "estimate": 0.7483135723925197,
+        "lower_95": 0.5869969060351413,
+        "upper_95": 0.8407415455926492
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.46426393728223,
+        "upper_95": 0.697394527986633
+      },
+      "accepted_known_error": {
+        "estimate": 0.13636363636363635,
+        "lower_95": 0.044444444444444446,
+        "upper_95": 0.24142590866728775
+      },
+      "unknown_acceptance": {
+        "estimate": 0.1111111111111111,
+        "lower_95": 0.047058823529411764,
+        "upper_95": 0.1851984126984126
+      }
+    },
+    "group_interval_scope": "Photographer/capture-session cluster resampling; fixed available cohort, not population diversity. Some resamples may omit a class.",
+    "risk_coverage": [
+      {
+        "coverage": 0.013333333333333334,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.02666666666666667,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.04,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.05333333333333334,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.06666666666666667,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.08,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.09333333333333334,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.10666666666666667,
+        "risk": 0.0
+      },
+      {
+        "coverage": 0.12,
+        "risk": 0.1111111111111111
+      },
+      {
+        "coverage": 0.13333333333333333,
+        "risk": 0.1
+      },
+      {
+        "coverage": 0.14666666666666667,
+        "risk": 0.09090909090909091
+      },
+      {
+        "coverage": 0.16,
+        "risk": 0.08333333333333333
+      },
+      {
+        "coverage": 0.17333333333333334,
+        "risk": 0.15384615384615385
+      },
+      {
+        "coverage": 0.18666666666666668,
+        "risk": 0.14285714285714285
+      },
+      {
+        "coverage": 0.2,
+        "risk": 0.13333333333333333
+      },
+      {
+        "coverage": 0.21333333333333335,
+        "risk": 0.1875
+      },
+      {
+        "coverage": 0.22666666666666666,
+        "risk": 0.17647058823529413
+      },
+      {
+        "coverage": 0.24,
+        "risk": 0.16666666666666666
+      },
+      {
+        "coverage": 0.25333333333333335,
+        "risk": 0.15789473684210525
+      },
+      {
+        "coverage": 0.26666666666666666,
+        "risk": 0.15
+      },
+      {
+        "coverage": 0.28,
+        "risk": 0.14285714285714285
+      },
+      {
+        "coverage": 0.29333333333333333,
+        "risk": 0.13636363636363635
+      },
+      {
+        "coverage": 0.30666666666666664,
+        "risk": 0.13043478260869565
+      },
+      {
+        "coverage": 0.32,
+        "risk": 0.125
+      },
+      {
+        "coverage": 0.3333333333333333,
+        "risk": 0.12
+      },
+      {
+        "coverage": 0.3466666666666667,
+        "risk": 0.11538461538461539
+      },
+      {
+        "coverage": 0.36,
+        "risk": 0.1111111111111111
+      },
+      {
+        "coverage": 0.37333333333333335,
+        "risk": 0.14285714285714285
+      },
+      {
+        "coverage": 0.38666666666666666,
+        "risk": 0.1724137931034483
+      },
+      {
+        "coverage": 0.4,
+        "risk": 0.16666666666666666
+      },
+      {
+        "coverage": 0.41333333333333333,
+        "risk": 0.16129032258064516
+      },
+      {
+        "coverage": 0.4266666666666667,
+        "risk": 0.15625
+      },
+      {
+        "coverage": 0.44,
+        "risk": 0.15151515151515152
+      },
+      {
+        "coverage": 0.4533333333333333,
+        "risk": 0.14705882352941177
+      },
+      {
+        "coverage": 0.4666666666666667,
+        "risk": 0.14285714285714285
+      },
+      {
+        "coverage": 0.48,
+        "risk": 0.1388888888888889
+      },
+      {
+        "coverage": 0.49333333333333335,
+        "risk": 0.13513513513513514
+      },
+      {
+        "coverage": 0.5066666666666667,
+        "risk": 0.15789473684210525
+      },
+      {
+        "coverage": 0.52,
+        "risk": 0.15384615384615385
+      },
+      {
+        "coverage": 0.5333333333333333,
+        "risk": 0.15
+      },
+      {
+        "coverage": 0.5466666666666666,
+        "risk": 0.14634146341463414
+      },
+      {
+        "coverage": 0.56,
+        "risk": 0.14285714285714285
+      },
+      {
+        "coverage": 0.5733333333333334,
+        "risk": 0.13953488372093023
+      },
+      {
+        "coverage": 0.5866666666666667,
+        "risk": 0.13636363636363635
+      },
+      {
+        "coverage": 0.6,
+        "risk": 0.15555555555555556
+      },
+      {
+        "coverage": 0.6133333333333333,
+        "risk": 0.15217391304347827
+      },
+      {
+        "coverage": 0.6266666666666667,
+        "risk": 0.14893617021276595
+      },
+      {
+        "coverage": 0.64,
+        "risk": 0.14583333333333334
+      },
+      {
+        "coverage": 0.6533333333333333,
+        "risk": 0.16326530612244897
+      },
+      {
+        "coverage": 0.6666666666666666,
+        "risk": 0.16
+      },
+      {
+        "coverage": 0.68,
+        "risk": 0.1568627450980392
+      },
+      {
+        "coverage": 0.6933333333333334,
+        "risk": 0.15384615384615385
+      },
+      {
+        "coverage": 0.7066666666666667,
+        "risk": 0.16981132075471697
+      },
+      {
+        "coverage": 0.72,
+        "risk": 0.18518518518518517
+      },
+      {
+        "coverage": 0.7333333333333333,
+        "risk": 0.18181818181818182
+      },
+      {
+        "coverage": 0.7466666666666667,
+        "risk": 0.19642857142857142
+      },
+      {
+        "coverage": 0.76,
+        "risk": 0.21052631578947367
+      },
+      {
+        "coverage": 0.7733333333333333,
+        "risk": 0.22413793103448276
+      },
+      {
+        "coverage": 0.7866666666666666,
+        "risk": 0.22033898305084745
+      },
+      {
+        "coverage": 0.8,
+        "risk": 0.21666666666666667
+      },
+      {
+        "coverage": 0.8133333333333334,
+        "risk": 0.21311475409836064
+      },
+      {
+        "coverage": 0.8266666666666667,
+        "risk": 0.22580645161290322
+      },
+      {
+        "coverage": 0.84,
+        "risk": 0.23809523809523808
+      },
+      {
+        "coverage": 0.8533333333333334,
+        "risk": 0.234375
+      },
+      {
+        "coverage": 0.8666666666666667,
+        "risk": 0.23076923076923078
+      },
+      {
+        "coverage": 0.88,
+        "risk": 0.22727272727272727
+      },
+      {
+        "coverage": 0.8933333333333333,
+        "risk": 0.23880597014925373
+      },
+      {
+        "coverage": 0.9066666666666666,
+        "risk": 0.23529411764705882
+      },
+      {
+        "coverage": 0.92,
+        "risk": 0.2318840579710145
+      },
+      {
+        "coverage": 0.9333333333333333,
+        "risk": 0.24285714285714285
+      },
+      {
+        "coverage": 0.9466666666666667,
+        "risk": 0.23943661971830985
+      },
+      {
+        "coverage": 0.96,
+        "risk": 0.2361111111111111
+      },
+      {
+        "coverage": 0.9733333333333334,
+        "risk": 0.2328767123287671
+      },
+      {
+        "coverage": 0.9866666666666667,
+        "risk": 0.24324324324324326
+      },
+      {
+        "coverage": 1.0,
+        "risk": 0.24
+      }
+    ],
+    "known_confusion": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        6,
+        3,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        1,
+        1,
+        0,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "primary_extended": {
+      "macro_f1": 0.7483135723925197,
+      "accuracy": 0.76,
+      "nll": 1.060352311145879,
+      "brier": 0.40839619641244923,
+      "ece": 0.1970010503503211,
+      "known_coverage": 0.5866666666666667,
+      "accepted_known_error": 0.13636363636363635,
+      "unknown_acceptance": 0.1111111111111111,
+      "ood_auroc": 0.8307818930041152,
+      "n": 156,
+      "n_known": 75,
+      "n_unknown": 81,
+      "weighted_f1": 0.7575471370734529,
+      "macro_precision": 0.7308225108225108,
+      "macro_recall": 0.8566666666666667,
+      "confusion": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          13,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          6,
+          3,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3
+        ]
+      ],
+      "per_class": [
+        {
+          "label": 0,
+          "n": 5,
+          "precision": 0.5555555555555556,
+          "recall": 1.0,
+          "f1": 0.7142857142857143
+        },
+        {
+          "label": 1,
+          "n": 2,
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        {
+          "label": 2,
+          "n": 15,
+          "precision": 0.8666666666666667,
+          "recall": 0.8666666666666667,
+          "f1": 0.8666666666666667
+        },
+        {
+          "label": 3,
+          "n": 12,
+          "precision": 0.8571428571428571,
+          "recall": 0.5,
+          "f1": 0.631578947368421
+        },
+        {
+          "label": 4,
+          "n": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        {
+          "label": 5,
+          "n": 9,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8
+        },
+        {
+          "label": 6,
+          "n": 15,
+          "precision": 0.7272727272727273,
+          "recall": 0.5333333333333333,
+          "f1": 0.6153846153846154
+        },
+        {
+          "label": 7,
+          "n": 7,
+          "precision": 0.7777777777777778,
+          "recall": 1.0,
+          "f1": 0.875
+        },
+        {
+          "label": 8,
+          "n": 6,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        {
+          "label": 9,
+          "n": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        }
+      ],
+      "id_aupr": 0.8159245044758136,
+      "ood_aupr": 0.8574167697206017,
+      "fpr_at_known_tpr95": 0.5308641975308642,
+      "fpr95_scope": "Diagnostic ROC operating point only; not a threshold fitted for deployment or applied to another cohort.",
+      "taxonomy": "All ten known labels, including zero-support labels, enter macro metrics; weighted metrics use empirical known support.",
+      "risk_coverage": [
+        {
+          "coverage": 0.013333333333333334,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.02666666666666667,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.04,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.05333333333333334,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.06666666666666667,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.08,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.09333333333333334,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.10666666666666667,
+          "risk": 0.0
+        },
+        {
+          "coverage": 0.12,
+          "risk": 0.1111111111111111
+        },
+        {
+          "coverage": 0.13333333333333333,
+          "risk": 0.1
+        },
+        {
+          "coverage": 0.14666666666666667,
+          "risk": 0.09090909090909091
+        },
+        {
+          "coverage": 0.16,
+          "risk": 0.08333333333333333
+        },
+        {
+          "coverage": 0.17333333333333334,
+          "risk": 0.15384615384615385
+        },
+        {
+          "coverage": 0.18666666666666668,
+          "risk": 0.14285714285714285
+        },
+        {
+          "coverage": 0.2,
+          "risk": 0.13333333333333333
+        },
+        {
+          "coverage": 0.21333333333333335,
+          "risk": 0.1875
+        },
+        {
+          "coverage": 0.22666666666666666,
+          "risk": 0.17647058823529413
+        },
+        {
+          "coverage": 0.24,
+          "risk": 0.16666666666666666
+        },
+        {
+          "coverage": 0.25333333333333335,
+          "risk": 0.15789473684210525
+        },
+        {
+          "coverage": 0.26666666666666666,
+          "risk": 0.15
+        },
+        {
+          "coverage": 0.28,
+          "risk": 0.14285714285714285
+        },
+        {
+          "coverage": 0.29333333333333333,
+          "risk": 0.13636363636363635
+        },
+        {
+          "coverage": 0.30666666666666664,
+          "risk": 0.13043478260869565
+        },
+        {
+          "coverage": 0.32,
+          "risk": 0.125
+        },
+        {
+          "coverage": 0.3333333333333333,
+          "risk": 0.12
+        },
+        {
+          "coverage": 0.3466666666666667,
+          "risk": 0.11538461538461539
+        },
+        {
+          "coverage": 0.36,
+          "risk": 0.1111111111111111
+        },
+        {
+          "coverage": 0.37333333333333335,
+          "risk": 0.14285714285714285
+        },
+        {
+          "coverage": 0.38666666666666666,
+          "risk": 0.1724137931034483
+        },
+        {
+          "coverage": 0.4,
+          "risk": 0.16666666666666666
+        },
+        {
+          "coverage": 0.41333333333333333,
+          "risk": 0.16129032258064516
+        },
+        {
+          "coverage": 0.4266666666666667,
+          "risk": 0.15625
+        },
+        {
+          "coverage": 0.44,
+          "risk": 0.15151515151515152
+        },
+        {
+          "coverage": 0.4533333333333333,
+          "risk": 0.14705882352941177
+        },
+        {
+          "coverage": 0.4666666666666667,
+          "risk": 0.14285714285714285
+        },
+        {
+          "coverage": 0.48,
+          "risk": 0.1388888888888889
+        },
+        {
+          "coverage": 0.49333333333333335,
+          "risk": 0.13513513513513514
+        },
+        {
+          "coverage": 0.5066666666666667,
+          "risk": 0.15789473684210525
+        },
+        {
+          "coverage": 0.52,
+          "risk": 0.15384615384615385
+        },
+        {
+          "coverage": 0.5333333333333333,
+          "risk": 0.15
+        },
+        {
+          "coverage": 0.5466666666666666,
+          "risk": 0.14634146341463414
+        },
+        {
+          "coverage": 0.56,
+          "risk": 0.14285714285714285
+        },
+        {
+          "coverage": 0.5733333333333334,
+          "risk": 0.13953488372093023
+        },
+        {
+          "coverage": 0.5866666666666667,
+          "risk": 0.13636363636363635
+        },
+        {
+          "coverage": 0.6,
+          "risk": 0.15555555555555556
+        },
+        {
+          "coverage": 0.6133333333333333,
+          "risk": 0.15217391304347827
+        },
+        {
+          "coverage": 0.6266666666666667,
+          "risk": 0.14893617021276595
+        },
+        {
+          "coverage": 0.64,
+          "risk": 0.14583333333333334
+        },
+        {
+          "coverage": 0.6533333333333333,
+          "risk": 0.16326530612244897
+        },
+        {
+          "coverage": 0.6666666666666666,
+          "risk": 0.16
+        },
+        {
+          "coverage": 0.68,
+          "risk": 0.1568627450980392
+        },
+        {
+          "coverage": 0.6933333333333334,
+          "risk": 0.15384615384615385
+        },
+        {
+          "coverage": 0.7066666666666667,
+          "risk": 0.16981132075471697
+        },
+        {
+          "coverage": 0.72,
+          "risk": 0.18518518518518517
+        },
+        {
+          "coverage": 0.7333333333333333,
+          "risk": 0.18181818181818182
+        },
+        {
+          "coverage": 0.7466666666666667,
+          "risk": 0.19642857142857142
+        },
+        {
+          "coverage": 0.76,
+          "risk": 0.21052631578947367
+        },
+        {
+          "coverage": 0.7733333333333333,
+          "risk": 0.22413793103448276
+        },
+        {
+          "coverage": 0.7866666666666666,
+          "risk": 0.22033898305084745
+        },
+        {
+          "coverage": 0.8,
+          "risk": 0.21666666666666667
+        },
+        {
+          "coverage": 0.8133333333333334,
+          "risk": 0.21311475409836064
+        },
+        {
+          "coverage": 0.8266666666666667,
+          "risk": 0.22580645161290322
+        },
+        {
+          "coverage": 0.84,
+          "risk": 0.23809523809523808
+        },
+        {
+          "coverage": 0.8533333333333334,
+          "risk": 0.234375
+        },
+        {
+          "coverage": 0.8666666666666667,
+          "risk": 0.23076923076923078
+        },
+        {
+          "coverage": 0.88,
+          "risk": 0.22727272727272727
+        },
+        {
+          "coverage": 0.8933333333333333,
+          "risk": 0.23880597014925373
+        },
+        {
+          "coverage": 0.9066666666666666,
+          "risk": 0.23529411764705882
+        },
+        {
+          "coverage": 0.92,
+          "risk": 0.2318840579710145
+        },
+        {
+          "coverage": 0.9333333333333333,
+          "risk": 0.24285714285714285
+        },
+        {
+          "coverage": 0.9466666666666667,
+          "risk": 0.23943661971830985
+        },
+        {
+          "coverage": 0.96,
+          "risk": 0.2361111111111111
+        },
+        {
+          "coverage": 0.9733333333333334,
+          "risk": 0.2328767123287671
+        },
+        {
+          "coverage": 0.9866666666666667,
+          "risk": 0.24324324324324326
+        },
+        {
+          "coverage": 1.0,
+          "risk": 0.24
+        }
+      ],
+      "wilson": {
+        "known_coverage": {
+          "events": 44,
+          "total": 75,
+          "estimate": 0.5866666666666667,
+          "lower_95": 0.47366515860704367,
+          "upper_95": 0.6912227086959367
+        },
+        "accepted_known_error": {
+          "events": 6,
+          "total": 44,
+          "estimate": 0.13636363636363635,
+          "lower_95": 0.06402954497555872,
+          "upper_95": 0.2670945304851544
+        },
+        "unknown_acceptance": {
+          "events": 9,
+          "total": 81,
+          "estimate": 0.1111111111111111,
+          "lower_95": 0.059567564076505305,
+          "upper_95": 0.19787094681537315
+        }
+      }
+    },
+    "scope": "New source photographs, labels and capture-session development/confirmation partitions sealed before inference. Original selected single-image model/policy, no post-test tuning.",
+    "class_support": {
+      "apple_pie": 5,
+      "bibimbap": 6,
+      "bicycle": 5,
+      "biryani": 5,
+      "building": 4,
+      "caesar_salad": 2,
+      "car": 1,
+      "cat": 5,
+      "chicken_curry": 15,
+      "croissant": 5,
+      "dog": 2,
+      "donut": 5,
+      "dosa": 5,
+      "flower": 4,
+      "french_fries": 12,
+      "hamburger": 1,
+      "hot_dog": 7,
+      "ice_cream": 9,
+      "idli": 5,
+      "omelette": 15,
+      "pad_thai": 4,
+      "pizza": 7,
+      "ramen": 2,
+      "samosa": 7,
+      "sashimi": 4,
+      "spaghetti_bolognese": 6,
+      "spaghetti_carbonara": 5,
+      "sushi": 3
+    },
+    "identity": {
+      "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+      "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+      "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+      "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+      "temperature": 0.5250806451285579,
+      "method": "embedding_distance",
+      "cutoff": 0.5935642667626342,
+      "confidence_cutoff": 0.9749241185140224,
+      "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ]
+    },
+    "selection_sha256": "4b93828d9c8428ec2d5ce0c9b30503bd166b260d2ff1f302789faef337c92498",
+    "predictions_sha256": "ea8332caf43230ff8251ef225dbaca1e1f060e51f679e57eedb8206eb1750003"
+  },
+  "expanded_uncertainty": {
+    "rejection": {
+      "confidence": {
+        "ood_auroc": {
+          "estimate": 0.8408230452674897,
+          "lower_95": 0.7833703703703704,
+          "upper_95": 0.893835390946502
+        },
+        "ood_aupr": {
+          "estimate": 0.8107799337164991,
+          "lower_95": 0.7408473695842106,
+          "upper_95": 0.8896778670753311
+        },
+        "id_aupr": {
+          "estimate": 0.8591447896339865,
+          "lower_95": 0.815206271574069,
+          "upper_95": 0.9021985964942202
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.7530864197530864,
+          "lower_95": 0.4444444444444444,
+          "upper_95": 0.9506172839506173
+        },
+        "known_coverage": {
+          "estimate": 0.5733333333333334,
+          "lower_95": 0.48,
+          "upper_95": 0.6666666666666666
+        },
+        "accepted_known_error": {
+          "estimate": 0.09302325581395349,
+          "lower_95": 0.023242600422832983,
+          "upper_95": 0.17391304347826086
+        },
+        "unknown_acceptance": {
+          "estimate": 0.09876543209876543,
+          "lower_95": 0.04938271604938271,
+          "upper_95": 0.14814814814814814
+        }
+      },
+      "inverse_entropy": {
+        "ood_auroc": {
+          "estimate": 0.8515226337448559,
+          "lower_95": 0.7999958847736626,
+          "upper_95": 0.9009053497942386
+        },
+        "ood_aupr": {
+          "estimate": 0.83651914670488,
+          "lower_95": 0.7746400936061676,
+          "upper_95": 0.9025436392096351
+        },
+        "id_aupr": {
+          "estimate": 0.8643767438947186,
+          "lower_95": 0.8222515752086373,
+          "upper_95": 0.9064373342152207
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.7777777777777778,
+          "lower_95": 0.4074074074074074,
+          "upper_95": 0.9012345679012346
+        },
+        "known_coverage": {
+          "estimate": 0.5866666666666667,
+          "lower_95": 0.49333333333333335,
+          "upper_95": 0.68
+        },
+        "accepted_known_error": {
+          "estimate": 0.09090909090909091,
+          "lower_95": 0.022727272727272728,
+          "upper_95": 0.17073170731707318
+        },
+        "unknown_acceptance": {
+          "estimate": 0.09876543209876543,
+          "lower_95": 0.04938271604938271,
+          "upper_95": 0.14814814814814814
+        }
+      },
+      "energy": {
+        "ood_auroc": {
+          "estimate": 0.862880658436214,
+          "lower_95": 0.8134897119341564,
+          "upper_95": 0.9093127572016461
+        },
+        "ood_aupr": {
+          "estimate": 0.8407923353605495,
+          "lower_95": 0.7692922915937167,
+          "upper_95": 0.9147948668501723
+        },
+        "id_aupr": {
+          "estimate": 0.8742046428688633,
+          "lower_95": 0.8323920068752244,
+          "upper_95": 0.9141778137203247
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.5061728395061729,
+          "lower_95": 0.37037037037037035,
+          "upper_95": 0.9382716049382716
+        },
+        "known_coverage": {
+          "estimate": 0.6266666666666667,
+          "lower_95": 0.5333333333333333,
+          "upper_95": 0.7333333333333333
+        },
+        "accepted_known_error": {
+          "estimate": 0.0851063829787234,
+          "lower_95": 0.02127659574468085,
+          "upper_95": 0.1590909090909091
+        },
+        "unknown_acceptance": {
+          "estimate": 0.13580246913580246,
+          "lower_95": 0.08641975308641975,
+          "upper_95": 0.18518518518518517
+        }
+      },
+      "embedding_distance": {
+        "ood_auroc": {
+          "estimate": 0.8307818930041152,
+          "lower_95": 0.786,
+          "upper_95": 0.8724279835390947
+        },
+        "ood_aupr": {
+          "estimate": 0.8574167697206017,
+          "lower_95": 0.8193370989683885,
+          "upper_95": 0.8969670820089894
+        },
+        "id_aupr": {
+          "estimate": 0.8159245044758136,
+          "lower_95": 0.7704884710125898,
+          "upper_95": 0.8587714253803688
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.5308641975308642,
+          "lower_95": 0.43209876543209874,
+          "upper_95": 0.6296296296296297
+        },
+        "known_coverage": {
+          "estimate": 0.5866666666666667,
+          "lower_95": 0.49333333333333335,
+          "upper_95": 0.68
+        },
+        "accepted_known_error": {
+          "estimate": 0.13636363636363635,
+          "lower_95": 0.04878048780487805,
+          "upper_95": 0.22727272727272727
+        },
+        "unknown_acceptance": {
+          "estimate": 0.1111111111111111,
+          "lower_95": 0.07407407407407407,
+          "upper_95": 0.16049382716049382
+        }
+      },
+      "mahalanobis": {
+        "ood_auroc": {
+          "estimate": 0.6984362139917696,
+          "lower_95": 0.6347242798353909,
+          "upper_95": 0.7619794238683127
+        },
+        "ood_aupr": {
+          "estimate": 0.6574201666656394,
+          "lower_95": 0.5960880586125051,
+          "upper_95": 0.7481160807388331
+        },
+        "id_aupr": {
+          "estimate": 0.7294840024467816,
+          "lower_95": 0.6720626239503799,
+          "upper_95": 0.7864121010515625
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.9506172839506173,
+          "lower_95": 0.7901234567901234,
+          "upper_95": 1.0
+        },
+        "known_coverage": {
+          "estimate": 0.5866666666666667,
+          "lower_95": 0.49333333333333335,
+          "upper_95": 0.68
+        },
+        "accepted_known_error": {
+          "estimate": 0.18181818181818182,
+          "lower_95": 0.08695652173913043,
+          "upper_95": 0.2857142857142857
+        },
+        "unknown_acceptance": {
+          "estimate": 0.2962962962962963,
+          "lower_95": 0.2345679012345679,
+          "upper_95": 0.35802469135802467
+        }
+      },
+      "nearest_neighbor": {
+        "ood_auroc": {
+          "estimate": 0.814320987654321,
+          "lower_95": 0.7683950617283951,
+          "upper_95": 0.8572839506172839
+        },
+        "ood_aupr": {
+          "estimate": 0.8476064768128961,
+          "lower_95": 0.8094988418217305,
+          "upper_95": 0.8871372030263655
+        },
+        "id_aupr": {
+          "estimate": 0.7862700283695483,
+          "lower_95": 0.7376378039785519,
+          "upper_95": 0.8331703081833568
+        },
+        "fpr_at_known_tpr95": {
+          "estimate": 0.5679012345679012,
+          "lower_95": 0.41975308641975306,
+          "upper_95": 0.6419753086419753
+        },
+        "known_coverage": {
+          "estimate": 0.5866666666666667,
+          "lower_95": 0.49333333333333335,
+          "upper_95": 0.6933333333333334
+        },
+        "accepted_known_error": {
+          "estimate": 0.13636363636363635,
+          "lower_95": 0.047591362126245845,
+          "upper_95": 0.23081395348837186
+        },
+        "unknown_acceptance": {
+          "estimate": 0.19753086419753085,
+          "lower_95": 0.13580246913580246,
+          "upper_95": 0.25925925925925924
+        }
+      }
+    },
+    "calibration": {
+      "raw": {
+        "nll": {
+          "estimate": 0.8375781124860039,
+          "lower_95": 0.6219514019027489,
+          "upper_95": 1.0578892000879063
+        },
+        "brier": {
+          "estimate": 0.360542460368479,
+          "lower_95": 0.264751842937342,
+          "upper_95": 0.45883214703401587
+        },
+        "ece": {
+          "estimate": 0.1451881936566342,
+          "lower_95": 0.12758638570222486,
+          "upper_95": 0.24119754762045925
+        },
+        "paired_nll_difference_vs_original": {
+          "estimate": -0.22277419865987524,
+          "lower_95": -0.40433943212061596,
+          "upper_95": -0.04912156595005216
+        }
+      },
+      "frozen_development": {
+        "nll": {
+          "estimate": 1.060352311145879,
+          "lower_95": 0.6881862188313276,
+          "upper_95": 1.4543507248125311
+        },
+        "brier": {
+          "estimate": 0.40839619641244923,
+          "lower_95": 0.27763267673626685,
+          "upper_95": 0.547618472893398
+        },
+        "ece": {
+          "estimate": 0.1970010503503211,
+          "lower_95": 0.1294310947755263,
+          "upper_95": 0.27830531446436413
+        },
+        "paired_nll_difference_vs_original": {
+          "estimate": 0.0,
+          "lower_95": 0.0,
+          "upper_95": 0.0
+        }
+      },
+      "new_development_candidate": {
+        "nll": {
+          "estimate": 0.919912398423087,
+          "lower_95": 0.6217933642342484,
+          "upper_95": 1.2346777776903237
+        },
+        "brier": {
+          "estimate": 0.3875478955619489,
+          "lower_95": 0.26771116436690284,
+          "upper_95": 0.5158525763522716
+        },
+        "ece": {
+          "estimate": 0.174088199374416,
+          "lower_95": 0.11884718117685206,
+          "upper_95": 0.25389380963804653
+        },
+        "paired_nll_difference_vs_original": {
+          "estimate": -0.14043991272279208,
+          "lower_95": -0.2198438375054471,
+          "upper_95": -0.06271388954917856
+        }
+      }
+    },
+    "weak_multilabel": {
+      "single": {
+        "micro_f1": {
+          "estimate": 0.6363636363636364,
+          "lower_95": 0.5555128205128206,
+          "upper_95": 0.7077083333333333
+        },
+        "paired_difference_vs_single": {
+          "estimate": 0.0,
+          "lower_95": 0.0,
+          "upper_95": 0.0
+        },
+        "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+      },
+      "five_crop_union": {
+        "micro_f1": {
+          "estimate": 0.7074829931972789,
+          "lower_95": 0.635118825722274,
+          "upper_95": 0.7755102040816326
+        },
+        "paired_difference_vs_single": {
+          "estimate": 0.07111935683364257,
+          "lower_95": 0.019790532163773328,
+          "upper_95": 0.12941677456299167
+        },
+        "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+      },
+      "component_plus_single": {
+        "micro_f1": {
+          "estimate": 0.7092198581560284,
+          "lower_95": 0.631578947368421,
+          "upper_95": 0.7755102040816326
+        },
+        "paired_difference_vs_single": {
+          "estimate": 0.07285622179239204,
+          "lower_95": 0.03166197329995828,
+          "upper_95": 0.11958636342408822
+        },
+        "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+      }
+    },
+    "repetitions": 2000,
+    "scope": "Same within-source-category image resamples across comparators, fixed fitted models and thresholds; no population, recipe-label, pretraining or selection uncertainty. Sparse strata may understate broader variation. FPR95 is diagnostic only; AP depends on prevalence.",
+    "unknown_prevalence": 0.5192307692307693
+  },
+  "adaptation": [
+    {
+      "method": "frozen",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.957102228308138,
+      "seed_standard_deviation": 0.001552627439904929,
+      "seed_values": [
+        0.9579986381785183,
+        0.9579986381785183,
+        0.9553094085673773
+      ],
+      "paired_image_interval": {
+        "estimate": 0.957102228308138,
+        "lower_95": 0.9357114077196887,
+        "upper_95": 0.9762161084971213
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    },
+    {
+      "method": "lora",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.9579986381785183,
+      "seed_standard_deviation": 0.0,
+      "seed_values": [
+        0.9579986381785183,
+        0.9579986381785183,
+        0.9579986381785183
+      ],
+      "paired_image_interval": {
+        "estimate": 0.9579986381785183,
+        "lower_95": 0.9368659568201984,
+        "upper_95": 0.9764030629668171
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": 0.0008964098703803103,
+        "lower_95": 0.0,
+        "upper_95": 0.002747352392509117
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    },
+    {
+      "method": "adapter",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.9579986381785183,
+      "seed_standard_deviation": 0.0,
+      "seed_values": [
+        0.9579986381785183,
+        0.9579986381785183,
+        0.9579986381785183
+      ],
+      "paired_image_interval": {
+        "estimate": 0.9579986381785183,
+        "lower_95": 0.9368659568201984,
+        "upper_95": 0.9764030629668171
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": 0.0008964098703803103,
+        "lower_95": 0.0,
+        "upper_95": 0.002747352392509117
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    },
+    {
+      "method": "partial",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.9363333825906467,
+      "seed_standard_deviation": 0.002739826469012995,
+      "seed_values": [
+        0.9361722526144677,
+        0.9336776769546228,
+        0.9391502182028498
+      ],
+      "paired_image_interval": {
+        "estimate": 0.9363333825906467,
+        "lower_95": 0.9110905623370015,
+        "upper_95": 0.9578290795214555
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": -0.02076884571749127,
+        "lower_95": -0.038034117654380806,
+        "upper_95": -0.0046519972844812725
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    },
+    {
+      "method": "progressive",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.957102228308138,
+      "seed_standard_deviation": 0.001552627439904929,
+      "seed_values": [
+        0.9579986381785183,
+        0.9579986381785183,
+        0.9553094085673773
+      ],
+      "paired_image_interval": {
+        "estimate": 0.957102228308138,
+        "lower_95": 0.9357114077196887,
+        "upper_95": 0.9762161084971213
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    },
+    {
+      "method": "discriminative",
+      "optimization_seeds": [
+        42,
+        43,
+        44
+      ],
+      "mean_audit_macro_f1": 0.9361563509875225,
+      "seed_standard_deviation": 0.0026390431736466823,
+      "seed_values": [
+        0.9334683249631714,
+        0.9387435196382565,
+        0.9362572083611391
+      ],
+      "paired_image_interval": {
+        "estimate": 0.9361563509875225,
+        "lower_95": 0.9122495091302497,
+        "upper_95": 0.9579229361557547
+      },
+      "paired_difference_vs_frozen": {
+        "estimate": -0.02094587732061548,
+        "lower_95": -0.04060646379202405,
+        "upper_95": -0.0024528380932571153
+      },
+      "scope": "Paired image resampling with all three optimization seeds kept together; no pseudo-replication. Shared pretrained encoder/head initialization; seeds change ordering/PEFT init, not pretraining."
+    }
+  ],
+  "rank_ablation": {
+    "results": [
+      {
+        "rank": 2,
+        "mean_macro_f1": 0.9579653381452182,
+        "seed_sd": 5.767734956941046e-05,
+        "seed_values": [
+          0.9579986381785183,
+          0.9578987380786181,
+          0.9579986381785183
+        ],
+        "difference_vs_rank4": {
+          "estimate": -3.3300033300043275e-05,
+          "lower_95": -0.0001332445036640373,
+          "upper_95": 0.0
+        },
+        "scope": "Three optimization seeds; class-stratified paired image intervals, inspected development only; rank4 reused, not retrained."
+      },
+      {
+        "rank": 4,
+        "mean_macro_f1": 0.9579986381785183,
+        "seed_sd": 0.0,
+        "seed_values": [
+          0.9579986381785183,
+          0.9579986381785183,
+          0.9579986381785183
+        ],
+        "difference_vs_rank4": {
+          "estimate": 0.0,
+          "lower_95": 0.0,
+          "upper_95": 0.0
+        },
+        "scope": "Three optimization seeds; class-stratified paired image intervals, inspected development only; rank4 reused, not retrained."
+      },
+      {
+        "rank": 8,
+        "mean_macro_f1": 0.9562226904400615,
+        "seed_sd": 0.0031369405622562866,
+        "seed_values": [
+          0.9580687435117815,
+          0.9526006896298848,
+          0.9579986381785183
+        ],
+        "difference_vs_rank4": {
+          "estimate": -0.0017759477384567957,
+          "lower_95": -0.004479384198196506,
+          "upper_95": 2.7038813880852694e-05
+        },
+        "scope": "Three optimization seeds; class-stratified paired image intervals, inspected development only; rank4 reused, not retrained."
+      }
+    ],
+    "checkpoints": [
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed42/selected.pt",
+        "sha256": "b9216fbec896833300bd48085b1019216824f8a6f5207b3c2f5467792935c52c",
+        "bytes": 88333121
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed42/last.pt",
+        "sha256": "d479e04da8e43f540a7b060cce2cc397e4b9fdf8a137caebb218c1bae2a01c9d",
+        "bytes": 88428653
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed43/selected.pt",
+        "sha256": "98bc8c4ad8ffff0340bd062c77570424fdbd07ecdaa9a6f4f0019fd0dc9647ef",
+        "bytes": 88333121
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed43/last.pt",
+        "sha256": "9dec8850060c04f9062e56dfd04003ee564b1f5288fb604eab5d0aa42f3853b7",
+        "bytes": 88428653
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed44/selected.pt",
+        "sha256": "45a9f8efe5a91c6e99b80daf5af2c0cbeae3068c3c2e28847d3bbe5e19111908",
+        "bytes": 88333121
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank2_seed44/last.pt",
+        "sha256": "7434f9f0908f82235899a69adb34ed3a9ea768b32e614df6af090b534ab22046",
+        "bytes": 88428653
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed42/selected.pt",
+        "sha256": "01dd3d3299a44848af1c7b66d3756c85344764e128e6d46281448e9a64675067",
+        "bytes": 88406849
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed42/last.pt",
+        "sha256": "03a769280fd99ecbe0dc0cf4377308e30bae7720cc705e21e8f055b751ffd049",
+        "bytes": 88649837
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed43/selected.pt",
+        "sha256": "1bcbcd22a8ff69a2a93ee8986639b1040c38541d6d9c107249edc4914d79661e",
+        "bytes": 88406849
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed43/last.pt",
+        "sha256": "3350abe1eb73afef40322344d5dd6c6fdc2ab049e02baac0625dd11475476a9d",
+        "bytes": 88649837
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed44/selected.pt",
+        "sha256": "c7468fd50ccd89a44b24ecf6e230988bb75a98fa3bc9a39582482bc6e7ff74d0",
+        "bytes": 88406849
+      },
+      {
+        "path": "runs/phase4_v1/rank_ablation/rank8_seed44/last.pt",
+        "sha256": "89d1b81ded6ef77cddfbcc02d7e1b276e6d4f7deb7a305d958ad992b7ac40a97",
+        "bytes": 88649837
+      }
+    ],
+    "actual_additional_fits": 6,
+    "rank4_control_fits_reused": 3
+  },
+  "calibration_shift": [
+    {
+      "condition": "raw",
+      "temperature": 1.0,
+      "nll": 0.8375781124860039,
+      "brier": 0.360542460368479,
+      "ece": 0.1451881936566342,
+      "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+    },
+    {
+      "condition": "frozen_development",
+      "temperature": 0.5250806451285579,
+      "nll": 1.060352311145879,
+      "brier": 0.40839619641244923,
+      "ece": 0.1970010503503211,
+      "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+    },
+    {
+      "condition": "new_development_candidate",
+      "temperature": 0.6605616610994249,
+      "nll": 0.919912398423087,
+      "brier": 0.3875478955619489,
+      "ece": 0.174088199374416,
+      "scope": "New temperature fitted on external development before confirmation. Original served temperature unchanged."
+    }
+  ],
+  "multilabel": {
+    "single": {
+      "n": 151,
+      "subset_accuracy": 0.7019867549668874,
+      "hamming_loss": 0.031788079470198675,
+      "micro_f1": 0.6363636363636364,
+      "macro_f1": 0.6840204678362574,
+      "precision": 0.8076923076923077,
+      "recall": 0.525,
+      "per_class_f1": [
+        0.5,
+        1.0,
+        0.6666666666666666,
+        0.5263157894736842,
+        0.8888888888888888,
+        0.6666666666666666,
+        0.3,
+        1.0,
+        0.625,
+        0.6666666666666666
+      ],
+      "support": [
+        5,
+        2,
+        16,
+        13,
+        5,
+        8,
+        15,
+        7,
+        6,
+        3
+      ],
+      "scope": "Visible known-label sets from blinded single-reviewer annotations; absent foods not treated as exhaustive expert annotations."
+    },
+    "five_crop_union": {
+      "n": 151,
+      "subset_accuracy": 0.7417218543046358,
+      "hamming_loss": 0.02847682119205298,
+      "micro_f1": 0.7074829931972789,
+      "macro_f1": 0.7244024472857424,
+      "precision": 0.7761194029850746,
+      "recall": 0.65,
+      "per_class_f1": [
+        0.5,
+        1.0,
+        0.7857142857142857,
+        0.782608695652174,
+        0.7272727272727273,
+        0.7692307692307693,
+        0.38095238095238093,
+        1.0,
+        0.631578947368421,
+        0.6666666666666666
+      ],
+      "support": [
+        5,
+        2,
+        16,
+        13,
+        5,
+        8,
+        15,
+        7,
+        6,
+        3
+      ],
+      "scope": "Visible known-label sets from blinded single-reviewer annotations; absent foods not treated as exhaustive expert annotations."
+    },
+    "component_plus_single": {
+      "n": 151,
+      "subset_accuracy": 0.7483443708609272,
+      "hamming_loss": 0.027152317880794703,
+      "micro_f1": 0.7092198581560284,
+      "macro_f1": 0.7259688285570638,
+      "precision": 0.819672131147541,
+      "recall": 0.625,
+      "per_class_f1": [
+        0.5,
+        1.0,
+        0.7692307692307693,
+        0.88,
+        0.8888888888888888,
+        0.6666666666666666,
+        0.3,
+        1.0,
+        0.5882352941176471,
+        0.6666666666666666
+      ],
+      "support": [
+        5,
+        2,
+        16,
+        13,
+        5,
+        8,
+        15,
+        7,
+        6,
+        3
+      ],
+      "scope": "Visible known-label sets from blinded single-reviewer annotations; absent foods not treated as exhaustive expert annotations."
+    },
+    "patch_prototype_labels": {
+      "n": 151,
+      "subset_accuracy": 0.7152317880794702,
+      "hamming_loss": 0.031125827814569535,
+      "micro_f1": 0.6802721088435374,
+      "macro_f1": 0.6730517105162136,
+      "precision": 0.746268656716418,
+      "recall": 0.625,
+      "per_class_f1": [
+        0.5,
+        0.5,
+        0.6666666666666666,
+        0.896551724137931,
+        0.8888888888888888,
+        0.6153846153846154,
+        0.3,
+        0.8571428571428571,
+        0.7058823529411765,
+        0.8
+      ],
+      "support": [
+        5,
+        2,
+        16,
+        13,
+        5,
+        8,
+        15,
+        7,
+        6,
+        3
+      ],
+      "scope": "Visible known-label sets from blinded single-reviewer annotations; absent foods not treated as exhaustive expert annotations."
+    }
+  },
+  "localization": [
+    {
+      "sample_id": "commons:203333368",
+      "source_class": "french_fries",
+      "reference": [
+        0.05,
+        0,
+        1,
+        0.5
+      ],
+      "proposal": [
+        0.0625,
+        0.27666314677930304,
+        0.5,
+        0.4149947201689546
+      ],
+      "iou": 0.12741065970099488,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:203330824",
+      "source_class": "french_fries",
+      "reference": [
+        0.05,
+        0.1,
+        1,
+        1
+      ],
+      "proposal": [
+        0.171875,
+        0.31027027027027027,
+        0.609375,
+        0.49945945945945946
+      ],
+      "iou": 0.09680733364943891,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:202532033",
+      "source_class": "french_fries",
+      "reference": [
+        0.55,
+        0.1,
+        1,
+        0.9
+      ],
+      "proposal": [
+        0.5296875,
+        0.11650485436893204,
+        0.7453125,
+        0.7184466019417476
+      ],
+      "iou": 0.31584695890321635,
+      "proposal_center_in_target": true,
+      "image_center_in_target": false,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:201815093",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0.05,
+        0.65,
+        1
+      ],
+      "proposal": [
+        0.2515625,
+        0.28125,
+        0.5390625,
+        0.6635416666666667
+      ],
+      "iou": 0.1779900472334683,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:201754815",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0.15,
+        0.65,
+        1
+      ],
+      "proposal": [
+        0.16953125,
+        0.33541666666666664,
+        0.49765625,
+        0.828125
+      ],
+      "iou": 0.2926152432126697,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:201256989",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0.2,
+        0.65,
+        1
+      ],
+      "proposal": [
+        0.16953125,
+        0.390625,
+        0.5796875,
+        0.828125
+      ],
+      "iou": 0.3450833834134615,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:191638171",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0,
+        0.5,
+        0.7
+      ],
+      "proposal": [
+        0.0625,
+        0.1698886936145284,
+        0.4453125,
+        0.4979496192149971
+      ],
+      "iou": 0.3588166373755126,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:190362750",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0,
+        0.5,
+        1
+      ],
+      "proposal": [
+        0.0625,
+        0.2519039250146456,
+        0.4453125,
+        0.4979496192149971
+      ],
+      "iou": 0.1883787346221441,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:188888717",
+      "source_class": "french_fries",
+      "reference": [
+        0.02,
+        0.3,
+        0.55,
+        1
+      ],
+      "proposal": [
+        0.1703125,
+        0.553941908713693,
+        0.4171875,
+        0.8278008298755186
+      ],
+      "iou": 0.18223428884589135,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:187362966",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "proposal": [
+        0.33359375,
+        0.28125,
+        0.49765625,
+        0.44479166666666664
+      ],
+      "iou": 0.026831054687499998,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:186975775",
+      "source_class": "french_fries",
+      "reference": [
+        0.05,
+        0.05,
+        1,
+        1
+      ],
+      "proposal": [
+        0.7185678601165695,
+        0.3339587242026266,
+        0.9367194004995837,
+        0.539712320200125
+      ],
+      "iou": 0.0497345860456495,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:186201234",
+      "source_class": "french_fries",
+      "reference": [
+        0,
+        0.35,
+        0.9,
+        1
+      ],
+      "proposal": [
+        0.0625,
+        0.45694200351493847,
+        0.5546875,
+        0.8260105448154658
+      ],
+      "iou": 0.31051439772880896,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:198679622",
+      "source_class": "hamburger",
+      "reference": [
+        0.05,
+        0.2,
+        0.95,
+        1
+      ],
+      "proposal": [
+        0.2265625,
+        0.1698886936145284,
+        0.7734375,
+        0.5389572349150556
+      ],
+      "iou": 0.25169791378212314,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:201134250",
+      "source_class": "omelette",
+      "reference": [
+        0.2,
+        0.35,
+        0.85,
+        1
+      ],
+      "proposal": [
+        0.5546875,
+        0.5931458699472759,
+        0.828125,
+        0.6854130052724078
+      ],
+      "iou": 0.05971430725554023,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:200131446",
+      "source_class": "omelette",
+      "reference": [
+        0.1,
+        0.05,
+        0.95,
+        0.95
+      ],
+      "proposal": [
+        0.5,
+        0.210625,
+        0.7183333333333334,
+        0.456875
+      ],
+      "iou": 0.07028050108932464,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:192624116",
+      "source_class": "omelette",
+      "reference": [
+        0.3,
+        0.1,
+        0.95,
+        0.8
+      ],
+      "proposal": [
+        0.29296875,
+        0.11666666666666667,
+        0.74375,
+        0.6635416666666667
+      ],
+      "iou": 0.5288837573093971,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:191729032",
+      "source_class": "omelette",
+      "reference": [
+        0,
+        0.25,
+        0.75,
+        1
+      ],
+      "proposal": [
+        0.33359375,
+        0.22604166666666667,
+        0.49765625,
+        0.5541666666666667
+      ],
+      "iou": 0.08809965087711738,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:191555913",
+      "source_class": "omelette",
+      "reference": [
+        0.1,
+        0.05,
+        0.9,
+        0.95
+      ],
+      "proposal": [
+        0.33359375,
+        0.5,
+        0.66171875,
+        0.7729166666666667
+      ],
+      "iou": 0.12437608506944448,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:187627349",
+      "source_class": "omelette",
+      "reference": [
+        0.2,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "proposal": [
+        0.33359375,
+        0.171875,
+        0.62109375,
+        0.71875
+      ],
+      "iou": 0.34939236111111105,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:185404983",
+      "source_class": "omelette",
+      "reference": [
+        0.15,
+        0.25,
+        0.9,
+        0.9
+      ],
+      "proposal": [
+        0.16953125,
+        0.22604166666666667,
+        0.5390625,
+        0.71875
+      ],
+      "iou": 0.3489807662984757,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:183835966",
+      "source_class": "omelette",
+      "reference": [
+        0.05,
+        0.05,
+        0.95,
+        0.95
+      ],
+      "proposal": [
+        0.45703125,
+        0.7729166666666667,
+        0.66171875,
+        0.9375
+      ],
+      "iou": 0.04159030992798354,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:179703358",
+      "source_class": "omelette",
+      "reference": [
+        0.15,
+        0.3,
+        0.95,
+        0.75
+      ],
+      "proposal": [
+        0.2265625,
+        0.2265625,
+        0.71875,
+        0.6640625
+      ],
+      "iou": 0.4523268068112486,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:175198161",
+      "source_class": "omelette",
+      "reference": [
+        0,
+        0.2,
+        0.6,
+        1
+      ],
+      "proposal": [
+        0.1703125,
+        0.17116182572614108,
+        0.4171875,
+        0.4450207468879668
+      ],
+      "iou": 0.12417796103724978,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:164341640",
+      "source_class": "omelette",
+      "reference": [
+        0.2,
+        0.2,
+        0.85,
+        0.85
+      ],
+      "proposal": [
+        0.6375321336760925,
+        0.11561866125760649,
+        0.7416452442159382,
+        0.3894523326572008
+      ],
+      "iou": 0.04573417192413075,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:164327052",
+      "source_class": "omelette",
+      "reference": [
+        0.1,
+        0.35,
+        0.95,
+        1
+      ],
+      "proposal": [
+        0.062037037037037036,
+        0.4987684729064039,
+        0.28055555555555556,
+        0.6198686371100164
+      ],
+      "iou": 0.03924863143211894,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    },
+    {
+      "sample_id": "commons:163688851",
+      "source_class": "omelette",
+      "reference": [
+        0.3,
+        0.05,
+        0.85,
+        0.6
+      ],
+      "proposal": [
+        0.3765625,
+        0.11618257261410789,
+        0.6234375,
+        0.3900414937759336
+      ],
+      "iou": 0.22350056582421726,
+      "proposal_center_in_target": true,
+      "image_center_in_target": true,
+      "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+    }
+  ],
+  "interpretation": "Conditional paired image intervals and separate seed variability. No population guarantee, pseudo-independent seed/image pooling, multiplicity-adjusted significance or clinical safety claim."
+}

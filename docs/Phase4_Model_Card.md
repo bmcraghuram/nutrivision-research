@@ -1,0 +1,7 @@
+# Selected DINOv2 model card
+
+The deployed model is the preserved Phase 2 DINOv2 ViT-S/14 frozen encoder with a learned ten-class linear readout, fixed temperature and training-only class-prototype rejection. Its intended use is research on food recognition and abstention. It cannot estimate ingredients, portion mass, allergens or nutrients from a category. Nutrition comes from an explicitly selected external product record.
+
+Exact architecture, class order, preprocessing, pretrained revision, tensor/model/policy hashes and scoring formulas are in [the deployment contract](../technical_handoff/MODEL_ARCHITECTURE.md). [Actual cohort metrics](../technical_handoff/FINAL_MODEL_METRICS.csv) distinguish historically exposed official test evidence, prior external evidence and newly acquired confirmation. New confirmation known accuracy is 57/75; 6/44 accepted known predictions are wrong and 9/60 unfamiliar foods are accepted. Confidence/acceptance is not a correctness guarantee.
+
+Official DINOv2 weights/source use the upstream Apache 2.0 terms; source dataset image rights remain separate. Small imbalanced external cohorts, weak single AI-assisted annotations, pretraining overlap uncertainty and shift-sensitive calibration limit generalization. No clinical or production-readiness claim is made. See [limitations](../technical_handoff/RESEARCH_LIMITATIONS.md), [provenance](../technical_handoff/DATASET_PROVENANCE.md), [reconstruction](../technical_handoff/REPRODUCIBILITY.md) and [AI contributions](../technical_handoff/CONTRIBUTION_RECORD.md).

@@ -10,3 +10,6 @@ build
 dist
 *.egg-info
 .git
+.research_deps
+.research_browsers
+technical_handoff

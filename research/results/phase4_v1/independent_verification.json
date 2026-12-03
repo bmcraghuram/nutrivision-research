@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "hashed_release_files": 402,
+  "adaptation_runs": 18,
+  "rank_results_including_three_reused_controls": 9,
+  "real_crop_head_records_reconstructed": 2286,
+  "verification": "Independent sklearn classification/precision/recall/F1/AUROC/AP + stable NLL/Brier/ECE + tensor reconstruction and paired IDs",
+  "scope": "Offline numeric verification; model image inference, software/browser and clean installation have separate actual execution records."
+}

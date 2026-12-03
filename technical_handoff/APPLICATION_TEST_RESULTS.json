@@ -1,0 +1,530 @@
+{
+  "browser_http": {
+    "created_utc": "2026-12-03T03:24:21.181159+00:00",
+    "checks": [
+      {
+        "name": "model_loading",
+        "status": "passed",
+        "seconds": 41.919416099990485
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:204065571",
+        "decision": "abstained",
+        "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64"
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:189509861",
+        "decision": "abstained",
+        "image_sha256": "a9811b8a1c1f2dccc424ec343e70a336a15ac2d6ce3b474ff5d18a3a1c482f1b"
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:204056708",
+        "decision": "abstained",
+        "image_sha256": "65504531a09aa2770b708948e54970a5d623534606d32e6dc84912bf125a25e6"
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:203826118",
+        "decision": "abstained",
+        "image_sha256": "c5a440078212c7d389cc4fb371a419f366a0d3d375951ab0487c09f19a8a09db"
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:203920393",
+        "decision": "abstained",
+        "image_sha256": "660db29c26517dcf65b4b6ba9a9137b404a00f7766d631ed4c6436dc45a359f6"
+      },
+      {
+        "name": "real_photo_prediction",
+        "status": "passed",
+        "sample_id": "commons:203963706",
+        "decision": "abstained",
+        "image_sha256": "8a6d0f14c110b7a0eb0c7eaa4b16efa1d8cc01f19434b64a2ccd22c68265c09f"
+      },
+      {
+        "name": "concurrent_requests",
+        "status": "passed",
+        "status_codes": [
+          200,
+          429,
+          429,
+          200,
+          429,
+          429
+        ],
+        "seconds": 1.2210211999772582,
+        "rss_mb": 597.9453125,
+        "note": "Admission limited to two; model lock serializes accepted predictions; 429 is intentional backpressure."
+      },
+      {
+        "name": "history",
+        "status": "passed"
+      },
+      {
+        "name": "invalid_image",
+        "status": "passed"
+      },
+      {
+        "name": "oversized_upload",
+        "status": "passed"
+      },
+      {
+        "name": "evaluation_reports",
+        "status": "passed"
+      },
+      {
+        "name": "invalid_barcode",
+        "status": "passed"
+      },
+      {
+        "name": "live_nutrition_lookup",
+        "status": "passed",
+        "status_code": 200,
+        "response": {
+          "code": "3017620422003",
+          "name": "Nutella",
+          "brand": "Ferrero, Nutella",
+          "nutrients": [
+            {
+              "Nutrient": "Energy",
+              "Value": 539,
+              "Unit": "kcal"
+            },
+            {
+              "Nutrient": "Protein",
+              "Value": 6.3,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Carbohydrates",
+              "Value": 57.5,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sugars",
+              "Value": 56.3,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fat",
+              "Value": 30.9,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Saturated fat",
+              "Value": 10.6,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fiber",
+              "Value": 0,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sodium",
+              "Value": 0.0428,
+              "Unit": "g"
+            }
+          ],
+          "basis": "per 100 g or 100 ml as recorded; verify package label"
+        },
+        "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+      },
+      {
+        "name": "live_product_search",
+        "status": "failed",
+        "status_code": 502,
+        "response": {
+          "detail": "Product lookup failed. Please try again later."
+        },
+        "scope": "Actual public Open Food Facts request; availability and source correctness not guaranteed."
+      },
+      {
+        "name": "optical_barcode_decoder_fixture",
+        "status": "passed",
+        "status_code": 200,
+        "response": {
+          "codes": [
+            "3017620422003"
+          ],
+          "image_sha256": "f0668e45a981da25f6ee5a2676015763463d9307965af28a34d49dfac752e87c"
+        },
+        "scope": "Generated EAN-13 software fixture; no camera-photographed package barcode validated."
+      },
+      {
+        "name": "browser_actual_upload",
+        "status": "passed",
+        "javascript_errors": []
+      },
+      {
+        "name": "browser_prediction_export",
+        "status": "passed"
+      },
+      {
+        "name": "browser_invalid_input_message",
+        "status": "passed"
+      },
+      {
+        "name": "browser_network_loss_message",
+        "status": "passed"
+      },
+      {
+        "name": "mobile_horizontal_overflow",
+        "status": "passed",
+        "viewport_width": 375,
+        "scroll_width": 375
+      },
+      {
+        "name": "mobile_horizontal_overflow",
+        "status": "passed",
+        "viewport_width": 390,
+        "scroll_width": 390
+      },
+      {
+        "name": "mobile_horizontal_overflow",
+        "status": "passed",
+        "viewport_width": 768,
+        "scroll_width": 768
+      },
+      {
+        "name": "browser_javascript",
+        "status": "passed",
+        "errors": []
+      }
+    ],
+    "resources": [
+      {
+        "name": "startup",
+        "seconds": 41.919416099990485,
+        "rss_mb": 626.5703125
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.7002312999975402,
+        "rss_mb": 616.1171875,
+        "service_ms": 570.5
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.5370256000023801,
+        "rss_mb": 618.0625,
+        "service_ms": 483.0
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.5579278999939561,
+        "rss_mb": 618.8203125,
+        "service_ms": 498.6
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.6423759000026621,
+        "rss_mb": 619.79296875,
+        "service_ms": 545.0
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.5657648000051267,
+        "rss_mb": 619.828125,
+        "service_ms": 499.7
+      },
+      {
+        "name": "prediction",
+        "seconds": 0.584754100011196,
+        "rss_mb": 618.26953125,
+        "service_ms": 517.3
+      }
+    ],
+    "startup_seconds": 41.919416099990485,
+    "latency_median_seconds": 0.5752594500081614,
+    "latency_p95_seconds": 0.6857674499988207,
+    "peak_sampled_rss_mb": 626.5703125,
+    "scope": "Resources observed during concurrent research workload; sampled RSS is not a continuously measured peak. Local CPU deployment, not public hosting.",
+    "identity": {
+      "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+      "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+      "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+      "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+      "temperature": 0.5250806451285579,
+      "method": "embedding_distance",
+      "cutoff": 0.5935642667626342,
+      "confidence_cutoff": 0.9749241185140224,
+      "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ]
+    }
+  },
+  "live_offline_targeted": {
+    "checks": [
+      {
+        "name": "actual_http_nutrition_retry",
+        "status": "passed",
+        "code": "3017620422003",
+        "status_code": 200,
+        "response": {
+          "code": "3017620422003",
+          "name": "Nutella",
+          "brand": "Ferrero, Nutella",
+          "nutrients": [
+            {
+              "Nutrient": "Energy",
+              "Value": 539,
+              "Unit": "kcal"
+            },
+            {
+              "Nutrient": "Protein",
+              "Value": 6.3,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Carbohydrates",
+              "Value": 57.5,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sugars",
+              "Value": 56.3,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fat",
+              "Value": 30.9,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Saturated fat",
+              "Value": 10.6,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fiber",
+              "Value": 0,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sodium",
+              "Value": 0.0428,
+              "Unit": "g"
+            }
+          ],
+          "basis": "per 100 g or 100 ml as recorded; verify package label"
+        }
+      },
+      {
+        "name": "actual_http_nutrition_retry",
+        "status": "passed",
+        "code": "5449000000996",
+        "status_code": 200,
+        "response": {
+          "code": "5449000000996",
+          "name": "Coca-Cola Original",
+          "brand": "COCA-COLA SERVICES SA/NV",
+          "nutrients": [
+            {
+              "Nutrient": "Energy",
+              "Value": 44,
+              "Unit": "kcal"
+            },
+            {
+              "Nutrient": "Protein",
+              "Value": 0,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Carbohydrates",
+              "Value": 10.9,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sugars",
+              "Value": 10.9,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fat",
+              "Value": 0,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Saturated fat",
+              "Value": 0,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Fiber",
+              "Value": null,
+              "Unit": "g"
+            },
+            {
+              "Nutrient": "Sodium",
+              "Value": 0,
+              "Unit": "g"
+            }
+          ],
+          "basis": "per 100 g or 100 ml as recorded; verify package label"
+        }
+      },
+      {
+        "name": "offline_nutrition_behavior",
+        "status": "passed",
+        "response": {
+          "detail": "Nutrition lookup is unavailable in offline mode. Local food recognition remains available."
+        }
+      },
+      {
+        "name": "offline_actual_food_prediction",
+        "status": "passed",
+        "status_code": 200,
+        "note": "Explicit application offline flag + cached model. No OS-wide network blockade was applied."
+      },
+      {
+        "name": "opencv_actual_decoder_fixture",
+        "status": "passed",
+        "codes": [
+          "3017620422003"
+        ],
+        "scope": "Generated barcode software fixture; actual OpenCV algorithm, not a mocked decoder or food-performance experiment."
+      }
+    ],
+    "scope": "Original upstream failure retained in application/result.json; these are separate actual retry/offline checks."
+  },
+  "corrected_barcode_fallback": {
+    "status": "passed",
+    "codes": [
+      "3017620422003"
+    ],
+    "change": "Typed barcode decoder with a bounded image pyramid",
+    "scope": "Actual OpenCV decoding of a generated standards-compliant EAN-13 software fixture; not a camera-package benchmark. The initial failure remains in service_validation.json."
+  },
+  "clean_installed_wheel": {
+    "status": "passed",
+    "installed_from_wheel": true,
+    "imported_module": "Lib\\site-packages\\nutrivision\\__init__.py",
+    "python": "3.14.8",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "reconstruction_seconds": 5.518389600008959,
+    "checks": [
+      {
+        "kind": "known",
+        "sample_id": "commons:204065571",
+        "decision": "abstained",
+        "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64"
+      },
+      {
+        "kind": "unfamiliar",
+        "sample_id": "commons:204056708",
+        "decision": "abstained",
+        "image_sha256": "65504531a09aa2770b708948e54970a5d623534606d32e6dc84912bf125a25e6"
+      },
+      {
+        "kind": "nonfood",
+        "sample_id": "commons:204187598",
+        "decision": "abstained",
+        "image_sha256": "018b09bebec67d3c2a457b79769f87b5c861f691a3c66317c5bf499d4ce8fb52"
+      }
+    ],
+    "tamper_rejected": true,
+    "pinned_policy_tamper_rejected": true,
+    "source_model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "reconstructed_model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "scope": "Fresh virtualenv, installed wheel, execution outside source checkout, original official encoder + published trained head/geometry; three real-photo parity checks. Serialization/policy digest may differ; numerical policy preserved."
+  },
+  "camera_package_functional_check": {
+    "status": "passed",
+    "expected_visible_code": "8885011233881",
+    "default_codes": [
+      "8885011233881"
+    ],
+    "opencv_fallback_codes": [
+      "8885011233881"
+    ],
+    "photo": {
+      "path": "data/phase4_barcodes/199092270.jpg",
+      "sample_id": "commons:199092270",
+      "sha256": "cb8293ead667b6ea762c3c4c25861c53423f03c0043583cb97d3971684ff2408",
+      "provenance": {
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Justanothersgwikieditor",
+        "credit": "Own work",
+        "capture_date": "2026-09-06",
+        "camera_metadata": {
+          "Make": "Google",
+          "Model": "Pixel 9",
+          "DateTime": "2026:09:06 18:43:06",
+          "DateTimeOriginal": "2026:09:06 18:43:06",
+          "DateTimeDigitized": "2026:09:06 18:43:06"
+        },
+        "capture_evidence": "matching_camera_and_page_year",
+        "description": "BCRS eligible bottles with a sticker printed with a barcode and \"10\u20b5 SG return\" Deposit Mark",
+        "page_url": "https://commons.wikimedia.org/wiki/File:PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "declared_original_sha1": "1cc2b9b053ccb70a8cd78faa5e0ab45b8be923f4",
+        "upload_timestamp": "2026-09-08T04:31:57Z",
+        "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg/1920px-PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page_id": 199092270,
+        "title": "File:PET bottles with BCRS return mark and barcode on a sticker JASWE.jpg"
+      }
+    },
+    "candidate_count": 12,
+    "image_sha256": "cb8293ead667b6ea762c3c4c25861c53423f03c0043583cb97d3971684ff2408",
+    "scope": "One purposively chosen genuine package photograph with visible text; observed decoder output corroborated visually. Retrospective functional check, not a blinded accuracy study, independent food cohort or camera-device acquisition test. Most title-query candidates were unrelated Oslo buildings."
+  },
+  "pipeline_http_parity": {
+    "status": "passed",
+    "n": 156,
+    "all_real_images": true,
+    "policy_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "max_probability_absolute_difference": 2.626586033560585e-06,
+    "max_score_absolute_difference": 4.0785641597373967e-07,
+    "all_decisions_identical": true,
+    "latency_median_ms": 478.20000000000005,
+    "latency_p95_ms": 591.45,
+    "scope": "Actual localhost HTTP over every new confirmation photo, with original selected model/policy and explicit offline nutrition mode; under concurrent research CPU workload."
+  },
+  "prior_attempts_retained": [
+    "runs/phase4_v1/application/attempt1_result.json",
+    "runs/phase4_v1/application/service_validation_initial.json"
+  ],
+  "skipped_or_blocked": [
+    {
+      "test": "Docker image build/runtime",
+      "status": "blocked",
+      "reason": "Docker executable/engine unavailable; corrected Dockerfile not runtime-validated"
+    },
+    {
+      "test": "Representative camera-package barcode accuracy benchmark",
+      "status": "not executed",
+      "reason": "One genuine licensed package photograph passed both decoders; purposive retrospective functional check only"
+    },
+    {
+      "test": "Hosted private GitHub CI",
+      "status": "skipped",
+      "reason": "No paid compute authorized; public-only guard plus optional manual self-hosted workflow"
+    },
+    {
+      "test": "Independent expert recipe/box adjudication",
+      "status": "not available",
+      "reason": "Annotations are from one AI-assisted reviewer, not independent human experts"
+    }
+  ]
+}

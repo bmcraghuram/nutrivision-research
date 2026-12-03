@@ -1,0 +1,121 @@
+{
+  "source": "Commons API intitle recipe/object queries",
+  "capture_year_min": 2024,
+  "licenses": [
+    "CC0",
+    "CC BY 4.0",
+    "CC BY-SA 4.0",
+    "CC BY 3.0",
+    "CC BY-SA 3.0"
+  ],
+  "known_target": 20,
+  "other_target": 10,
+  "max_pages": 6,
+  "page_size": 50,
+  "minimum_dimension": 256,
+  "author_session_category_cap": 2,
+  "duplicate_rule": "Byte/RGB/dHash<=4 against full Food101 audit, all prior external candidates and current pool; blinded visual/metadata screening, no model outputs",
+  "annotation": "Single AI-assisted reviewer: primary source label, visible known-label set, multiple-food flag, ambiguity and coarse target boxes where visually identifiable. Not expert adjudication.",
+  "partition": "SHA256(author|capture_date|phase4_salt) first 8 hex modulo 4: 0 development, otherwise confirmation; no shared session across partitions",
+  "queries": {
+    "apple_pie": [
+      "\"apple pie\""
+    ],
+    "caesar_salad": [
+      "\"caesar salad\""
+    ],
+    "chicken_curry": [
+      "\"chicken curry\"",
+      "\"butter chicken\""
+    ],
+    "french_fries": [
+      "\"french fries\""
+    ],
+    "hamburger": [
+      "\"hamburger\"",
+      "\"cheeseburger\""
+    ],
+    "ice_cream": [
+      "\"ice cream\""
+    ],
+    "omelette": [
+      "\"omelette\"",
+      "\"omelet\""
+    ],
+    "pizza": [
+      "\"pizza\""
+    ],
+    "spaghetti_bolognese": [
+      "\"spaghetti bolognese\""
+    ],
+    "sushi": [
+      "\"sushi\""
+    ],
+    "croissant": [
+      "\"croissant\""
+    ],
+    "donut": [
+      "\"doughnut\"",
+      "\"donut\""
+    ],
+    "greek_salad": [
+      "\"greek salad\""
+    ],
+    "hot_dog": [
+      "\"hot dog\""
+    ],
+    "ramen": [
+      "\"ramen\""
+    ],
+    "sashimi": [
+      "\"sashimi\""
+    ],
+    "spaghetti_carbonara": [
+      "\"spaghetti carbonara\""
+    ],
+    "frozen_yogurt": [
+      "\"frozen yogurt\""
+    ],
+    "dosa": [
+      "\"dosa\""
+    ],
+    "idli": [
+      "\"idli\""
+    ],
+    "biryani": [
+      "\"biryani\""
+    ],
+    "samosa": [
+      "\"samosa\""
+    ],
+    "pad_thai": [
+      "\"pad thai\""
+    ],
+    "bibimbap": [
+      "\"bibimbap\""
+    ],
+    "dog": [
+      "\"dog\""
+    ],
+    "cat": [
+      "\"cat\""
+    ],
+    "flower": [
+      "\"flower\""
+    ],
+    "car": [
+      "\"automobile\"",
+      "\"car\""
+    ],
+    "building": [
+      "\"building\""
+    ],
+    "bicycle": [
+      "\"bicycle\""
+    ]
+  },
+  "search": "intitle:<exact phrase> filetype:bitmap",
+  "sort": "create_timestamp_desc",
+  "max_author_category_session": 2,
+  "download_width": 1024
+}

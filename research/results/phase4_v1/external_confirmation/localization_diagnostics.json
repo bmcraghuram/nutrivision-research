@@ -1,0 +1,522 @@
+[
+  {
+    "sample_id": "commons:203333368",
+    "source_class": "french_fries",
+    "reference": [
+      0.05,
+      0,
+      1,
+      0.5
+    ],
+    "proposal": [
+      0.0625,
+      0.27666314677930304,
+      0.5,
+      0.4149947201689546
+    ],
+    "iou": 0.12741065970099488,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:203330824",
+    "source_class": "french_fries",
+    "reference": [
+      0.05,
+      0.1,
+      1,
+      1
+    ],
+    "proposal": [
+      0.171875,
+      0.31027027027027027,
+      0.609375,
+      0.49945945945945946
+    ],
+    "iou": 0.09680733364943891,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:202532033",
+    "source_class": "french_fries",
+    "reference": [
+      0.55,
+      0.1,
+      1,
+      0.9
+    ],
+    "proposal": [
+      0.5296875,
+      0.11650485436893204,
+      0.7453125,
+      0.7184466019417476
+    ],
+    "iou": 0.31584695890321635,
+    "proposal_center_in_target": true,
+    "image_center_in_target": false,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:201815093",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0.05,
+      0.65,
+      1
+    ],
+    "proposal": [
+      0.2515625,
+      0.28125,
+      0.5390625,
+      0.6635416666666667
+    ],
+    "iou": 0.1779900472334683,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:201754815",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0.15,
+      0.65,
+      1
+    ],
+    "proposal": [
+      0.16953125,
+      0.33541666666666664,
+      0.49765625,
+      0.828125
+    ],
+    "iou": 0.2926152432126697,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:201256989",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0.2,
+      0.65,
+      1
+    ],
+    "proposal": [
+      0.16953125,
+      0.390625,
+      0.5796875,
+      0.828125
+    ],
+    "iou": 0.3450833834134615,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:191638171",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0,
+      0.5,
+      0.7
+    ],
+    "proposal": [
+      0.0625,
+      0.1698886936145284,
+      0.4453125,
+      0.4979496192149971
+    ],
+    "iou": 0.3588166373755126,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:190362750",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "proposal": [
+      0.0625,
+      0.2519039250146456,
+      0.4453125,
+      0.4979496192149971
+    ],
+    "iou": 0.1883787346221441,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:188888717",
+    "source_class": "french_fries",
+    "reference": [
+      0.02,
+      0.3,
+      0.55,
+      1
+    ],
+    "proposal": [
+      0.1703125,
+      0.553941908713693,
+      0.4171875,
+      0.8278008298755186
+    ],
+    "iou": 0.18223428884589135,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:187362966",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "proposal": [
+      0.33359375,
+      0.28125,
+      0.49765625,
+      0.44479166666666664
+    ],
+    "iou": 0.026831054687499998,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:186975775",
+    "source_class": "french_fries",
+    "reference": [
+      0.05,
+      0.05,
+      1,
+      1
+    ],
+    "proposal": [
+      0.7185678601165695,
+      0.3339587242026266,
+      0.9367194004995837,
+      0.539712320200125
+    ],
+    "iou": 0.0497345860456495,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:186201234",
+    "source_class": "french_fries",
+    "reference": [
+      0,
+      0.35,
+      0.9,
+      1
+    ],
+    "proposal": [
+      0.0625,
+      0.45694200351493847,
+      0.5546875,
+      0.8260105448154658
+    ],
+    "iou": 0.31051439772880896,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:198679622",
+    "source_class": "hamburger",
+    "reference": [
+      0.05,
+      0.2,
+      0.95,
+      1
+    ],
+    "proposal": [
+      0.2265625,
+      0.1698886936145284,
+      0.7734375,
+      0.5389572349150556
+    ],
+    "iou": 0.25169791378212314,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:201134250",
+    "source_class": "omelette",
+    "reference": [
+      0.2,
+      0.35,
+      0.85,
+      1
+    ],
+    "proposal": [
+      0.5546875,
+      0.5931458699472759,
+      0.828125,
+      0.6854130052724078
+    ],
+    "iou": 0.05971430725554023,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:200131446",
+    "source_class": "omelette",
+    "reference": [
+      0.1,
+      0.05,
+      0.95,
+      0.95
+    ],
+    "proposal": [
+      0.5,
+      0.210625,
+      0.7183333333333334,
+      0.456875
+    ],
+    "iou": 0.07028050108932464,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:192624116",
+    "source_class": "omelette",
+    "reference": [
+      0.3,
+      0.1,
+      0.95,
+      0.8
+    ],
+    "proposal": [
+      0.29296875,
+      0.11666666666666667,
+      0.74375,
+      0.6635416666666667
+    ],
+    "iou": 0.5288837573093971,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:191729032",
+    "source_class": "omelette",
+    "reference": [
+      0,
+      0.25,
+      0.75,
+      1
+    ],
+    "proposal": [
+      0.33359375,
+      0.22604166666666667,
+      0.49765625,
+      0.5541666666666667
+    ],
+    "iou": 0.08809965087711738,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:191555913",
+    "source_class": "omelette",
+    "reference": [
+      0.1,
+      0.05,
+      0.9,
+      0.95
+    ],
+    "proposal": [
+      0.33359375,
+      0.5,
+      0.66171875,
+      0.7729166666666667
+    ],
+    "iou": 0.12437608506944448,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:187627349",
+    "source_class": "omelette",
+    "reference": [
+      0.2,
+      0.15,
+      0.8,
+      0.9
+    ],
+    "proposal": [
+      0.33359375,
+      0.171875,
+      0.62109375,
+      0.71875
+    ],
+    "iou": 0.34939236111111105,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:185404983",
+    "source_class": "omelette",
+    "reference": [
+      0.15,
+      0.25,
+      0.9,
+      0.9
+    ],
+    "proposal": [
+      0.16953125,
+      0.22604166666666667,
+      0.5390625,
+      0.71875
+    ],
+    "iou": 0.3489807662984757,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:183835966",
+    "source_class": "omelette",
+    "reference": [
+      0.05,
+      0.05,
+      0.95,
+      0.95
+    ],
+    "proposal": [
+      0.45703125,
+      0.7729166666666667,
+      0.66171875,
+      0.9375
+    ],
+    "iou": 0.04159030992798354,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:179703358",
+    "source_class": "omelette",
+    "reference": [
+      0.15,
+      0.3,
+      0.95,
+      0.75
+    ],
+    "proposal": [
+      0.2265625,
+      0.2265625,
+      0.71875,
+      0.6640625
+    ],
+    "iou": 0.4523268068112486,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:175198161",
+    "source_class": "omelette",
+    "reference": [
+      0,
+      0.2,
+      0.6,
+      1
+    ],
+    "proposal": [
+      0.1703125,
+      0.17116182572614108,
+      0.4171875,
+      0.4450207468879668
+    ],
+    "iou": 0.12417796103724978,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:164341640",
+    "source_class": "omelette",
+    "reference": [
+      0.2,
+      0.2,
+      0.85,
+      0.85
+    ],
+    "proposal": [
+      0.6375321336760925,
+      0.11561866125760649,
+      0.7416452442159382,
+      0.3894523326572008
+    ],
+    "iou": 0.04573417192413075,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:164327052",
+    "source_class": "omelette",
+    "reference": [
+      0.1,
+      0.35,
+      0.95,
+      1
+    ],
+    "proposal": [
+      0.062037037037037036,
+      0.4987684729064039,
+      0.28055555555555556,
+      0.6198686371100164
+    ],
+    "iou": 0.03924863143211894,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  },
+  {
+    "sample_id": "commons:163688851",
+    "source_class": "omelette",
+    "reference": [
+      0.3,
+      0.05,
+      0.85,
+      0.6
+    ],
+    "proposal": [
+      0.3765625,
+      0.11618257261410789,
+      0.6234375,
+      0.3900414937759336
+    ],
+    "iou": 0.22350056582421726,
+    "proposal_center_in_target": true,
+    "image_center_in_target": true,
+    "scope": "Coarse single-AI-reviewer box; source-target diagnostic, not bounding-box AP or trained object detection."
+  }
+]

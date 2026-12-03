@@ -1,0 +1,37 @@
+python.exe : Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:18 char:1
++ & $phase4Python -m research.phase4.clean_probe --root $phase4Root --o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Feature model startup failed
+Traceback (most recent call last):
+  File "<WORKSPACE>\runs\phase4_v1\clean_env\Lib\site-packages\nutrivision\feature_inference.py", 
+line 53, in load
+    self.data=data;self.verify_artifacts();calibration=Calibration.parse(data)
+                   ~~~~~~~~~~~~~~~~~~~~~^^
+  File "<WORKSPACE>\runs\phase4_v1\clean_env\Lib\site-packages\nutrivision\feature_inference.py", 
+line 37, in verify_artifacts
+    raise ValueError('Feature classifier or geometry artifact changed')
+ValueError: Feature classifier or geometry artifact changed
+Feature model startup failed
+Traceback (most recent call last):
+  File "<WORKSPACE>\runs\phase4_v1\clean_env\Lib\site-packages\nutrivision\feature_inference.py", 
+line 48, in load
+    if expected and hashlib.sha256(raw).hexdigest()!=expected:raise ValueError('Deployment metadata differs from the 
+configured policy hash')
+                                                              
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Deployment metadata differs from the configured policy hash
+Clean installed-wheel reconstruction and real-photo parity passed

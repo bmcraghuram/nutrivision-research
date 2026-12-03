@@ -1,0 +1,25 @@
+python : test_decontamination_preserves_test_over_fitting 
+(test_benchmark.ProtocolTests.test_decontamination_preserves_test_over_fitting) ... ok
+At line:2 char:267
++ ... TEXITCODE}; python -m unittest discover -s research/fresh_benchmark - ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_decontamin...fitting) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+fixture 42 {'phase': 'head', 'epoch': 1, 'loss': 2.8073699474334717, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.37
+fixture 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.751477837562561, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.16
+fixture 42 {'phase': 'finetune', 'epoch': 2, 'loss': 2.7615753412246704, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.17
+fixture 42 {'phase': 'head', 'epoch': 1, 'loss': 2.8073699474334717, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.17
+fixture 42 {'phase': 'finetune', 'epoch': 1, 'loss': 2.751477837562561, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.16
+fixture 42 {'phase': 'finetune', 'epoch': 2, 'loss': 2.7615753412246704, 'val_macro_f1': 0.01818181818181818, 'training_images': 20, 'optimization_steps': 4} seconds 0.17
+test_epoch_resume_matches_uninterrupted_optimization 
+(test_benchmark.ProtocolTests.test_epoch_resume_matches_uninterrupted_optimization) ... ok
+test_metrics (test_benchmark.ProtocolTests.test_metrics) ... ok
+test_paired_report_rejects_changed_sample_identity 
+(test_benchmark.ProtocolTests.test_paired_report_rejects_changed_sample_identity) ... ok
+test_splits (test_benchmark.ProtocolTests.test_splits) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.130s
+
+OK

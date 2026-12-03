@@ -1,0 +1,93 @@
+[
+  {
+    "hypothesis": "Single-image official performance transfers unchanged to independent-source photos",
+    "status": "unsupported",
+    "evidence": "FINAL_MODEL_METRICS.csv",
+    "note": "Observed known accuracy drops from97.60% reserved official to76.0% new external; category composition and labels differ."
+  },
+  {
+    "hypothesis": "Averaging/crop/patch primary recognition passes the predefined development improvement safeguards",
+    "status": "unsupported",
+    "evidence": "research/results/phase4_v1/development_region_results.json",
+    "note": "Single-image recipe retained; no post-confirmation replacement."
+  },
+  {
+    "hypothesis": "Region-label unions recover more visible foods",
+    "status": "exploratory support on weak labels",
+    "evidence": "research/results/phase4_v1/expanded_uncertainty.json",
+    "note": "Point micro-F1 gains with paired conditional intervals; no development-selected multi-label winner, expert labels or multiplicity-adjusted confirmation claim."
+  },
+  {
+    "hypothesis": "Prior temperature scaling remains well calibrated under new shift",
+    "status": "unsupported",
+    "evidence": "research/results/phase4_v1/external_confirmation/calibration_shift.json",
+    "note": "Raw T=1 outperforms old fitted temperature on new NLL/Brier/ECE. New-development fitted T helps relative to old T, still worse than raw point estimates; original served policy preserved."
+  },
+  {
+    "hypothesis": "Zero observed nonfood acceptances establishes reliable open-world rejection",
+    "status": "inconclusive",
+    "evidence": "research/results/phase4_v1/external_confirmation/subgroups.json",
+    "note": "0/21 nonfood acceptances with nonzero Wilson uncertainty; 9/60 unfamiliar foods accepted."
+  },
+  {
+    "hypothesis": "Frozen-prefix caching preserves the intended computation",
+    "status": "supported by numerical/invariant checks",
+    "evidence": "research/results/phase4_v1/adaptation_validation.json",
+    "note": "Forward parity and unchanged frozen tensors verified. No isolated wall-clock speedup estimate claimed."
+  },
+  {
+    "hypothesis": "lora improves warm-start development audit F1 over frozen",
+    "status": "inconclusive",
+    "evidence": "research/results/phase4_v1/adaptation_statistics.json",
+    "difference": {
+      "estimate": 0.0008964098703803103,
+      "lower_95": 0.0,
+      "upper_95": 0.002747352392509117
+    },
+    "note": "Three optimization seeds, shared pretrained/head initialization, inspected development audit. Not independent confirmation or convergence."
+  },
+  {
+    "hypothesis": "adapter improves warm-start development audit F1 over frozen",
+    "status": "inconclusive",
+    "evidence": "research/results/phase4_v1/adaptation_statistics.json",
+    "difference": {
+      "estimate": 0.0008964098703803103,
+      "lower_95": 0.0,
+      "upper_95": 0.002747352392509117
+    },
+    "note": "Three optimization seeds, shared pretrained/head initialization, inspected development audit. Not independent confirmation or convergence."
+  },
+  {
+    "hypothesis": "partial improves warm-start development audit F1 over frozen",
+    "status": "development degradation",
+    "evidence": "research/results/phase4_v1/adaptation_statistics.json",
+    "difference": {
+      "estimate": -0.02076884571749127,
+      "lower_95": -0.038034117654380806,
+      "upper_95": -0.0046519972844812725
+    },
+    "note": "Three optimization seeds, shared pretrained/head initialization, inspected development audit. Not independent confirmation or convergence."
+  },
+  {
+    "hypothesis": "progressive improves warm-start development audit F1 over frozen",
+    "status": "inconclusive",
+    "evidence": "research/results/phase4_v1/adaptation_statistics.json",
+    "difference": {
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.0
+    },
+    "note": "Three optimization seeds, shared pretrained/head initialization, inspected development audit. Not independent confirmation or convergence."
+  },
+  {
+    "hypothesis": "discriminative improves warm-start development audit F1 over frozen",
+    "status": "development degradation",
+    "evidence": "research/results/phase4_v1/adaptation_statistics.json",
+    "difference": {
+      "estimate": -0.02094587732061548,
+      "lower_95": -0.04060646379202405,
+      "upper_95": -0.0024528380932571153
+    },
+    "note": "Three optimization seeds, shared pretrained/head initialization, inspected development audit. Not independent confirmation or convergence."
+  }
+]

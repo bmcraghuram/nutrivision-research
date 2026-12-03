@@ -1,0 +1,10 @@
+{
+  "scope": "Locally built wheel; not redistributed as a binary. Build from this source checkout. Application code also validated through installed-wheel real-photo/tamper checks.",
+  "wheels": [
+    {
+      "path": "runs/phase4_v1/wheel/nutrivision_research-3.0.0-py3-none-any.whl",
+      "bytes": 269298,
+      "sha256": "4ef42c5a9cc8942878fcc53484a27dd973e2aa420220c7385eb4a9c64ffd4e78"
+    }
+  ]
+}

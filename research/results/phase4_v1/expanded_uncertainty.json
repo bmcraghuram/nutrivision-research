@@ -1,0 +1,338 @@
+{
+  "rejection": {
+    "confidence": {
+      "ood_auroc": {
+        "estimate": 0.8408230452674897,
+        "lower_95": 0.7833703703703704,
+        "upper_95": 0.893835390946502
+      },
+      "ood_aupr": {
+        "estimate": 0.8107799337164991,
+        "lower_95": 0.7408473695842106,
+        "upper_95": 0.8896778670753311
+      },
+      "id_aupr": {
+        "estimate": 0.8591447896339865,
+        "lower_95": 0.815206271574069,
+        "upper_95": 0.9021985964942202
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.7530864197530864,
+        "lower_95": 0.4444444444444444,
+        "upper_95": 0.9506172839506173
+      },
+      "known_coverage": {
+        "estimate": 0.5733333333333334,
+        "lower_95": 0.48,
+        "upper_95": 0.6666666666666666
+      },
+      "accepted_known_error": {
+        "estimate": 0.09302325581395349,
+        "lower_95": 0.023242600422832983,
+        "upper_95": 0.17391304347826086
+      },
+      "unknown_acceptance": {
+        "estimate": 0.09876543209876543,
+        "lower_95": 0.04938271604938271,
+        "upper_95": 0.14814814814814814
+      }
+    },
+    "inverse_entropy": {
+      "ood_auroc": {
+        "estimate": 0.8515226337448559,
+        "lower_95": 0.7999958847736626,
+        "upper_95": 0.9009053497942386
+      },
+      "ood_aupr": {
+        "estimate": 0.83651914670488,
+        "lower_95": 0.7746400936061676,
+        "upper_95": 0.9025436392096351
+      },
+      "id_aupr": {
+        "estimate": 0.8643767438947186,
+        "lower_95": 0.8222515752086373,
+        "upper_95": 0.9064373342152207
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.7777777777777778,
+        "lower_95": 0.4074074074074074,
+        "upper_95": 0.9012345679012346
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.49333333333333335,
+        "upper_95": 0.68
+      },
+      "accepted_known_error": {
+        "estimate": 0.09090909090909091,
+        "lower_95": 0.022727272727272728,
+        "upper_95": 0.17073170731707318
+      },
+      "unknown_acceptance": {
+        "estimate": 0.09876543209876543,
+        "lower_95": 0.04938271604938271,
+        "upper_95": 0.14814814814814814
+      }
+    },
+    "energy": {
+      "ood_auroc": {
+        "estimate": 0.862880658436214,
+        "lower_95": 0.8134897119341564,
+        "upper_95": 0.9093127572016461
+      },
+      "ood_aupr": {
+        "estimate": 0.8407923353605495,
+        "lower_95": 0.7692922915937167,
+        "upper_95": 0.9147948668501723
+      },
+      "id_aupr": {
+        "estimate": 0.8742046428688633,
+        "lower_95": 0.8323920068752244,
+        "upper_95": 0.9141778137203247
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.5061728395061729,
+        "lower_95": 0.37037037037037035,
+        "upper_95": 0.9382716049382716
+      },
+      "known_coverage": {
+        "estimate": 0.6266666666666667,
+        "lower_95": 0.5333333333333333,
+        "upper_95": 0.7333333333333333
+      },
+      "accepted_known_error": {
+        "estimate": 0.0851063829787234,
+        "lower_95": 0.02127659574468085,
+        "upper_95": 0.1590909090909091
+      },
+      "unknown_acceptance": {
+        "estimate": 0.13580246913580246,
+        "lower_95": 0.08641975308641975,
+        "upper_95": 0.18518518518518517
+      }
+    },
+    "embedding_distance": {
+      "ood_auroc": {
+        "estimate": 0.8307818930041152,
+        "lower_95": 0.786,
+        "upper_95": 0.8724279835390947
+      },
+      "ood_aupr": {
+        "estimate": 0.8574167697206017,
+        "lower_95": 0.8193370989683885,
+        "upper_95": 0.8969670820089894
+      },
+      "id_aupr": {
+        "estimate": 0.8159245044758136,
+        "lower_95": 0.7704884710125898,
+        "upper_95": 0.8587714253803688
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.5308641975308642,
+        "lower_95": 0.43209876543209874,
+        "upper_95": 0.6296296296296297
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.49333333333333335,
+        "upper_95": 0.68
+      },
+      "accepted_known_error": {
+        "estimate": 0.13636363636363635,
+        "lower_95": 0.04878048780487805,
+        "upper_95": 0.22727272727272727
+      },
+      "unknown_acceptance": {
+        "estimate": 0.1111111111111111,
+        "lower_95": 0.07407407407407407,
+        "upper_95": 0.16049382716049382
+      }
+    },
+    "mahalanobis": {
+      "ood_auroc": {
+        "estimate": 0.6984362139917696,
+        "lower_95": 0.6347242798353909,
+        "upper_95": 0.7619794238683127
+      },
+      "ood_aupr": {
+        "estimate": 0.6574201666656394,
+        "lower_95": 0.5960880586125051,
+        "upper_95": 0.7481160807388331
+      },
+      "id_aupr": {
+        "estimate": 0.7294840024467816,
+        "lower_95": 0.6720626239503799,
+        "upper_95": 0.7864121010515625
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.9506172839506173,
+        "lower_95": 0.7901234567901234,
+        "upper_95": 1.0
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.49333333333333335,
+        "upper_95": 0.68
+      },
+      "accepted_known_error": {
+        "estimate": 0.18181818181818182,
+        "lower_95": 0.08695652173913043,
+        "upper_95": 0.2857142857142857
+      },
+      "unknown_acceptance": {
+        "estimate": 0.2962962962962963,
+        "lower_95": 0.2345679012345679,
+        "upper_95": 0.35802469135802467
+      }
+    },
+    "nearest_neighbor": {
+      "ood_auroc": {
+        "estimate": 0.814320987654321,
+        "lower_95": 0.7683950617283951,
+        "upper_95": 0.8572839506172839
+      },
+      "ood_aupr": {
+        "estimate": 0.8476064768128961,
+        "lower_95": 0.8094988418217305,
+        "upper_95": 0.8871372030263655
+      },
+      "id_aupr": {
+        "estimate": 0.7862700283695483,
+        "lower_95": 0.7376378039785519,
+        "upper_95": 0.8331703081833568
+      },
+      "fpr_at_known_tpr95": {
+        "estimate": 0.5679012345679012,
+        "lower_95": 0.41975308641975306,
+        "upper_95": 0.6419753086419753
+      },
+      "known_coverage": {
+        "estimate": 0.5866666666666667,
+        "lower_95": 0.49333333333333335,
+        "upper_95": 0.6933333333333334
+      },
+      "accepted_known_error": {
+        "estimate": 0.13636363636363635,
+        "lower_95": 0.047591362126245845,
+        "upper_95": 0.23081395348837186
+      },
+      "unknown_acceptance": {
+        "estimate": 0.19753086419753085,
+        "lower_95": 0.13580246913580246,
+        "upper_95": 0.25925925925925924
+      }
+    }
+  },
+  "calibration": {
+    "raw": {
+      "nll": {
+        "estimate": 0.8375781124860039,
+        "lower_95": 0.6219514019027489,
+        "upper_95": 1.0578892000879063
+      },
+      "brier": {
+        "estimate": 0.360542460368479,
+        "lower_95": 0.264751842937342,
+        "upper_95": 0.45883214703401587
+      },
+      "ece": {
+        "estimate": 0.1451881936566342,
+        "lower_95": 0.12758638570222486,
+        "upper_95": 0.24119754762045925
+      },
+      "paired_nll_difference_vs_original": {
+        "estimate": -0.22277419865987524,
+        "lower_95": -0.40433943212061596,
+        "upper_95": -0.04912156595005216
+      }
+    },
+    "frozen_development": {
+      "nll": {
+        "estimate": 1.060352311145879,
+        "lower_95": 0.6881862188313276,
+        "upper_95": 1.4543507248125311
+      },
+      "brier": {
+        "estimate": 0.40839619641244923,
+        "lower_95": 0.27763267673626685,
+        "upper_95": 0.547618472893398
+      },
+      "ece": {
+        "estimate": 0.1970010503503211,
+        "lower_95": 0.1294310947755263,
+        "upper_95": 0.27830531446436413
+      },
+      "paired_nll_difference_vs_original": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    },
+    "new_development_candidate": {
+      "nll": {
+        "estimate": 0.919912398423087,
+        "lower_95": 0.6217933642342484,
+        "upper_95": 1.2346777776903237
+      },
+      "brier": {
+        "estimate": 0.3875478955619489,
+        "lower_95": 0.26771116436690284,
+        "upper_95": 0.5158525763522716
+      },
+      "ece": {
+        "estimate": 0.174088199374416,
+        "lower_95": 0.11884718117685206,
+        "upper_95": 0.25389380963804653
+      },
+      "paired_nll_difference_vs_original": {
+        "estimate": -0.14043991272279208,
+        "lower_95": -0.2198438375054471,
+        "upper_95": -0.06271388954917856
+      }
+    }
+  },
+  "weak_multilabel": {
+    "single": {
+      "micro_f1": {
+        "estimate": 0.6363636363636364,
+        "lower_95": 0.5555128205128206,
+        "upper_95": 0.7077083333333333
+      },
+      "paired_difference_vs_single": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+    },
+    "five_crop_union": {
+      "micro_f1": {
+        "estimate": 0.7074829931972789,
+        "lower_95": 0.635118825722274,
+        "upper_95": 0.7755102040816326
+      },
+      "paired_difference_vs_single": {
+        "estimate": 0.07111935683364257,
+        "lower_95": 0.019790532163773328,
+        "upper_95": 0.12941677456299167
+      },
+      "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+    },
+    "component_plus_single": {
+      "micro_f1": {
+        "estimate": 0.7092198581560284,
+        "lower_95": 0.631578947368421,
+        "upper_95": 0.7755102040816326
+      },
+      "paired_difference_vs_single": {
+        "estimate": 0.07285622179239204,
+        "lower_95": 0.03166197329995828,
+        "upper_95": 0.11958636342408822
+      },
+      "scope": "Exploratory contrast on weak annotations, not a development-selected multi-label winner or independent expert confirmation. No multiplicity-adjusted significance claim."
+    }
+  },
+  "repetitions": 2000,
+  "scope": "Same within-source-category image resamples across comparators, fixed fitted models and thresholds; no population, recipe-label, pretraining or selection uncertainty. Sparse strata may understate broader variation. FPR95 is diagnostic only; AP depends on prevalence.",
+  "unknown_prevalence": 0.5192307692307693
+}

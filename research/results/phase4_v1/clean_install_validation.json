@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "installed_from_wheel": true,
+  "imported_module": "Lib\\site-packages\\nutrivision\\__init__.py",
+  "python": "3.14.8",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "reconstruction_seconds": 5.518389600008959,
+  "checks": [
+    {
+      "kind": "known",
+      "sample_id": "commons:204065571",
+      "decision": "abstained",
+      "image_sha256": "5be45494420127c4c0de09f988a0bcf0945a560d4e7f7c2b3f841bddc958ba64"
+    },
+    {
+      "kind": "unfamiliar",
+      "sample_id": "commons:204056708",
+      "decision": "abstained",
+      "image_sha256": "65504531a09aa2770b708948e54970a5d623534606d32e6dc84912bf125a25e6"
+    },
+    {
+      "kind": "nonfood",
+      "sample_id": "commons:204187598",
+      "decision": "abstained",
+      "image_sha256": "018b09bebec67d3c2a457b79769f87b5c861f691a3c66317c5bf499d4ce8fb52"
+    }
+  ],
+  "tamper_rejected": true,
+  "pinned_policy_tamper_rejected": true,
+  "source_model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+  "reconstructed_model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+  "scope": "Fresh virtualenv, installed wheel, execution outside source checkout, original official encoder + published trained head/geometry; three real-photo parity checks. Serialization/policy digest may differ; numerical policy preserved."
+}

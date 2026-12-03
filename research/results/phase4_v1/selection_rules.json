@@ -1,0 +1,8 @@
+{
+  "selection": "Strict known-source macro-F1 improvement >0.005; unknown acceptance <=single+0.02 and known coverage >=single-0.02; otherwise retain single. Ties largest F1 then lexical; development only.",
+  "known_coverage_slack": 0.02,
+  "f1_minimum_gain": 0.005,
+  "unknown_slack": 0.02,
+  "temperature_fit": "New external DEVELOPMENT known images only; scalar diagnostic candidate; never changes original deployment.",
+  "multilabel": "Union of region top-1 labels accepted by prototype cutoff; no exhaustive supervised multi-label model or object detector claim."
+}

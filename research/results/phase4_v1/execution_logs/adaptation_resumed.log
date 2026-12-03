@@ -1,0 +1,103 @@
+python : Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:172
++ ... ch_deps;.'; python -m research.phase4.adapt *> runs/phase4_v1/adaptat ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt partial 42 5 0.9666 seconds 37.8
+Adapt partial 42 6 0.9659 seconds 42.1
+Adapt partial 42 7 0.9666 seconds 40.9
+Adapt partial 42 8 0.9666 seconds 29.0
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt partial 43 1 0.9528 seconds 25.9
+Adapt partial 43 2 0.9477 seconds 25.9
+Adapt partial 43 3 0.9467 seconds 26.0
+Adapt partial 43 4 0.9659 seconds 26.4
+Adapt partial 43 5 0.9668 seconds 25.5
+Adapt partial 43 6 0.9659 seconds 28.5
+Adapt partial 43 7 0.9661 seconds 26.3
+Adapt partial 43 8 0.9661 seconds 24.0
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt partial 44 1 0.9405 seconds 22.6
+Adapt partial 44 2 0.9664 seconds 23.8
+Adapt partial 44 3 0.9733 seconds 25.4
+Adapt partial 44 4 0.98 seconds 23.2
+Adapt partial 44 5 0.9733 seconds 22.7
+Adapt partial 44 6 0.9731 seconds 23.2
+Adapt partial 44 7 0.9731 seconds 25.2
+Adapt partial 44 8 0.9731 seconds 24.7
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt progressive 42 1 0.9867 seconds 10.0
+Adapt progressive 42 2 0.9867 seconds 10.2
+Adapt progressive 42 3 0.9602 seconds 23.7
+Adapt progressive 42 4 0.9666 seconds 27.5
+Adapt progressive 42 5 0.9666 seconds 26.2
+Adapt progressive 42 6 0.9731 seconds 77.6
+Adapt progressive 42 7 0.9731 seconds 77.4
+Adapt progressive 42 8 0.9731 seconds 68.5
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt progressive 43 1 0.9867 seconds 10.2
+Adapt progressive 43 2 0.9867 seconds 9.8
+Adapt progressive 43 3 0.9525 seconds 23.1
+Adapt progressive 43 4 0.98 seconds 22.6
+Adapt progressive 43 5 0.9666 seconds 23.3
+Adapt progressive 43 6 0.9663 seconds 72.8
+Adapt progressive 43 7 0.9731 seconds 70.2
+Adapt progressive 43 8 0.9731 seconds 70.5
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt progressive 44 1 0.9867 seconds 11.3
+Adapt progressive 44 2 0.9867 seconds 9.7
+Adapt progressive 44 3 0.9522 seconds 22.3
+Adapt progressive 44 4 0.9602 seconds 24.7
+Adapt progressive 44 5 0.9663 seconds 29.1
+Adapt progressive 44 6 0.9731 seconds 87.8
+Adapt progressive 44 7 0.9733 seconds 91.5
+Adapt progressive 44 8 0.9733 seconds 83.2
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt discriminative 42 1 0.9735 seconds 172.6
+Adapt discriminative 42 2 0.9405 seconds 156.0
+Adapt discriminative 42 3 0.9735 seconds 141.5
+Adapt discriminative 42 4 0.9666 seconds 133.6
+Adapt discriminative 42 5 0.9733 seconds 133.5
+Adapt discriminative 42 6 0.98 seconds 134.1
+Adapt discriminative 42 7 0.9733 seconds 130.3
+Adapt discriminative 42 8 0.98 seconds 140.9
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt discriminative 43 1 0.9393 seconds 169.3
+Adapt discriminative 43 2 0.9471 seconds 161.9
+Adapt discriminative 43 3 0.9544 seconds 147.1
+Adapt discriminative 43 4 0.9604 seconds 211.8
+Adapt discriminative 43 5 0.9731 seconds 227.9
+Adapt discriminative 43 6 0.98 seconds 223.9
+Adapt discriminative 43 7 0.98 seconds 224.9
+Adapt discriminative 43 8 0.9867 seconds 218.5
+Using cache found in 
+<WORKSPACE>\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+Adapt discriminative 44 1 0.9404 seconds 207.5
+Adapt discriminative 44 2 0.9531 seconds 153.4
+Adapt discriminative 44 3 0.9332 seconds 114.6
+Adapt discriminative 44 4 0.96 seconds 133.1
+Adapt discriminative 44 5 0.9595 seconds 118.6
+Adapt discriminative 44 6 0.9595 seconds 117.6
+Adapt discriminative 44 7 0.9595 seconds 120.6
+Adapt discriminative 44 8 0.9595 seconds 116.9

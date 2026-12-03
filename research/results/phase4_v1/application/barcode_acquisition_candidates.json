@@ -1,0 +1,338 @@
+[
+  {
+    "path": "data/phase4_barcodes/179869866.jpg",
+    "sample_id": "commons:179869866",
+    "sha256": "70cfd44611ab15c1f9bb5078e53ef08c019767d7d11f5767abf4a5dbdb8ff726",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ssu",
+      "credit": "Own work",
+      "capture_date": "2025-12-12",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 17 Pro",
+        "DateTime": "2025:12:12 16:35:44",
+        "DateTimeOriginal": "2025:12:12 16:35:44",
+        "DateTimeDigitized": "2025:12:12 16:35:44"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Barcode Street Food, Oslo",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Barcode_Street_Food,_Oslo.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Barcode_Street_Food%2C_Oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "8aba501b8672f49cd633d032886fec29b89bb521",
+      "upload_timestamp": "2025-12-13T22:08:47Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Barcode_Street_Food%2C_Oslo.jpg/1920px-Barcode_Street_Food%2C_Oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 179869866,
+      "title": "File:Barcode Street Food, Oslo.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/179869873.jpg",
+    "sample_id": "commons:179869873",
+    "sha256": "bbe73ad4a6a21f8bb57c1769f73962f98e00c80d2518617c3b871ad8d3c10664",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ssu",
+      "credit": "Own work",
+      "capture_date": "2025-12-12",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 17 Pro",
+        "DateTime": "2025:12:12 15:56:24",
+        "DateTimeOriginal": "2025:12:12 15:56:24",
+        "DateTimeDigitized": "2025:12:12 15:56:24"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Barcode Street Food, Oslo",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Barcode_Street_Food,_Oslo_(2).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Barcode_Street_Food%2C_Oslo_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "db4e27c061ea5526f8a1d7fb85daaeb7129da1ac",
+      "upload_timestamp": "2025-12-13T22:08:49Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Barcode_Street_Food%2C_Oslo_%282%29.jpg/1920px-Barcode_Street_Food%2C_Oslo_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 179869873,
+      "title": "File:Barcode Street Food, Oslo (2).jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/179869869.jpg",
+    "sample_id": "commons:179869869",
+    "sha256": "60460da5b420d396b2152fbf60b35ac8b338cb75375371b0ff2fa88403a13b41",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ssu",
+      "credit": "Own work",
+      "capture_date": "2025-12-12",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 17 Pro",
+        "DateTime": "2025:12:12 15:56:08",
+        "DateTimeOriginal": "2025:12:12 15:56:08",
+        "DateTimeDigitized": "2025:12:12 15:56:08"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Barcode Street Food, Oslo",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Barcode_Street_Food,_Oslo_(3).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Barcode_Street_Food%2C_Oslo_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "a328501304b831f316467da1ff92c536cb6603ab",
+      "upload_timestamp": "2025-12-13T22:08:48Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Barcode_Street_Food%2C_Oslo_%283%29.jpg/1920px-Barcode_Street_Food%2C_Oslo_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 179869869,
+      "title": "File:Barcode Street Food, Oslo (3).jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/166255460.jpg",
+    "sample_id": "commons:166255460",
+    "sha256": "f890d6f2385766fe32bbc4db6044b0e842cf22bd72c5e5ba821ed3fc513d8e80",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Shulmj077",
+      "credit": "Own work",
+      "capture_date": "2025-05-29",
+      "camera_metadata": {
+        "Make": "Panasonic",
+        "Model": "DC-S5",
+        "DateTime": "2025:05:29 14:18:19",
+        "DateTimeOriginal": "2025:05:29 13:52:43",
+        "DateTimeDigitized": "2025:05:29 13:52:43"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "ISDN (\u56fd\u969b\u6a19\u6e96\u540c\u4eba\u8a8c\u756a\u53f7)\u304c\u5370\u5b57\u3055\u308c\u305f\u66f8\u7c4d",
+      "page_url": "https://commons.wikimedia.org/wiki/File:ISDN-13_Dojin_barcode.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ISDN-13_Dojin_barcode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "864e158f6fcf326f773a79f049b19a9868cc1044",
+      "upload_timestamp": "2025-05-29T05:21:30Z",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ISDN-13_Dojin_barcode.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page_id": 166255460,
+      "title": "File:ISDN-13 Dojin barcode.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/173887221.jpg",
+    "sample_id": "commons:173887221",
+    "sha256": "a5758e868af68dd9d9511e5fa6ca9ba61aa7af90e1cd29ae752925aa679735c8",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Helge H\u00f8if\u00f8dt",
+      "credit": "Own work",
+      "capture_date": "2025-08-14",
+      "camera_metadata": {
+        "Make": "NIKON CORPORATION",
+        "Model": "NIKON D7500",
+        "DateTime": "2025:08:21 22:03:10",
+        "DateTimeOriginal": "2025:08:14 11:01:04",
+        "DateTimeDigitized": "2025:08:14 11:01:04"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Middelalderparken med ny bebyggelse langs Kong H\u00e5kon 5.s gate til venstre og Barcode i midten",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Middelalderparken_med_ny_bebyggelse_langs_Kong_H%C3%A5kon_5.s_gate_til_venstre_og_Barcode_i_midten.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Middelalderparken_med_ny_bebyggelse_langs_Kong_H%C3%A5kon_5.s_gate_til_venstre_og_Barcode_i_midten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "702c3f8588311c0f817be093113d5b092dcc809c",
+      "upload_timestamp": "2025-08-29T09:48:17Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Middelalderparken_med_ny_bebyggelse_langs_Kong_H%C3%A5kon_5.s_gate_til_venstre_og_Barcode_i_midten.jpg/1920px-Middelalderparken_med_ny_bebyggelse_langs_Kong_H%C3%A5kon_5.s_gate_til_venstre_og_Barcode_i_midten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 173887221,
+      "title": "File:Middelalderparken med ny bebyggelse langs Kong H\u00e5kon 5.s gate til venstre og Barcode i midten.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/167284551.jpg",
+    "sample_id": "commons:167284551",
+    "sha256": "f7e1a269d49bb5b95f1b0d1e67a121c7b37f6c310d0cb126d3ff0e9d3b3603b6",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ssu",
+      "credit": "Own work",
+      "capture_date": "2025-04-24",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14 Pro",
+        "DateTime": "2025:04:24 15:57:10",
+        "DateTimeOriginal": "2025:04:24 15:57:10",
+        "DateTimeDigitized": "2025:04:24 15:57:10"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Oslo Barcode, 2025",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oslo_Barcode,_2025.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Oslo_Barcode%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "043395a52f40aa183dcf521435859ddebcc6f0e7",
+      "upload_timestamp": "2025-06-10T06:04:56Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Oslo_Barcode%2C_2025.jpg/1920px-Oslo_Barcode%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 167284551,
+      "title": "File:Oslo Barcode, 2025.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/178094127.jpg",
+    "sample_id": "commons:178094127",
+    "sha256": "c35e5fb94f5f51c3cede28671020154e003efaf48464fea974c901e9cda1233b",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ssu",
+      "credit": "Own work",
+      "capture_date": "2025-11-05",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14 Pro",
+        "DateTime": "2025:11:05 16:13:53",
+        "DateTimeOriginal": "2025:11:05 16:13:53",
+        "DateTimeDigitized": "2025:11:05 16:13:53"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Oslo Barcode, 2025",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oslo_Barcode,_2025_(2).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Oslo_Barcode%2C_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "bbae757e01c009b5f33412d3b277eedaf56af1d2",
+      "upload_timestamp": "2025-11-08T23:12:10Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Oslo_Barcode%2C_2025_%282%29.jpg/1920px-Oslo_Barcode%2C_2025_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 178094127,
+      "title": "File:Oslo Barcode, 2025 (2).jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/199092270.jpg",
+    "sample_id": "commons:199092270",
+    "sha256": "cb8293ead667b6ea762c3c4c25861c53423f03c0043583cb97d3971684ff2408",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Justanothersgwikieditor",
+      "credit": "Own work",
+      "capture_date": "2026-09-06",
+      "camera_metadata": {
+        "Make": "Google",
+        "Model": "Pixel 9",
+        "DateTime": "2026:09:06 18:43:06",
+        "DateTimeOriginal": "2026:09:06 18:43:06",
+        "DateTimeDigitized": "2026:09:06 18:43:06"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "BCRS eligible bottles with a sticker printed with a barcode and \"10\u20b5 SG return\" Deposit Mark",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "1cc2b9b053ccb70a8cd78faa5e0ab45b8be923f4",
+      "upload_timestamp": "2026-09-08T04:31:57Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg/1920px-PET_bottles_with_BCRS_return_mark_and_barcode_on_a_sticker_JASWE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 199092270,
+      "title": "File:PET bottles with BCRS return mark and barcode on a sticker JASWE.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/194961515.jpg",
+    "sample_id": "commons:194961515",
+    "sha256": "7c52763ff3e2747dc740d6c0b555948c6c023ff539139e73eb0bac1c937a185e",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "TaurusEmerald",
+      "credit": "Own work",
+      "capture_date": "2026-06-30",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 13 Pro",
+        "DateTime": "2026:06:30 16:15:56",
+        "DateTimeOriginal": "2026:06:30 16:15:56",
+        "DateTimeDigitized": "2026:06:30 16:15:56"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A Socket Mobile SocketScan S700 1D barcode scanner.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Socket_Mobile_SocketScan_S700_1D_Barcode_Scanner.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Socket_Mobile_SocketScan_S700_1D_Barcode_Scanner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "dd61e42aa7f349164fdcc1f2676620e59c43e87a",
+      "upload_timestamp": "2026-07-01T20:12:01Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Socket_Mobile_SocketScan_S700_1D_Barcode_Scanner.jpg/1920px-Socket_Mobile_SocketScan_S700_1D_Barcode_Scanner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 194961515,
+      "title": "File:Socket Mobile SocketScan S700 1D Barcode Scanner.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/169308330.jpg",
+    "sample_id": "commons:169308330",
+    "sha256": "a81876a08a04a9d747e076216ac674ddf5cc7f3be9a50aa856db5b5fa1b9bea8",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Premeditated",
+      "credit": "Own work",
+      "capture_date": "2025-07-05",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14",
+        "DateTime": "2025:07:05 19:40:29",
+        "DateTimeOriginal": "2025:07:05 19:40:29",
+        "DateTimeDigitized": "2025:07:05 19:40:29"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "View from Westye Egebergs park looking at Barcode, Radison blue, and etc.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:View_from_Westye_Egebergs_park_looking_at_Barcode,_Radison_blue,_and_etc.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "d33b825c69c3b662b271f2378b36e278af567526",
+      "upload_timestamp": "2025-07-05T19:23:04Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc.jpg/1920px-View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 169308330,
+      "title": "File:View from Westye Egebergs park looking at Barcode, Radison blue, and etc.jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/169308335.jpg",
+    "sample_id": "commons:169308335",
+    "sha256": "4d4340d5310ef5469e7f3fce637acb87d392b12e3c633db0078147fa5e97ad50",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Premeditated",
+      "credit": "Own work",
+      "capture_date": "2025-07-05",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 14",
+        "DateTime": "2025:07:05 19:36:45",
+        "DateTimeOriginal": "2025:07:05 19:36:45",
+        "DateTimeDigitized": "2025:07:05 19:36:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "View from Westye Egebergs park looking at Barcode, Radison blue, and etc.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:View_from_Westye_Egebergs_park_looking_at_Barcode,_Radison_blue,_and_etc_(2).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "c1abe7806ef2dabc53969d2fa7cf3bb602e2b23e",
+      "upload_timestamp": "2025-07-05T19:23:08Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc_%282%29.jpg/1920px-View_from_Westye_Egebergs_park_looking_at_Barcode%2C_Radison_blue%2C_and_etc_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 169308335,
+      "title": "File:View from Westye Egebergs park looking at Barcode, Radison blue, and etc (2).jpg"
+    }
+  },
+  {
+    "path": "data/phase4_barcodes/174650675.jpg",
+    "sample_id": "commons:174650675",
+    "sha256": "2412b08b9553572752f9665d10909e8a1df247fddc7299fa636591e7f2391b93",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Affandy Murad",
+      "credit": "Own work",
+      "capture_date": "2025-08-09",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 13",
+        "DateTime": "2025:08:09 21:40:45",
+        "DateTimeOriginal": "2025:08:09 21:40:45",
+        "DateTimeDigitized": "2025:08:09 21:40:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "KRA Kenya Revenue Authority Barcode Sample",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Wikimania_2025_4_09_Aug_2025_KRA_Kenya_Revenue_Authority_Barcode_by_Affandy_Murad.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Wikimania_2025_4_09_Aug_2025_KRA_Kenya_Revenue_Authority_Barcode_by_Affandy_Murad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "c4723604f8d24e63bcff16d3b0b196095f21e0fd",
+      "upload_timestamp": "2025-09-08T05:47:20Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Wikimania_2025_4_09_Aug_2025_KRA_Kenya_Revenue_Authority_Barcode_by_Affandy_Murad.jpg/1920px-Wikimania_2025_4_09_Aug_2025_KRA_Kenya_Revenue_Authority_Barcode_by_Affandy_Murad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 174650675,
+      "title": "File:Wikimania 2025 4 09 Aug 2025 KRA Kenya Revenue Authority Barcode by Affandy Murad.jpg"
+    }
+  }
+]

@@ -1,0 +1,3 @@
+# Screenshot attribution
+
+Desktop/mobile screenshots contain the previously evaluated photo **File:Danish apple pie with biscuit, cream and jam.jpg**, by Lauren Stephan, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [source](https://commons.wikimedia.org/wiki/File:Danish_apple_pie_with_biscuit,_cream_and_jam.jpg). The source photo is scaled and embedded in the application UI; no semantic image edits were made. Source image-license attribution and applicable share-alike terms remain in force. These screenshots document actual local browser execution, not classifier accuracy evidence.

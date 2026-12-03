@@ -1,0 +1,20 @@
+python : ..............................................
+At line:3 char:1
++ python -m unittest discover -s tests *> runs/phase4_v1/unit_tests_rel ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (.................................:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+----------------------------------------------------------------------
+Ran 46 tests in 18.577s
+
+OK
+{
+  "manifest": "C:\\Users\\RR\\AppData\\Local\\Temp\\tmpxbrqqvpr\\output\\manifest.csv",
+  "counts": {
+    "train": 32,
+    "calibration": 4,
+    "validation": 4,
+    "test": 12
+  }
+}

@@ -1,0 +1,13 @@
+Processing .\runs\phase4_v1\wheel\nutrivision_research-3.0.0-py3-none-any.whl
+Installing collected packages: nutrivision-research
+Successfully installed nutrivision-research-3.0.0
+python.exe : 
+At line:2 char:386
++ ... ).FullName; & $phase4Python -m pip install --no-deps --force-reinstal ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: <WORKSPACE>\runs\phase4_v1\clean_env\Scripts\python.exe -m pip install 
+--upgrade pip

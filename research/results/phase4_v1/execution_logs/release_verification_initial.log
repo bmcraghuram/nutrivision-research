@@ -1,0 +1,19 @@
+python : Traceback (most recent call last):
+At line:5 char:1
++ python -m research.phase4.verify_release *> runs/phase4_v1/release_ve ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<WORKSPACE>\research\phase4\verify_release.py", line 78, in <module>
+    if __name__=='__main__':verify()
+                            ~~~~~~^^
+  File "<WORKSPACE>\research\phase4\verify_release.py", line 48, in verify
+    if not np.isclose(float(saved),value,atol=1e-10,rtol=1e-9):raise ValueError('Independent metric mismatch: 
+'+csvname+' '+key+' '+row['evidence'])
+                                                               
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Independent metric mismatch: BASELINE_COMPARISON.csv accuracy 
+research/results/phase2_v1/swin_t/head_seed42/predictions.npz

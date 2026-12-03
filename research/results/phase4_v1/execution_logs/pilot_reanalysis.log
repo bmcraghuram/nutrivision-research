@@ -1,0 +1,13 @@
+Analyzed development predictions: efficientnet_v2_s_seed42
+Analyzed development predictions: efficientnet_v2_s_seed43
+Analyzed development predictions: efficientnet_v2_s_seed44
+Analyzed development predictions: convnext_tiny_seed42
+Analyzed development predictions: convnext_tiny_seed43
+Analyzed development predictions: convnext_tiny_seed44
+Analyzed development predictions: swin_t_seed42
+Analyzed development predictions: swin_t_seed43
+Analyzed development predictions: swin_t_seed44
+Analyzed development predictions: dinov2_vits14_seed42
+Analyzed development predictions: dinov2_vits14_seed43
+Analyzed development predictions: dinov2_vits14_seed44
+{"status": "passed", "published_prediction_arrays_verified": 36, "numerical_reanalysis": [{"file": "development_analysis.json", "byte_identical": true, "sha256": "6ce6ea55bda5d778bfb0caeb2c3ce5a862eb742a8fee71409c5df0e1429ffd52"}, {"file": "development_ablation.csv", "byte_identical": true, "sha256": "b6e98b5ad88df59221ffd20f51442a6485d480c4ecab59658b6a7216dea243b2"}, {"file": "development_paired_bootstrap.json", "byte_identical": true, "sha256": "0f7020108e3ead9d99bdacf361cfabb2f9fa48c3d2f307acdfcd73726cd50a80"}, {"file": "development_model_comparison.csv", "byte_identical": true, "sha256": "2b0e7c34707242f43d5448e61b4b0b42ce0d39a78684e308120af3b18aeafd82"}], "scope": "Reanalysis uses only the versioned numeric bundle; no image, pretrained-weight or checkpoint reads/downloads. Python benchmark dependencies are still required."}
