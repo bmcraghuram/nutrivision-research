@@ -1,0 +1,15 @@
+{
+  "configuration": {
+    "architecture": "efficientnet_v2_s",
+    "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+    "pretrained_provenance_sha256": "c69c686d02d767f63fe5110a5f7eb69e89eec0859b79f8304fee949adada1912",
+    "rows": 11236,
+    "dimensions": 1280,
+    "dtype": "float32"
+  },
+  "completed_rows": 11236,
+  "complete": true,
+  "elapsed_seconds_since_resume": 2119.25886859998,
+  "features_sha256": "9a2f0407519f7db210ba62a3b0015867ca8f10e5b96d1ffe50fd830613d94066",
+  "encoder_sha256": "64920a5c89e74b6cb8b8dcc61f0f030bdf3e17eddcb228a7aaec1037a30216d1"
+}

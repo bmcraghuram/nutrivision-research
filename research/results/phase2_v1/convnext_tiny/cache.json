@@ -1,0 +1,15 @@
+{
+  "configuration": {
+    "architecture": "convnext_tiny",
+    "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+    "pretrained_provenance_sha256": "c69c686d02d767f63fe5110a5f7eb69e89eec0859b79f8304fee949adada1912",
+    "rows": 11236,
+    "dimensions": 768,
+    "dtype": "float32"
+  },
+  "completed_rows": 11236,
+  "complete": true,
+  "elapsed_seconds_since_resume": 2200.781352800026,
+  "features_sha256": "a645aac5589bbcdab117663901447ec674566d9821f52813b997f83eb2e50c20",
+  "encoder_sha256": "389bbbb7e3976d9a42cd967364d88591cb084533eee19c1e6136eb53f39d8a36"
+}

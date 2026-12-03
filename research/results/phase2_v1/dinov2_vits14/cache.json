@@ -1,0 +1,15 @@
+{
+  "configuration": {
+    "architecture": "dinov2_vits14",
+    "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+    "pretrained_provenance_sha256": "c69c686d02d767f63fe5110a5f7eb69e89eec0859b79f8304fee949adada1912",
+    "rows": 11236,
+    "dimensions": 384,
+    "dtype": "float32"
+  },
+  "completed_rows": 11236,
+  "complete": true,
+  "elapsed_seconds_since_resume": 2486.0865179999964,
+  "features_sha256": "e7a6863f32b270bdb5340e5865a8c7b62d507b0c43a4e4f36813fe4da56d8c1c",
+  "encoder_sha256": "ac92acdd87d461f6f3f67ad6ba98d90112b21a5b85ee8dc93c73dbf658a8bf69"
+}

@@ -77,6 +77,7 @@ def bootstrap(rows, classes, threshold, repetitions=1000, seed=42):
 
 
 def diagnostics(rows, classes, threshold):
+    score = lambda row: row.get('acceptance_score', row['confidence'])
     matrix = np.zeros((len(classes), len(classes)), dtype=int)
     known = [r for r in rows if r['is_id']]
     for row in known:
@@ -84,7 +85,7 @@ def diagnostics(rows, classes, threshold):
     class_rows = []
     for label in sorted({r['source_class'] for r in rows}):
         subset = [r for r in rows if r['source_class'] == label]
-        accepted = [r for r in subset if r['confidence'] >= threshold]
+        accepted = [r for r in subset if score(r) >= threshold]
         class_rows.append({'class': label, 'n': len(subset), 'known': subset[0]['is_id'],
                            'acceptance': len(accepted) / len(subset),
                            'accuracy': sum(r['correct'] for r in subset) / len(subset) if subset[0]['is_id'] else None})
@@ -94,12 +95,12 @@ def diagnostics(rows, classes, threshold):
         reliability.append({'lower': i / 10, 'upper': (i + 1) / 10, 'n': len(group),
                             'confidence': np.mean([r['confidence'] for r in group]).item() if group else None,
                             'accuracy': np.mean([r['correct'] for r in group]).item() if group else None})
-    ordered = sorted(known, key=lambda r: -r['confidence'])
+    ordered = sorted(known, key=lambda r: -score(r))
     curve, wrong = [], 0
     for i, row in enumerate(ordered, 1):
         wrong += int(not row['correct'])
-        if i == len(ordered) or ordered[i]['confidence'] != row['confidence']:
-            curve.append({'threshold': row['confidence'], 'coverage': i / len(ordered), 'risk': wrong / i})
+        if i == len(ordered) or score(ordered[i]) != score(row):
+            curve.append({'threshold': score(row), 'coverage': i / len(ordered), 'risk': wrong / i})
     return {'confusion_matrix': matrix.tolist(), 'per_class': class_rows,
             'reliability_bins': reliability, 'risk_coverage_diagnostic': curve}
 
@@ -121,7 +122,7 @@ def write_html(path, report):
     m = report['metrics']
     summary = [{'metric': k, 'value': v} for k, v in m.items() if not isinstance(v, dict)]
     text = '<!doctype html><meta charset="utf-8"><title>NutriVision evaluation</title><style>body{font:16px system-ui;max-width:1100px;margin:40px auto;padding:20px;color:#18232b}table{border-collapse:collapse;width:100%;margin:24px 0}td,th{border:1px solid #dbe1e6;padding:10px;text-align:left}th{background:#edf3f6}code{overflow-wrap:anywhere}</style>'
-    text += '<h1>NutriVision final application evaluation</h1><p>Model and policy are frozen. These results describe this sample; an inspected sample is not a new independent confirmation.</p>'
+    text += '<h1>NutriVision application evaluation</h1><p>Model and policy are frozen. These results describe this sample; an inspected sample is not a new independent confirmation.</p>'
     text += '<p>Policy <code>' + report['policy_sha256'] + '</code></p><h2>Metrics</h2>' + table(summary)
     text += '<h2>Class stratified bootstrap intervals</h2>' + table([{'metric': k, **v} for k, v in report['intervals'].items()])
     text += '<h2>Per class results</h2>' + table(report['diagnostics']['per_class'])
@@ -166,12 +167,17 @@ def evaluate(run, manifest, output, policy=None, split='test', data_root=None, r
                                 'is_id': row['known'], 'truth': row['class_name'] if row['known'] else '',
                                 'correct': row['known'] and prediction['predicted_class'] == row['class_name'],
                                 'confidence': prediction['confidence'], 'probs': p})
+            if prediction.get('acceptance_score') is not None:
+                metric_rows[-1]['acceptance_score'] = prediction['acceptance_score']
             export.append({'sample_id': row['sample_id'], 'source_class': row['class_name'], 'split': split,
                            'is_id': int(row['known']), 'image_sha256': image_hash,
                            'predicted_class': prediction['predicted_class'], 'decision': prediction['decision'],
                            'confidence': prediction['confidence'], 'threshold': frozen.threshold,
                            'model_sha256': frozen.model_sha256, 'policy_sha256': frozen.digest,
                            **dict(zip(['prob_' + c for c in frozen.classes], p))})
+            if prediction.get('acceptance_score') is not None:
+                export[-1].update(acceptance_score=prediction['acceptance_score'],acceptance_method=prediction['acceptance_method'],
+                                  probability_threshold=prediction['threshold'])
             if progress and (i % 25 == 0 or i == len(source)):
                 print(f'Evaluated {i}/{len(source)}', flush=True)
         if (run / 'deployment.json').is_file():
@@ -182,6 +188,8 @@ def evaluate(run, manifest, output, policy=None, split='test', data_root=None, r
             current_digest = resolve_policy(run, policy).digest
         if sha256(manifest) != manifest_hash or current_digest != frozen.digest:
             raise ValueError('Manifest/model/calibration/policy changed during evaluation.')
+        if hasattr(service, 'verify_artifacts'):
+            service.verify_artifacts()
         if any(sha256(row['absolute_path']) != row['sha256'] for row in source):
             raise ValueError('Image bytes changed during evaluation.')
         summary = metrics(metric_rows, list(frozen.classes), threshold=frozen.threshold)

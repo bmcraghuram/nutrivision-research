@@ -1,0 +1,11 @@
+{
+  "architecture": "dinov2_vits14",
+  "condition": "frozen",
+  "source_sha256": "5dbd8daacacebd006a3614c1af391fc9d3346494f58fd1c5d217d2cceaddcadc",
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "training_images": 100,
+  "validation_images": 100,
+  "ridge_lambda": 0.01,
+  "normalization": "unit features; training-only feature/one-hot centering",
+  "preprocessing": "EXIF RGB resize256 center224 ImageNet"
+}

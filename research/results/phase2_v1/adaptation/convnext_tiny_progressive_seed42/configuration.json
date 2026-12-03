@@ -1,0 +1,17 @@
+{
+  "architecture": "convnext_tiny",
+  "strategy": "progressive",
+  "seed": 42,
+  "epochs": 8,
+  "training_images": 100,
+  "validation_images": 100,
+  "initial_encoder_sha256": "389bbbb7e3976d9a42cd967364d88591cb084533eee19c1e6136eb53f39d8a36",
+  "initial_head_sha256": "75ed13327585f16f5c8e2a8b0cc851f922f64b58a9c2b67a89b3afe765cd1b12",
+  "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+  "head_lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "early_discriminative_lr": 3e-06,
+  "augmentation": false,
+  "main_five_bn_statistics": "fixed",
+  "selection_role": "known development select only"
+}

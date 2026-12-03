@@ -1,0 +1,17 @@
+{
+  "architecture": "swin_t",
+  "strategy": "discriminative",
+  "seed": 42,
+  "epochs": 8,
+  "training_images": 100,
+  "validation_images": 100,
+  "initial_encoder_sha256": "ea657746946efb6ce00c28cacb110298c8ac5aed409ceaa416cc3a453f35c7cc",
+  "initial_head_sha256": "43eba1a101892a8f4139173b13ff7a9e442535a60d28b593fc96350f99590e4f",
+  "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+  "head_lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "early_discriminative_lr": 3e-06,
+  "augmentation": false,
+  "main_five_bn_statistics": "fixed",
+  "selection_role": "known development select only"
+}

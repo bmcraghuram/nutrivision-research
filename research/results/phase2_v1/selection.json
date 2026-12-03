@@ -1,0 +1,70 @@
+{
+  "status": "development_candidate",
+  "architecture": "dinov2_vits14",
+  "seed": 42,
+  "architecture_ranking": [
+    "dinov2_vits14",
+    "convnext_tiny",
+    "swin_t",
+    "efficientnet_v2_s"
+  ],
+  "mean_selection_macro_f1": {
+    "swin_t": 0.9258303940510141,
+    "convnext_tiny": 0.9332849632309405,
+    "efficientnet_v2_s": 0.9099571361038992,
+    "dinov2_vits14": 0.966673850968732
+  },
+  "policy_candidates": [
+    {
+      "method": "confidence",
+      "known_coverage": 0.7891891891891892,
+      "accepted_known_error": 0.003424657534246575,
+      "unknown_acceptance": 0.12364154641011936,
+      "eligible": true
+    },
+    {
+      "method": "inverse_entropy",
+      "known_coverage": 0.7837837837837838,
+      "accepted_known_error": 0.0034483031971214,
+      "unknown_acceptance": 0.11847496882237663,
+      "eligible": true
+    },
+    {
+      "method": "energy",
+      "known_coverage": 0.8135135135135135,
+      "accepted_known_error": 0.00664456716512777,
+      "unknown_acceptance": 0.1113486549082487,
+      "eligible": true
+    },
+    {
+      "method": "embedding_distance",
+      "known_coverage": 0.7837837837837838,
+      "accepted_known_error": 0.014942528735632184,
+      "unknown_acceptance": 0.06253340459647247,
+      "eligible": true
+    },
+    {
+      "method": "mahalanobis",
+      "known_coverage": 0.7783783783783784,
+      "accepted_known_error": 0.015046296296296295,
+      "unknown_acceptance": 0.07589524318546231,
+      "eligible": true
+    },
+    {
+      "method": "nearest_neighbor",
+      "known_coverage": 0.772972972972973,
+      "accepted_known_error": 0.006993006993006993,
+      "unknown_acceptance": 0.06574024585783003,
+      "eligible": true
+    }
+  ],
+  "method": "embedding_distance",
+  "threshold": 0.5935642667626342,
+  "temperature": 0.5250806451285579,
+  "source_head_sha256": "87928008afbaf8f89203f9d57e443987ab680425c44c99373dd78fb050a5e412",
+  "source_encoder_sha256": "ac92acdd87d461f6f3f67ad6ba98d90112b21a5b85ee8dc93c73dbf658a8bf69",
+  "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+  "test_used": false,
+  "audit_used_for_selection": false,
+  "scope": "Frozen-feature development candidate only; not a final benchmark winner. Adaptation stress models are separate and not eligible without a rebuilt feature bank and full detector evaluation."
+}

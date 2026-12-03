@@ -1,0 +1,11 @@
+{
+  "architecture": "efficientnet_v2_s",
+  "condition": "fine_seed42",
+  "source_sha256": "74076108255dd5768a7a3789b21055bbe69fe966fb2782b6f504ed2255650c76",
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "training_images": 100,
+  "validation_images": 100,
+  "ridge_lambda": 0.01,
+  "normalization": "unit features; training-only feature/one-hot centering",
+  "preprocessing": "EXIF RGB resize256 center224 ImageNet"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.8488382005691528,
+    "selection_macro_f1": 0.8995530492898915,
+    "selection_nll": 0.36017597320706535,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 0.0003,
+      "late": 3e-05,
+      "early": 3e-05
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.1468533351574259,
+      "late": 2.0581896321142397,
+      "early": 10.217927315058027
+    },
+    "seconds": 109.35720179998316
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6245492792129517,
+    "selection_macro_f1": 0.9301960337564052,
+    "selection_nll": 0.36640803880385797,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 0.000288581929876693,
+      "late": 2.8858192987669303e-05,
+      "early": 2.8858192987669303e-05
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.07904104431454594,
+      "late": 1.1223043696969865,
+      "early": 5.618588993537345
+    },
+    "seconds": 91.9742988999933
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.5676433277130127,
+    "selection_macro_f1": 0.9204982152350574,
+    "selection_nll": 0.36868163451793584,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 0.0002560660171779821,
+      "late": 2.5606601717798212e-05,
+      "early": 2.5606601717798212e-05
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.03993950144998814,
+      "late": 0.6894968010227787,
+      "early": 3.9213981499102393
+    },
+    "seconds": 89.12057649999042
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.5477576136589051,
+    "selection_macro_f1": 0.9105415052783474,
+    "selection_nll": 0.37602752479509166,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 0.00020740251485476348,
+      "late": 2.074025148547635e-05,
+      "early": 2.074025148547635e-05
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.019398883721836215,
+      "late": 0.3055936981838591,
+      "early": 1.266813177424187
+    },
+    "seconds": 90.83675109999604
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.535636420249939,
+    "selection_macro_f1": 0.9087925249844753,
+    "selection_nll": 0.38382804546955335,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 0.00015,
+      "late": 1.5e-05,
+      "early": 1.5e-05
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.01716682877738951,
+      "late": 0.2667851306138641,
+      "early": 0.9447036449789088
+    },
+    "seconds": 90.96197579998989
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.530731737613678,
+    "selection_macro_f1": 0.9087925249844753,
+    "selection_nll": 0.389271491468184,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 9.259748514523653e-05,
+      "late": 9.259748514523654e-06,
+      "early": 9.259748514523654e-06
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.015293876360979022,
+      "late": 0.21467028046894632,
+      "early": 0.8447484094054514
+    },
+    "seconds": 91.82032140000956
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.5280888271331787,
+    "selection_macro_f1": 0.9087925249844753,
+    "selection_nll": 0.39160849208814186,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 4.3933982822017876e-05,
+      "late": 4.3933982822017874e-06,
+      "early": 4.3933982822017874e-06
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.014843073579707128,
+      "late": 0.1902564130705141,
+      "early": 0.7799425018489803
+    },
+    "seconds": 90.13457460000063
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.5271528291702271,
+    "selection_macro_f1": 0.9087925249844753,
+    "selection_nll": 0.3922259986142644,
+    "trainable_parameters": 27827818,
+    "learning_rates": {
+      "head": 1.1418070123306989e-05,
+      "late": 1.1418070123306989e-06,
+      "early": 1.1418070123306989e-06
+    },
+    "first_batch_gradient_norms": {
+      "head": 0.016695455233715066,
+      "late": 0.19911326413821345,
+      "early": 0.9271774178529422
+    },
+    "seconds": 95.88364590000128
+  }
+]

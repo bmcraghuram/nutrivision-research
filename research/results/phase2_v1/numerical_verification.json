@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "primary_conditions": 144,
+  "secondary_conditions": 144,
+  "models_or_images_loaded": false,
+  "selection_changed": false,
+  "scope": "Recomputed classification/calibration/rejection metrics from saved real logits and scores, including negative interventions. Geometry score extraction itself needs private feature banks."
+}

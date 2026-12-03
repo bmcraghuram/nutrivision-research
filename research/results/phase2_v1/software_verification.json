@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "application_research_tests": 33,
+  "legacy_benchmark_tests": 5,
+  "fixtures_are_performance_evidence": false,
+  "neural_optimization_runs": 69,
+  "closed_form_readout_fits": 8,
+  "archived_checkpoint_conditions": 30,
+  "scope": "Actual experiments and software fixtures remain separate. No final-test inference or external compute provisioning."
+}

@@ -1,0 +1,16 @@
+{
+  "architecture": "dinov2_vits14",
+  "condition": "fine_seed43",
+  "source_sha256": "bca45727f13ffc870958e02224326c503ce2ae08d0588c505dfb4d6b9143df02",
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "training_images": 100,
+  "validation_images": 100,
+  "ridge_lambda": 0.01,
+  "normalization": "unit features; training-only feature/one-hot centering",
+  "preprocessing": "EXIF RGB resize256 center224 ImageNet",
+  "macro_f1": 0.7674025974025975,
+  "accuracy": 0.78,
+  "raw_cache_sha256": "592efcc5d7d9eb77514992035c5cd309cec87e41dd9f51bf10fda3569e6de9fe",
+  "evidence_sha256": "26ca9540164a6bd0ecb41342252f840452afcdc6441c5a392396c67c91c1ab53",
+  "scope": "Fixed post hoc ridge readout on 100 original training/100 inspected validation images. Not a new benchmark, probability model, or candidate for primary selection."
+}

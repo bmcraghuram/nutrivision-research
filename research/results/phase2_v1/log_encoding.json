@@ -1,0 +1,50 @@
+{
+  "scope": "PowerShell UTF-16 logs normalized to UTF-8/LF for repository review; original logs retained locally unchanged. Content is preserved.",
+  "files": {
+    "benchmark_tests.log": {
+      "original_sha256": "a3d1d25e3ef4cffe788aa6e207ce23a981187d57fc5b246a169b26f66bdfe685",
+      "published_sha256": "b290acbde7dce090edd1b6a777c3fbfa03f5760756e0bf1cfd09c5dc084572a1",
+      "original_bytes": 4062
+    },
+    "software_tests.log": {
+      "original_sha256": "25e7b7fd1d3ec504bfc80e735b3d430228c08ac0bc17a37acd5a8b437f4777f7",
+      "published_sha256": "851a613680195cc40b6779a6597a36914b63417ca2e6c657ec12a30b5c75b4c7",
+      "original_bytes": 11052
+    },
+    "verification/cached_heads_recovery.log": {
+      "original_sha256": "c3a2737eafd2e461534b094210b30f1cc6aa3d47dcc13f59e438491376f5222d",
+      "published_sha256": "8b64e53f585c984945fd6c3ba672724be45ec104f627858b7da3ff4abeea80af",
+      "original_bytes": 1824
+    },
+    "verification/finalization.log": {
+      "original_sha256": "180d466966ce06f11fbc4f3ab815f79ca62e3d3322d0f74870473802aa4346c9",
+      "published_sha256": "cf20098d1d5b0d149f5a2152cb4f4ed8ea53183f61085d50f529ea806bbff206",
+      "original_bytes": 5764
+    },
+    "verification/finalization_resume.log": {
+      "original_sha256": "f5de28c134d6f14210c93c88b2266c6a1ede9752af2d717d43f94c2fb58f541e",
+      "published_sha256": "8e0b5c7e556a427c7ef2fb13e65150190183696d3aaabdb9360cac22415b9ec9",
+      "original_bytes": 4422
+    },
+    "verification/interim_numerical_analysis.log": {
+      "original_sha256": "fe4d6685efedf9c27c96021f279036fac727f91d7b03bec96bdde3b6c14227be",
+      "published_sha256": "d47e0514b94c1a0556e0aa004d9b5a0d2ef7d984be6f302b677ebddd44f0dd93",
+      "original_bytes": 2338
+    },
+    "verification/interim_numerical_analysis_after_fix.log": {
+      "original_sha256": "6c41a8e5c3e30927dbcdbe6500d31670a4d50c247383e846803ebbc6f6a366fb",
+      "published_sha256": "dc03a24be566742fd5146da1802dd2c860f290f1efc1f344d4c653a582432d86",
+      "original_bytes": 142
+    },
+    "verification/package_build.log": {
+      "original_sha256": "d7df2cb4c810f71223f6fc9888b742de6f1b72e91de8e47f120f08d09be185c9",
+      "published_sha256": "7c1499aa96b4ff5b6def9c1307265b4519cc08a95c3e895b2f1915bf0cb34c65",
+      "original_bytes": 1454
+    },
+    "verification/standalone_reanalysis.log": {
+      "original_sha256": "af1b3e3c18cb67eaf160f289d65159e7ae24fc6f7e041c96738b87c3bfb0b676",
+      "published_sha256": "42504714eb9ec3645480e761b91503371b8a97c4069e3cfa587f44579ba0ad59",
+      "original_bytes": 614
+    }
+  }
+}

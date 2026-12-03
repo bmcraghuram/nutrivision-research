@@ -1,0 +1,17 @@
+{
+  "architecture": "efficientnet_v2_s",
+  "strategy": "partial",
+  "seed": 42,
+  "epochs": 8,
+  "training_images": 100,
+  "validation_images": 100,
+  "initial_encoder_sha256": "64920a5c89e74b6cb8b8dcc61f0f030bdf3e17eddcb228a7aaec1037a30216d1",
+  "initial_head_sha256": "6c2c348bdfd3d8fa21108b13746e321c63487f86780afa43d8ef3debfe216458",
+  "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+  "head_lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "early_discriminative_lr": 3e-06,
+  "augmentation": false,
+  "main_five_bn_statistics": "fixed",
+  "selection_role": "known development select only"
+}

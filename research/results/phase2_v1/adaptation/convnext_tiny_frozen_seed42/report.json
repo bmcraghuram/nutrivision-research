@@ -1,0 +1,193 @@
+{
+  "architecture": "convnext_tiny",
+  "strategy": "frozen",
+  "seed": 42,
+  "epochs": 8,
+  "training_images": 100,
+  "validation_images": 100,
+  "initial_encoder_sha256": "389bbbb7e3976d9a42cd967364d88591cb084533eee19c1e6136eb53f39d8a36",
+  "initial_head_sha256": "75ed13327585f16f5c8e2a8b0cc851f922f64b58a9c2b67a89b3afe765cd1b12",
+  "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+  "head_lr": 0.0003,
+  "backbone_lr": 3e-05,
+  "early_discriminative_lr": 3e-06,
+  "augmentation": false,
+  "main_five_bn_statistics": "fixed",
+  "selection_role": "known development select only",
+  "initial": {
+    "n_known": 100,
+    "n_unknown": 0,
+    "accuracy": 0.93,
+    "macro_f1": 0.9293050808840283,
+    "nll": 0.38259783503061506,
+    "brier": 0.15467139253902457,
+    "ece": 0.17049162433135764,
+    "known_coverage": 1.0,
+    "accepted_known_error": 0.07,
+    "unknown_acceptance": null,
+    "ood_auroc": null
+  },
+  "final": {
+    "n_known": 100,
+    "n_unknown": 0,
+    "accuracy": 0.92,
+    "macro_f1": 0.9202323991797675,
+    "nll": 0.3833538909901028,
+    "brier": 0.15508730870929766,
+    "ece": 0.17927145173860726,
+    "known_coverage": 1.0,
+    "accepted_known_error": 0.08,
+    "unknown_acceptance": null,
+    "ood_auroc": null
+  },
+  "selected_macro_f1": 0.9293050808840283,
+  "selected_model_sha256": "4a24204904bf57728284ab0e10f1e905ffb7517257efe04dd3a4a6091585b8f0",
+  "last_state_sha256": "b7df6fdc86920381519d6ba3c15524f88df7a12d09d1ba457e580a54df2243bc",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8335757994651795,
+      "selection_macro_f1": 0.9293050808840283,
+      "selection_nll": 0.3827086976188976,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 0.0003,
+        "late": 3e-05,
+        "early": 3e-05
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.14685333832835343,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.057534299994586036
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8305032634735108,
+      "selection_macro_f1": 0.9293050808840283,
+      "selection_nll": 0.38295896428314224,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 0.000288581929876693,
+        "late": 2.8858192987669303e-05,
+        "early": 2.8858192987669303e-05
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.1360993728724325,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.05741060001309961
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8279044580459595,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.38308115644845586,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 0.0002560660171779821,
+        "late": 2.5606601717798212e-05,
+        "early": 2.5606601717798212e-05
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.14984864568519157,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.05840330000501126
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.825881941318512,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.3831969680088566,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 0.00020740251485476348,
+        "late": 2.074025148547635e-05,
+        "early": 2.074025148547635e-05
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.1718352201333652,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.053215499996440485
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8242179942131043,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.3832634375277893,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 0.00015,
+        "late": 1.5e-05,
+        "early": 1.5e-05
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.09896354180566157,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.04720349999843165
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8232212448120118,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.3833177819209095,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 9.259748514523653e-05,
+        "late": 9.259748514523654e-06,
+        "early": 9.259748514523654e-06
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.23485266171752656,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.059768799983430654
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.822526888847351,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.3833453178176586,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 4.3933982822017876e-05,
+        "late": 4.3933982822017874e-06,
+        "early": 4.3933982822017874e-06
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.17424362597324783,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.05643580001196824
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8222611951828003,
+      "selection_macro_f1": 0.9202323991797675,
+      "selection_nll": 0.3833538909901028,
+      "trainable_parameters": 7690,
+      "learning_rates": {
+        "head": 1.1418070123306989e-05,
+        "late": 1.1418070123306989e-06,
+        "early": 1.1418070123306989e-06
+      },
+      "first_batch_gradient_norms": {
+        "head": 0.17904577259919788,
+        "late": 0.0,
+        "early": 0.0
+      },
+      "seconds": 0.05359110000426881
+    }
+  ],
+  "scope": "One-seed, 100-image adaptation stress study initialized from a head trained on 5,993 images; not large-data backbone convergence or final architecture selection. Frozen encoder statistics/stochastic modules held in eval for the main five strategies."
+}

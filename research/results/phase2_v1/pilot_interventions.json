@@ -1,0 +1,125 @@
+{
+  "scope": "Post hoc pilot validation; fixed tensor interventions, paired image intervals, shared three head seeds; no causal population claim.",
+  "results": [
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "fine_backbone_old_head",
+      "macro_f1_mean": 0.4263592292162984,
+      "head_seed_sd": 0.01900937665308845,
+      "nll_mean": 2.0360206390592954,
+      "difference_vs_head": {
+        "estimate": -0.16752315247224842,
+        "lower_95": -0.22605608495507773,
+        "upper_95": -0.11656303407729872
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "full_final",
+      "macro_f1_mean": 0.43151333437040346,
+      "head_seed_sd": 0.02185887142043542,
+      "nll_mean": 2.0324809421104253,
+      "difference_vs_head": {
+        "estimate": -0.16236904731814333,
+        "lower_95": -0.2215333272588821,
+        "upper_95": -0.10928576760198262
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "full_recalibrate_bn_training_only",
+      "macro_f1_mean": 0.2609717493287287,
+      "head_seed_sd": 0.027161442747126795,
+      "nll_mean": 104.11909987196232,
+      "difference_vs_head": {
+        "estimate": -0.3329106323598181,
+        "lower_95": -0.40207842240166963,
+        "upper_95": -0.27586360424514195
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "full_restore_bn_statistics",
+      "macro_f1_mean": 0.6099819681483826,
+      "head_seed_sd": 0.09686324853602138,
+      "nll_mean": 1.8491699729657485,
+      "difference_vs_head": {
+        "estimate": 0.01609958645983578,
+        "lower_95": -0.006342347471155446,
+        "upper_95": 0.041078116291921
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "head_stage",
+      "macro_f1_mean": 0.5938823816885468,
+      "head_seed_sd": 0.08133246099499535,
+      "nll_mean": 1.8677389417574795,
+      "difference_vs_head": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "intervention": "old_backbone_fine_head",
+      "macro_f1_mean": 0.5926973539016882,
+      "head_seed_sd": 0.08321228461063586,
+      "nll_mean": 1.8646853220595059,
+      "difference_vs_head": {
+        "estimate": -0.0011850277868585835,
+        "lower_95": -0.009908163084478958,
+        "upper_95": 0.007158690180361932
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "intervention": "fine_backbone_old_head",
+      "macro_f1_mean": 0.40494214998534384,
+      "head_seed_sd": 0.13061164214202906,
+      "nll_mean": 1.6569974815561073,
+      "difference_vs_head": {
+        "estimate": -0.2951814418216284,
+        "lower_95": -0.3522823907657946,
+        "upper_95": -0.24256395137067818
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "intervention": "full_final",
+      "macro_f1_mean": 0.4059886096674359,
+      "head_seed_sd": 0.1313927394793284,
+      "nll_mean": 1.6568816598549378,
+      "difference_vs_head": {
+        "estimate": -0.29413498213953637,
+        "lower_95": -0.35149683977641166,
+        "upper_95": -0.24081862268232282
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "intervention": "head_stage",
+      "macro_f1_mean": 0.7001235918069723,
+      "head_seed_sd": 0.05271422278379139,
+      "nll_mean": 1.0220881774196995,
+      "difference_vs_head": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "intervention": "old_backbone_fine_head",
+      "macro_f1_mean": 0.7001235918069723,
+      "head_seed_sd": 0.05271422278379139,
+      "nll_mean": 1.009372892446392,
+      "difference_vs_head": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    }
+  ]
+}

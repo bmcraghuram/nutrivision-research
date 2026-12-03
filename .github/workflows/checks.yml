@@ -2,6 +2,8 @@ name: Software checks
 on: [push, pull_request]
 jobs:
   cpu:
+    # Private hosted minutes can be billed. This project has no paid-compute approval.
+    if: ${{ github.event.repository.private == false && github.event.repository.visibility == 'public' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,3 +16,4 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: python -m unittest discover -s research/fresh_benchmark -p 'test_*.py' -v
       - run: node --check nutrivision/web/app.js
+      - run: python -m research.phase2.reanalyze

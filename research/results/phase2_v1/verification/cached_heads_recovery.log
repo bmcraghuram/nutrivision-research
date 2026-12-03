@@ -1,0 +1,19 @@
+Waiting for cache swin_t
+Waiting for cache convnext_tiny
+Waiting for cache efficientnet_v2_s
+Waiting for cache dinov2_vits14
+dinov2_vits14 42 head epoch 20 selection F1 0.9568
+dinov2_vits14 42 head epoch 40 selection F1 0.9623
+dinov2_vits14 42 head epoch 60 selection F1 0.9649
+dinov2_vits14 42 head epoch 80 selection F1 0.9649
+dinov2_vits14 42 head epoch 100 selection F1 0.9649
+dinov2_vits14 43 head epoch 20 selection F1 0.9542
+dinov2_vits14 43 head epoch 40 selection F1 0.9623
+dinov2_vits14 43 head epoch 60 selection F1 0.9649
+dinov2_vits14 43 head epoch 80 selection F1 0.9649
+dinov2_vits14 43 head epoch 100 selection F1 0.9649
+dinov2_vits14 44 head epoch 20 selection F1 0.9568
+dinov2_vits14 44 head epoch 40 selection F1 0.965
+dinov2_vits14 44 head epoch 60 selection F1 0.9649
+dinov2_vits14 44 head epoch 80 selection F1 0.9649
+dinov2_vits14 44 head epoch 100 selection F1 0.9649

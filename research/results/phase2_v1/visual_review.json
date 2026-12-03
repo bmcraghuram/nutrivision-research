@@ -1,0 +1,16 @@
+{
+  "reviewer": "Codex AI-assisted visual inspection; not independent food-expert adjudication",
+  "source_case_registry": "visual_cases.json",
+  "scope": "All three selected-head accepted known errors, plus the highest-scoring accepted unfamiliar photo in each of five source categories. Purposive development cases, not prevalence estimates.",
+  "limits": "Full-photo contact sheet, not exact model crops. Ingredients/recipes cannot always be established visually. No corrected labels, causal attention claim, policy adjustment or final-test inference.",
+  "observations": [
+    {"sample_id": "caesar_salad/3492581.jpg", "tags": ["multiple_foods", "competing_primary_subject"], "observation": "Salad shares the plate with a sizeable sandwich-like item. The model predicts hamburger; the precise sandwich type is not established by this review."},
+    {"sample_id": "hamburger/1545728.jpg", "tags": ["multiple_foods", "dominant_topping"], "observation": "A yellow-topped burger/open-sandwich-like item appears with chips and salad garnish. The model predicts omelette. The yellow topping and dish identity are not independently adjudicated."},
+    {"sample_id": "pizza/220910.jpg", "tags": ["recipe_appearance_ambiguity"], "observation": "Two rectangular slices have orange/yellow toppings. The model predicts omelette; recipe identity cannot be certified from the photo alone."},
+    {"sample_id": "beignets/840684.jpg", "tags": ["dessert_appearance_similarity", "topping_ambiguity"], "observation": "A browned dessert is served with a white scoop/topping. The model predicts apple pie; the review does not determine the recipe or topping."},
+    {"sample_id": "caprese_salad/1621053.jpg", "tags": ["coarse_salad_similarity"], "observation": "Leafy greens and cucumber/tomato-like components dominate the plate. The model predicts caesar salad; fine recipe distinctions are not established visually."},
+    {"sample_id": "churros/1367920.jpg", "tags": ["shared_shape_texture"], "observation": "Golden elongated fried pieces appear with dipping sauces. The model predicts french fries, consistent with a shared visible shape/texture; no causal attention mechanism is established."},
+    {"sample_id": "dumplings/3906101.jpg", "tags": ["uncertain_primary_subject", "leafy_appearance_similarity"], "observation": "Leafy wraps/greens and pale noodle-like material are visible. Dumplings are not readily identifiable at this viewing scale. The model predicts caesar salad. The published label is retained without adjudication."},
+    {"sample_id": "falafel/424280.jpg", "tags": ["multiple_foods", "known_side_food_visible"], "observation": "Fries visibly share the plate with patty-like food and flatbread. The model predicts french fries. This illustrates source-category OOD coexisting with a visible known food, not an estimate of how often this occurs."}
+  ]
+}

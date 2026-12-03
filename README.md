@@ -2,7 +2,22 @@
 
 **Research software and experimental case study** — food recognition, selective prediction, calibration, and unfamiliar-class rejection. Unpublished; not a clinical nutrition tool.
 
-## Current architecture study
+## Executed larger-data CPU development study
+
+The second study completed 69 fresh neural optimization runs: 12 independent 100-epoch frozen-encoder heads on 5,993 training images, 36 matched 100-epoch heads on nested 100/500/1,500-image subsets, and 21 bounded eight-epoch adaptation comparisons. Eight additional ridge-readout fits and 30 archived-checkpoint reference/intervention conditions investigate fine-tuning degradation. Swin-Tiny and ConvNeXt-Tiny received execution priority; all four pretrained systems remained eligible under the fixed selection rule.
+
+Validation selected **DINOv2 ViT-S/14, seed 42, with class-prototype cosine rejection**. On the inspected development-audit subset (380 known/1,872 unfamiliar images), the selected head achieves macro-F1 **0.9553**, known coverage **79.21%**, and unfamiliar acceptance **7.26%**; three of 301 accepted known predictions are wrong. The report includes conditional paired-image intervals, calibration, all six rejection scores, negative results and systematic failure analysis. No new official-test inference was performed.
+
+These are ten-known-class pretrained-system development results. The adaptation comparisons use 100 images and one seed, so they do not establish a final multi-seed full-fine-tuning benchmark. The official test split has historical exposure; newly untouched external confirmation remains necessary. Pretraining overlap, noisy source labels and capture dependence remain limitations.
+
+- [Executed research report](docs/Phase2_Research_Report.md), [fixed protocol](docs/Phase2_Protocol.md), and [visual failure review](docs/Phase2_Visual_Failure_Review.md)
+- [Versioned numerical evidence, logs, figures and portable candidate](research/results/phase2_v1)
+- [Reconstruction, reanalysis and recovery instructions](REPRODUCIBILITY.md) and [implementation guide](research/phase2/README.md)
+- [AI-assisted contributions and provenance](CONTRIBUTIONS.md)
+
+The portable candidate combines the shipped learned head/geometry with a separately downloaded official encoder. Inference reconstruction needs neither Food-101 images nor optimization. Large training/recovery weights stay local with a hash registry and require separate backup. The repository remains private; reviewers need access.
+
+## Original CPU pilot study
 
 The official Food-101 archive has been acquired and checksum verified. The new PyTorch study covers EfficientNetV2-S, ConvNeXt-Tiny, Swin-Tiny and DINOv2, with separate fresh optimization per seed, resumable epoch checkpoints, duplicate screening, calibration and selective/OOD diagnostics. Eighteen real CPU pilot runs are complete: four architectures across three seeds, plus two matched three-seed EfficientNet ablations. The full-budget comparison, final test evaluation and final model selection/deployment remain incomplete.
 
@@ -12,11 +27,11 @@ The official Food-101 archive has been acquired and checksum verified. The new P
 - [Fresh benchmark implementation](research/fresh_benchmark/README.md)
 - [Executed software checks](research/results/verification/software_checks.json)
 
-The FastAPI application supports exported PyTorch benchmark models as well as historical TensorFlow artifacts. Final-winner export rejects development pilots. Datasets and large checkpoints stay in local ignored directories. Compact per-image prediction arrays, numerical results, figures and artifact hashes are versioned for independent metric reanalysis. Historical results below remain separate from newly trained models.
+The FastAPI application supports the verified frozen-feature development candidate, exported PyTorch benchmark models and historical TensorFlow artifacts. The final-winner exporter continues to reject pilots; a separate schema explicitly labels the development candidate. Datasets and large checkpoints stay in local ignored directories. Compact per-image prediction arrays, numerical results, figures and artifact hashes are versioned for independent metric reanalysis. Historical results below remain separate from newly trained models.
 
 ## Research question and contribution
 
-When should a food-image classifier abstain, and does simple view averaging improve the reliability of accepted predictions? Starting from an ImageNet-based Streamlit prototype, this project integrates food-specific EfficientNetV2B0 inference, calibration, frozen policies, reproducible evaluation and a browser-facing FastAPI application. Research contributions are comparative evaluation, failure-driven hypothesis generation and artifact traceability, not a new neural architecture or a proven novel detector.
+When should a food classifier abstain, and when does adapting a pretrained backbone help or hurt? The current work compares frozen representations, adaptation policies, calibration and unfamiliar-category rejection. The historical view-averaging study and its inconclusive result remain preserved below. Contributions are empirical comparison, failure-driven hypothesis investigation and traceable research engineering. No new architecture, proven novel detector or clinical nutrition capability is claimed.
 
 ## Historical evidence at a glance
 
@@ -44,13 +59,19 @@ No rule dominates all metrics. The new analysis does not justify changing the de
 
 ## Run the application and audit
 
-Use Python 3.12 for model compatibility; see [Version 3 runbook](docs/FINAL_PROJECT.md). The separately packaged research release includes the older historical seed-42 checkpoint; it is **not** one of the later three experimental checkpoints.
+Use Python 3.12 and the benchmark/dev dependencies for the new candidate. Reconstruct the verified frozen classifier from versioned learned tensors and free official encoder downloads:
 
-```bash
-python -m pip install -e '.[ml,dev]'
-nutrivision doctor
-nutrivision serve
+```powershell
+python -m pip install -e '.[benchmark,dev]'
+New-Item -ItemType Directory -Force data/pretrained | Out-Null
+$env:TORCH_HOME = (Resolve-Path data/pretrained).Path
+python -m research.phase2.reconstruct --output runs/published_candidate
+$env:NUTRIVISION_RUN = 'runs/published_candidate'
+python -m nutrivision.cli doctor
+python -m nutrivision.cli serve
 ```
+
+The locally retained author run can instead use `NUTRIVISION_RUN=runs/phase2_v1/deployment`. The API and browser expose the actual acceptance score/cutoff and development stage. Historical TensorFlow deployment still uses the `ml` extra and the [Version 3 runbook](docs/FINAL_PROJECT.md); its separately packaged seed-42 checkpoint is distinct from later experimental checkpoints.
 
 Open http://127.0.0.1:8000. For research-only analysis of saved arrays (no TensorFlow needed), obtain the separately packaged evidence first and copy it into research/evidence/:
 

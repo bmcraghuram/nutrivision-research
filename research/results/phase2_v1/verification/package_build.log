@@ -1,0 +1,9 @@
+Processing .\.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nutrivision-research
+  Building wheel for nutrivision-research (pyproject.toml): started
+  Building wheel for nutrivision-research (pyproject.toml): finished with status 'done'
+  Created wheel for nutrivision-research: filename=nutrivision_research-3.0.0-py3-none-any.whl size=140057 sha256=f0b37aa398a0d838bf0b6754d35cd4a53723e4c85b28b6242bbcbfa83b0239d8
+  Stored in directory: C:\Users\RR\AppData\Local\Temp\pip-ephem-wheel-cache-chncdspk\wheels\4c\26\a1\13079b5bf5f157ab81f119851eefab001c488e4ddf6f8c9a06
+Successfully built nutrivision-research

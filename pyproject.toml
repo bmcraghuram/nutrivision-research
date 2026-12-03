@@ -23,7 +23,7 @@ barcode = ["pyzbar>=0.1.9,<1"]
 nutrivision = "nutrivision.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["nutrivision*", "research.fresh_benchmark*"]
+include = ["nutrivision*", "research.fresh_benchmark*", "research.phase2*"]
 
 [tool.setuptools.package-data]
 nutrivision = ["web/*.html", "web/*.css", "web/*.js"]

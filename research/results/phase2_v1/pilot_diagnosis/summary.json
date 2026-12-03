@@ -1,0 +1,494 @@
+[
+  {
+    "architecture": "efficientnet_v2_s",
+    "seed": 42,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.63,
+        "macro_f1": 0.6218531457101252,
+        "nll": 1.8856519273724015,
+        "brier": 0.7927830751238932,
+        "ece": 0.45883236569705144,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.37,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.43,
+        "macro_f1": 0.4125777229306641,
+        "nll": 2.063243795460627,
+        "brier": 0.8407941295391468,
+        "ece": 0.2848556637146611,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.57,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.43,
+        "macro_f1": 0.4132385416441144,
+        "nll": 2.0667979918736017,
+        "brier": 0.8417024560017787,
+        "ece": 0.2801851964765173,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.57,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.62,
+        "macro_f1": 0.6098203463203463,
+        "nll": 1.882427489105211,
+        "brier": 0.7918197778636569,
+        "ece": 0.44825388451252124,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.38,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_restore_bn_statistics": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.63,
+        "macro_f1": 0.6163284728587596,
+        "nll": 1.8646086661590149,
+        "brier": 0.7861421615133898,
+        "ece": 0.45435623217669485,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.37,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_recalibrate_bn_training_only": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.26,
+        "macro_f1": 0.2399753550543024,
+        "nll": 289.3733610605929,
+        "brier": 0.8911573941507582,
+        "ece": 0.13765694060128061,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.74,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.5639941383765478,
+    "source_head_sha256": "d3b0cddc1b0b45fe8e0b8ee4e9d996b0276d73dba348114b3f972891fb5745d0",
+    "source_final_sha256": "74076108255dd5768a7a3789b21055bbe69fe966fb2782b6f504ed2255650c76",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "e672d1dff220a8f23f9331b44ca9aba1d56b8188a5df008e50c56d37e21cf9c2",
+      "full_final.pt": "db95411ebc8bb2f765d6911508bc869255b4c5e99562127764453c038187d3a9",
+      "full_recalibrate_bn_training_only.pt": "e85288b18f8ea29c30b310c6d862177e383504c008b26cff7839fa09b5b3a394",
+      "full_restore_bn_statistics.pt": "32e8cc809dd9dad30b3c681f94fe3cfa97a31379c370526ffd049f6ca35dd007",
+      "head_stage.pt": "4b500dcdd5527983a342415a7f9a1a123b4cb41f0e6d44cac4dde87280f3b1f6",
+      "old_backbone_fine_head.pt": "0d9ef0bd6d9e5c83c65472b251bbf71203866140ba7b33e2d099aea64d72a5df"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  },
+  {
+    "architecture": "efficientnet_v2_s",
+    "seed": 43,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.59,
+        "macro_f1": 0.502255538579068,
+        "nll": 1.8449618582335532,
+        "brier": 0.7767417185975255,
+        "ece": 0.4028846296973957,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.41,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.48,
+        "macro_f1": 0.4554342444048326,
+        "nll": 2.0190257905966726,
+        "brier": 0.830483738400269,
+        "ece": 0.3255453964111187,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.52,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.47,
+        "macro_f1": 0.44815906344544115,
+        "nll": 2.022448269842246,
+        "brier": 0.83151221298431,
+        "ece": 0.31605632531609057,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.53,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.59,
+        "macro_f1": 0.502255538579068,
+        "nll": 1.8421663501838796,
+        "brier": 0.7758614567846667,
+        "ece": 0.4024546950898784,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.41,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_restore_bn_statistics": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.6,
+        "macro_f1": 0.5101015272009187,
+        "nll": 1.8290915527943457,
+        "brier": 0.7711502323590922,
+        "ece": 0.40782214497764485,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.4,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_recalibrate_bn_training_only": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.31,
+        "macro_f1": 0.2916468526388435,
+        "nll": 19.274209918339988,
+        "brier": 0.8876931829767244,
+        "ece": 0.19098947685069306,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.69,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.5660904922872296,
+    "source_head_sha256": "40dc5ea770e5e70a1edf0bab36ec01abe2d09b4a2ccdd09ec74857181d58cb8e",
+    "source_final_sha256": "bb7dc58c009cfe3c8bd38098d52dc1c7a3a78203f56675102c88c9cca7b6ad20",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "7757bc20b83235afe0f6289668897b407f0242a1b9338ea67f044c47bbf632ef",
+      "full_final.pt": "eec9087aeea65114ea9558571d01f18c18bfe106b97d70055055f4d6353a9f00",
+      "full_recalibrate_bn_training_only.pt": "bd2dac6a7133a46bb6abf0dc299300742b0f0be783b015e340afa99e2a66cba7",
+      "full_restore_bn_statistics.pt": "d8a819d32b2f38721d6740d992f2391216d33389d49cfa3fc10033942c9be198",
+      "head_stage.pt": "9a4e933acb70267c6b0f7ba1b825c522bfa2003166c4182d3183acebdce09c72",
+      "old_backbone_fine_head.pt": "eb55bf2de252bacb4530d6750fd474d4901557a23d6e646a8c122a2c502b416a"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  },
+  {
+    "architecture": "efficientnet_v2_s",
+    "seed": 44,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.66,
+        "macro_f1": 0.6575384607764471,
+        "nll": 1.8726030396664837,
+        "brier": 0.7903547794460739,
+        "ece": 0.4885624725902128,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.34,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.44,
+        "macro_f1": 0.42652803577571374,
+        "nll": 2.015173240273977,
+        "brier": 0.8294386255341147,
+        "ece": 0.2835354161706045,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.56,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.43,
+        "macro_f1": 0.4176800825593395,
+        "nll": 2.018815655462038,
+        "brier": 0.8304828309405866,
+        "ece": 0.2737551440771367,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.57,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.67,
+        "macro_f1": 0.6660161768056504,
+        "nll": 1.8694621268894265,
+        "brier": 0.7894486349741594,
+        "ece": 0.49816680869653374,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.33,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_restore_bn_statistics": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.71,
+        "macro_f1": 0.7035159043854695,
+        "nll": 1.8538096999438847,
+        "brier": 0.7843506771377982,
+        "ece": 0.534970945632354,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.29,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_recalibrate_bn_training_only": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.25,
+        "macro_f1": 0.2512930402930403,
+        "nll": 3.709728636954091,
+        "brier": 0.8840302514633277,
+        "ece": 0.13522222004630463,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.75,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.5489156670811633,
+    "source_head_sha256": "aa9a4e15dc16ce09c9c2cfd97fd856eec87587c9d61c9802bd3c6ef6bd438883",
+    "source_final_sha256": "70412ba62796583e842199e126216bb3f03b790fc360bb80ca2ea591194cbf8d",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "cb54ed5b651f8ff7396e78271a7c342b3f37588d72b26cf5d06b4e7ee64fc799",
+      "full_final.pt": "9556b7dfe6e8c5577e76a7a90d7fef4f00bcb3c9920400d72d30ae6274306ae9",
+      "full_recalibrate_bn_training_only.pt": "27b5d7b6b147320dd11592cbda28a4cdd73228b9f4d78338980438824e4f2e1a",
+      "full_restore_bn_statistics.pt": "7b0fadd9d89e0802a17cde08ffb4f9e651e125d527adf0ac6251c844c5df3cec",
+      "head_stage.pt": "e37104e0590292469ccc4833bee53838cb205bb99fdac153dd8f275832dc33d1",
+      "old_backbone_fine_head.pt": "9a837d303fb70aa418b1f5901c32e4fe29d0819b718894142effd21927ca0313"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  },
+  {
+    "architecture": "dinov2_vits14",
+    "seed": 42,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.71,
+        "macro_f1": 0.7051140738060242,
+        "nll": 1.0555259761552491,
+        "brier": 0.460778106882789,
+        "ece": 0.18139066022509417,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.29,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.33,
+        "macro_f1": 0.25452020202020204,
+        "nll": 1.9945738251465237,
+        "brier": 0.7846825851586031,
+        "ece": 0.1255408727519049,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.67,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.33,
+        "macro_f1": 0.2544919786096257,
+        "nll": 1.9994061948363555,
+        "brier": 0.7861864413687745,
+        "ece": 0.12586590929615424,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.67,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.71,
+        "macro_f1": 0.7051140738060242,
+        "nll": 1.0401017560607477,
+        "brier": 0.4537093723609844,
+        "ece": 0.1769314240282922,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.29,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.30413802329696504,
+    "source_head_sha256": "5dbd8daacacebd006a3614c1af391fc9d3346494f58fd1c5d217d2cceaddcadc",
+    "source_final_sha256": "77ea96da9dc1436b73d74e948baaf0f6a08b4d92f5555c9f225ef6c2ca0660d7",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "4fa7534b32eb17b38d9801f3f759cfd371033fcd2a77b87579d4c6dd85de46f6",
+      "full_final.pt": "73c5c7369da9550fa483de302a871323483e06626b94ed87b6b5aa07a710264f",
+      "head_stage.pt": "89200e0386471e6b749303f68910588457ad2094ba2a7c2adfe42bae36a21252",
+      "old_backbone_fine_head.pt": "0cc3b41e9521412f81fd9afbba6c8aaa1d8773fbd83abad5d12a0dd6ca4133c7"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  },
+  {
+    "architecture": "dinov2_vits14",
+    "seed": 43,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.69,
+        "macro_f1": 0.6450915960469736,
+        "nll": 1.1459235907204226,
+        "brier": 0.468674050908512,
+        "ece": 0.13638281660875862,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.31,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.48,
+        "macro_f1": 0.4741701251292044,
+        "nll": 1.561221046014895,
+        "brier": 0.663902336474772,
+        "ece": 0.11987270282406835,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.52,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.48,
+        "macro_f1": 0.4710589694935046,
+        "nll": 1.5529819142278942,
+        "brier": 0.6595200985100087,
+        "ece": 0.12558166583218833,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.52,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.69,
+        "macro_f1": 0.6450915960469736,
+        "nll": 1.1338249815497676,
+        "brier": 0.4635820177912992,
+        "ece": 0.12389028260087452,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.31,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.5382367604536796,
+    "source_head_sha256": "fe90245daa83296fb2765a7ef02fa4abe1343de86deba42ffa627ac1ac7e8309",
+    "source_final_sha256": "bca45727f13ffc870958e02224326c503ce2ae08d0588c505dfb4d6b9143df02",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "a9a8ef154742548ecdc16f142fcfbb9e3c5341cee6358f7b8dc5880b6f08d0ae",
+      "full_final.pt": "af6c97fea42418b3ad4b747be0a2d34a16e57904e417b75eb1671514bb4448f5",
+      "head_stage.pt": "313885571f63e4d7c2f8755c6348946efec57aa0e73d083f9079b243cb8f22a8",
+      "old_backbone_fine_head.pt": "31b9be2601d797839486156b7e5bdb7faaffbd1eb67ef4f240f6cc80cc5240e9"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  },
+  {
+    "architecture": "dinov2_vits14",
+    "seed": 44,
+    "results": {
+      "head_stage": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.76,
+        "macro_f1": 0.7501651055679189,
+        "nll": 0.8648149653834263,
+        "brier": 0.3586876408025382,
+        "ece": 0.15939266668278138,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.24,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "full_final": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.52,
+        "macro_f1": 0.48927550185290125,
+        "nll": 1.414850108403395,
+        "brier": 0.601268213390048,
+        "ece": 0.1629062048102274,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.48,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "fine_backbone_old_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.52,
+        "macro_f1": 0.48927550185290125,
+        "nll": 1.4186043356040716,
+        "brier": 0.6028900635160227,
+        "ece": 0.1794771896228691,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.48,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      },
+      "old_backbone_fine_head": {
+        "n_known": 100,
+        "n_unknown": 0,
+        "accuracy": 0.76,
+        "macro_f1": 0.7501651055679189,
+        "nll": 0.8541919397286609,
+        "brier": 0.35393475322492407,
+        "ece": 0.1561671721721797,
+        "known_coverage": 1.0,
+        "accepted_known_error": 0.24,
+        "unknown_acceptance": null,
+        "ood_auroc": null
+      }
+    },
+    "mean_feature_cosine": 0.4846302846191005,
+    "source_head_sha256": "b31bc4e648b3c9a253709b1ce632f39899ed5f36f51bf1643505f1293ae13e0f",
+    "source_final_sha256": "3d055c486288157893e67d6442a63275f7b4b66b78ca6fac4676db3d97efb8b5",
+    "interventions_sha256": {
+      "fine_backbone_old_head.pt": "bb616f90e1d42d54d20f0cf33e215110a313e6d3283b93d1409c39e072b1100b",
+      "full_final.pt": "5e21092b1ddd5a132e08c3c05ca8068d9fed28a808c9b81cbf5ad98e0096a825",
+      "head_stage.pt": "d0db941ebf52fc37b87f302fffdbf413d73e1c9e40a28b652aed251d7799603c",
+      "old_backbone_fine_head.pt": "ec259d44c681aa82161ec8749fbdbc440e5f57a763c27084b5f27f87529e3378"
+    },
+    "scope": "Post hoc interventions on the original 100-training/100-validation-image pilot; fixed learned tensors except named swaps and training-only BN statistics. Raw uncalibrated NLL. No causal population attribution or final test claim."
+  }
+]

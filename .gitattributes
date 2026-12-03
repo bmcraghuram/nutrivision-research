@@ -1,0 +1,6 @@
+# Preserve execution-artifact bytes so cross-platform checkouts retain their hashes.
+research/results/phase2_v1/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Execution logs preserve native formatter whitespace as evidence.
+research/results/phase2_v1/**/*.log -whitespace
+# Matplotlib SVG paths retain their generated formatter whitespace.
+research/results/phase2_v1/figures/*.svg -whitespace

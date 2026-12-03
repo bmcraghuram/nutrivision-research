@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "test_pixels_read": false,
+  "all_development_images_official_train": true,
+  "records": 11236,
+  "checks": [
+    {
+      "architecture": "swin_t",
+      "seed": 42,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 43,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "swin_t",
+      "seed": 44,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 42,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 43,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "convnext_tiny",
+      "seed": 44,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 42,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 43,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "seed": 44,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 42,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 43,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "seed": 44,
+      "official_encoder_equal": true,
+      "predictions_recomputed": true,
+      "training_only_geometry": true
+    }
+  ]
+}

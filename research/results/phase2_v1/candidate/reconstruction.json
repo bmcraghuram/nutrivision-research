@@ -1,0 +1,5 @@
+{
+  "source_deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+  "linear_head_sha256": "8b52700f9c30f9df758282121641833364c4b717ede12af51de3bc6d2ea939ba",
+  "scope": "Official frozen encoder downloaded separately; shipped learned linear weights and training-only geometry permit inference without Food-101 images or optimization. No final-test claim."
+}

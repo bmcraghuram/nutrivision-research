@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "wheel_path": "runs/phase2_v1/dist/nutrivision_research-3.0.0-py3-none-any.whl",
+  "wheel_sha256": "f0b37aa398a0d838bf0b6754d35cd4a53723e4c85b28b6242bbcbfa83b0239d8",
+  "wheel_bytes": 140057,
+  "source_files_identical": 62,
+  "dataset_or_dependencies_packaged": false,
+  "scope": "Local wheel retained outside Git; package source parity checked, not a bit-reproducible build claim."
+}

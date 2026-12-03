@@ -76,8 +76,15 @@ def load_predictions(path):
 
 
 def metrics(rows, labels, bins=10, threshold=0.8):
-    if not isinstance(bins, int) or bins <= 0 or not 0 <= threshold <= 1:
-        raise ValueError('bins must be positive and threshold must be in [0,1]')
+    score_flags = ['acceptance_score' in r for r in rows]
+    scored = bool(score_flags) and all(score_flags)
+    if any(score_flags) and not scored:
+        raise ValueError('Do not mix probability and arbitrary-score acceptance rows')
+    if not isinstance(bins, int) or bins <= 0 or not math.isfinite(threshold) or (not scored and not 0 <= threshold <= 1):
+        raise ValueError('Positive bins and a valid finite decision threshold required')
+    if scored and any(not math.isfinite(r['acceptance_score']) for r in rows):
+        raise ValueError('Decision scores must be finite')
+    score = lambda row: row['acceptance_score'] if scored else row['confidence']
     known = [row for row in rows if row['is_id']]
     unknown = [row for row in rows if not row['is_id']]
     output = {'n_id': len(known), 'n_ood': len(unknown),
@@ -88,6 +95,8 @@ def metrics(rows, labels, bins=10, threshold=0.8):
               'threshold_from_validation': threshold,
               'coverage_id': None, 'error_rate_accepted_id': None,
               'acceptance_rate_ood': None}
+    if scored:
+        output['id_ood_auroc_acceptance_score'] = auroc([score(r) for r in known], [score(r) for r in unknown])
     if known:
         n = len(known)
         output['accuracy_id'] = sum(r['correct'] for r in known) / n
@@ -106,12 +115,12 @@ def metrics(rows, labels, bins=10, threshold=0.8):
             subset = [r for r in known if r['truth'] == label]
             output['class_recall_id'][label] = (sum(r['correct'] for r in subset) / len(subset)
                                                if subset else None)
-        accepted = [r for r in known if r['confidence'] >= threshold]
+        accepted = [r for r in known if score(r) >= threshold]
         output['coverage_id'] = len(accepted) / n
         output['error_rate_accepted_id'] = (sum(not r['correct'] for r in accepted)
                                              / len(accepted) if accepted else None)
     if unknown:
-        output['acceptance_rate_ood'] = sum(r['confidence'] >= threshold for r in unknown) / len(unknown)
+        output['acceptance_rate_ood'] = sum(score(r) >= threshold for r in unknown) / len(unknown)
     return output
 
 

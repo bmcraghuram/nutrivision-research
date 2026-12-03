@@ -69,6 +69,12 @@ class TorchModelService:
 def model_service(run_dir,policy_path=None):
     if (Path(run_dir)/'deployment.json').is_file():
         if policy_path:raise ValueError('PyTorch deployment policy is fixed in deployment.json')
+        try:
+            version=json.loads((Path(run_dir)/'deployment.json').read_text()).get('schema_version')
+        except (ValueError,OSError):version=None
+        if version==2:
+            from .feature_inference import FeatureModelService
+            return FeatureModelService(run_dir)
         return TorchModelService(run_dir)
     from .inference import ModelService
     return ModelService(run_dir,policy_path)

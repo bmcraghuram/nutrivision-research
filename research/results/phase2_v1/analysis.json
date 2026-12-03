@@ -1,0 +1,1230 @@
+{
+  "scope": "Development audit after frozen selection. Conditional image intervals; no final-test inference.",
+  "bootstraps": 1000,
+  "interval_method": "95% percentile, within-source-category paired image bootstrap; all head seeds retained together; no multiplicity correction",
+  "architecture_comparisons": [
+    {
+      "architecture": "swin_t",
+      "audit_macro_f1": {
+        "estimate": 0.9209948016168948,
+        "lower_95": 0.8947309975375931,
+        "upper_95": 0.9448294094495114
+      },
+      "difference_vs_swin": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    },
+    {
+      "architecture": "convnext_tiny",
+      "audit_macro_f1": {
+        "estimate": 0.9180555186897322,
+        "lower_95": 0.8917529622214698,
+        "upper_95": 0.9436193301638595
+      },
+      "difference_vs_swin": {
+        "estimate": -0.002939282927162612,
+        "lower_95": -0.02802892691674674,
+        "upper_95": 0.0214217858708773
+      }
+    },
+    {
+      "architecture": "efficientnet_v2_s",
+      "audit_macro_f1": {
+        "estimate": 0.9104258330406223,
+        "lower_95": 0.8817451128786404,
+        "upper_95": 0.935303715493611
+      },
+      "difference_vs_swin": {
+        "estimate": -0.010568968576272542,
+        "lower_95": -0.034394825891438656,
+        "upper_95": 0.013015876781731791
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "audit_macro_f1": {
+        "estimate": 0.9553094085673773,
+        "lower_95": 0.9342445281866315,
+        "upper_95": 0.9760363326258071
+      },
+      "difference_vs_swin": {
+        "estimate": 0.034314606950482496,
+        "lower_95": 0.008085987797328923,
+        "upper_95": 0.06037220526127938
+      }
+    }
+  ],
+  "policy_architecture": "dinov2_vits14",
+  "policy_comparisons": [
+    {
+      "method": "confidence",
+      "known_coverage": {
+        "estimate": 0.7859649122807019,
+        "lower_95": 0.7464912280701754,
+        "upper_95": 0.8245614035087719
+      },
+      "accepted_known_error": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "unknown_acceptance": {
+        "estimate": 0.12143874643874643,
+        "lower_95": 0.10843571937321937,
+        "upper_95": 0.13426371082621083
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      }
+    },
+    {
+      "method": "inverse_entropy",
+      "known_coverage": {
+        "estimate": 0.7798245614035088,
+        "lower_95": 0.7394517543859649,
+        "upper_95": 0.8193201754385965
+      },
+      "accepted_known_error": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "unknown_acceptance": {
+        "estimate": 0.11787749287749288,
+        "lower_95": 0.1048744658119658,
+        "upper_95": 0.1301682692307692
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": -0.003561253561253544,
+        "lower_95": -0.005880519943019976,
+        "upper_95": -0.00124643874643876
+      }
+    },
+    {
+      "method": "energy",
+      "known_coverage": {
+        "estimate": 0.7701754385964913,
+        "lower_95": 0.7306798245614036,
+        "upper_95": 0.8114035087719298
+      },
+      "accepted_known_error": {
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.0
+      },
+      "unknown_acceptance": {
+        "estimate": 0.10933048433048433,
+        "lower_95": 0.09757834757834759,
+        "upper_95": 0.12144764957264959
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": -0.012108262108262102,
+        "lower_95": -0.020833333333333315,
+        "upper_95": -0.0032051282051282076
+      }
+    },
+    {
+      "method": "embedding_distance",
+      "known_coverage": {
+        "estimate": 0.7921052631578948,
+        "lower_95": 0.7526315789473684,
+        "upper_95": 0.8315789473684211
+      },
+      "accepted_known_error": {
+        "estimate": 0.009966777408637873,
+        "lower_95": 0.0,
+        "upper_95": 0.022877692060430728
+      },
+      "unknown_acceptance": {
+        "estimate": 0.07264957264957266,
+        "lower_95": 0.060363247863247864,
+        "upper_95": 0.08386752136752136
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": -0.04878917378917377,
+        "lower_95": -0.06410701566951567,
+        "upper_95": -0.0334713319088319
+      }
+    },
+    {
+      "method": "mahalanobis",
+      "known_coverage": {
+        "estimate": 0.8078947368421052,
+        "lower_95": 0.7684210526315788,
+        "upper_95": 0.8421710526315789
+      },
+      "accepted_known_error": {
+        "estimate": 0.009771986970684038,
+        "lower_95": 0.0,
+        "upper_95": 0.022083765922613106
+      },
+      "unknown_acceptance": {
+        "estimate": 0.07051282051282051,
+        "lower_95": 0.059294871794871785,
+        "upper_95": 0.08226495726495726
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": -0.050925925925925916,
+        "lower_95": -0.06589209401709403,
+        "upper_95": -0.035069444444444445
+      }
+    },
+    {
+      "method": "nearest_neighbor",
+      "known_coverage": {
+        "estimate": 0.7842105263157895,
+        "lower_95": 0.744736842105263,
+        "upper_95": 0.8236842105263159
+      },
+      "accepted_known_error": {
+        "estimate": 0.006711409395973154,
+        "lower_95": 0.0,
+        "upper_95": 0.01712623996221067
+      },
+      "unknown_acceptance": {
+        "estimate": 0.07264957264957266,
+        "lower_95": 0.06143162393162393,
+        "upper_95": 0.08333333333333333
+      },
+      "unknown_acceptance_difference_vs_confidence": {
+        "estimate": -0.04878917378917377,
+        "lower_95": -0.0632167022792023,
+        "upper_95": -0.032941595441595445
+      }
+    }
+  ],
+  "threshold_uncertainty": {
+    "threshold": {
+      "estimate": 0.5935642667626342,
+      "lower_95": 0.5817693557694641,
+      "upper_95": 0.6077561668976456
+    },
+    "known_coverage": {
+      "estimate": 0.7921052631578948,
+      "lower_95": 0.7736842105263158,
+      "upper_95": 0.8052631578947368
+    },
+    "accepted_known_error": {
+      "estimate": 0.009966777408637873,
+      "lower_95": 0.006711409395973154,
+      "upper_95": 0.01
+    },
+    "unknown_acceptance": {
+      "estimate": 0.07264957264957266,
+      "lower_95": 0.05876068376068376,
+      "upper_95": 0.08226495726495726
+    }
+  },
+  "single_head_binomial_intervals": {
+    "confidence": {
+      "known_coverage": {
+        "events": 296,
+        "total": 380,
+        "estimate": 0.7789473684210526,
+        "lower_95": 0.7345498800935453,
+        "upper_95": 0.8177614847375076
+      },
+      "accepted_known_error": {
+        "events": 0,
+        "total": 296,
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.012811633307158257
+      },
+      "unknown_acceptance": {
+        "events": 223,
+        "total": 1872,
+        "estimate": 0.11912393162393162,
+        "lower_95": 0.10522408855560897,
+        "upper_95": 0.13458373566398202
+      }
+    },
+    "inverse_entropy": {
+      "known_coverage": {
+        "events": 294,
+        "total": 380,
+        "estimate": 0.7736842105263158,
+        "lower_95": 0.7289945076558627,
+        "upper_95": 0.8128958880274345
+      },
+      "accepted_known_error": {
+        "events": 0,
+        "total": 294,
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.012897663192708011
+      },
+      "unknown_acceptance": {
+        "events": 216,
+        "total": 1872,
+        "estimate": 0.11538461538461539,
+        "lower_95": 0.10169304760719472,
+        "upper_95": 0.1306514593186195
+      }
+    },
+    "energy": {
+      "known_coverage": {
+        "events": 292,
+        "total": 380,
+        "estimate": 0.7684210526315789,
+        "lower_95": 0.723448437477389,
+        "upper_95": 0.8080209890581526
+      },
+      "accepted_known_error": {
+        "events": 0,
+        "total": 292,
+        "estimate": 0.0,
+        "lower_95": 0.0,
+        "upper_95": 0.012984856267296823
+      },
+      "unknown_acceptance": {
+        "events": 207,
+        "total": 1872,
+        "estimate": 0.11057692307692307,
+        "lower_95": 0.0971602506094865,
+        "upper_95": 0.12558856265290036
+      }
+    },
+    "embedding_distance": {
+      "known_coverage": {
+        "events": 301,
+        "total": 380,
+        "estimate": 0.7921052631578948,
+        "lower_95": 0.74848057608304,
+        "upper_95": 0.8298832116174024
+      },
+      "accepted_known_error": {
+        "events": 3,
+        "total": 301,
+        "estimate": 0.009966777408637873,
+        "lower_95": 0.0033952817738177408,
+        "upper_95": 0.02888857770765394
+      },
+      "unknown_acceptance": {
+        "events": 136,
+        "total": 1872,
+        "estimate": 0.07264957264957266,
+        "lower_95": 0.06174620934553741,
+        "upper_95": 0.08530324279425613
+      }
+    },
+    "mahalanobis": {
+      "known_coverage": {
+        "events": 307,
+        "total": 380,
+        "estimate": 0.8078947368421052,
+        "lower_95": 0.765281914987585,
+        "upper_95": 0.8443447801561245
+      },
+      "accepted_known_error": {
+        "events": 3,
+        "total": 307,
+        "estimate": 0.009771986970684038,
+        "lower_95": 0.003328815291453518,
+        "upper_95": 0.02833188678487754
+      },
+      "unknown_acceptance": {
+        "events": 132,
+        "total": 1872,
+        "estimate": 0.07051282051282051,
+        "lower_95": 0.059773752000996536,
+        "upper_95": 0.08301094739949595
+      }
+    },
+    "nearest_neighbor": {
+      "known_coverage": {
+        "events": 298,
+        "total": 380,
+        "estimate": 0.7842105263157895,
+        "lower_95": 0.7401147881082546,
+        "upper_95": 0.8226175458705542
+      },
+      "accepted_known_error": {
+        "events": 2,
+        "total": 298,
+        "estimate": 0.006711409395973154,
+        "lower_95": 0.0018424441516327415,
+        "upper_95": 0.024136289357445162
+      },
+      "unknown_acceptance": {
+        "events": 136,
+        "total": 1872,
+        "estimate": 0.07264957264957266,
+        "lower_95": 0.06174620934553741,
+        "upper_95": 0.08530324279425613
+      }
+    }
+  },
+  "binomial_interval_scope": "Selected head only: Wilson 95% pooled-binomial reference intervals. Supplement degenerate zero-event image bootstrap; not capture-group or new-category risk bounds.",
+  "threshold_uncertainty_scope": "Known calibration images resampled within category; fixed temperature, fitted encoder/head/geometry and audit images. Does not include temperature-fit or model-selection uncertainty.",
+  "category_results": [
+    {
+      "category": "apple_pie",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.4473684210526316,
+      "accuracy": 0.868421052631579,
+      "predicted_class_counts": {
+        "apple_pie": 33,
+        "caesar_salad": 0,
+        "chicken_curry": 1,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 3,
+        "omelette": 1,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 17,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "beignets",
+      "n": 374,
+      "known": false,
+      "acceptance": 0.0053475935828877,
+      "accuracy": null,
+      "predicted_class_counts": {
+        "apple_pie": 345,
+        "caesar_salad": 0,
+        "chicken_curry": 2,
+        "french_fries": 5,
+        "hamburger": 0,
+        "ice_cream": 17,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 5
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 2,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "caesar_salad",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.8421052631578947,
+      "accuracy": 0.9473684210526315,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 36,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 2,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 31,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 1,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "caprese_salad",
+      "n": 375,
+      "known": false,
+      "acceptance": 0.10666666666666667,
+      "accuracy": null,
+      "predicted_class_counts": {
+        "apple_pie": 9,
+        "caesar_salad": 173,
+        "chicken_curry": 6,
+        "french_fries": 0,
+        "hamburger": 14,
+        "ice_cream": 31,
+        "omelette": 14,
+        "pizza": 25,
+        "spaghetti_bolognese": 0,
+        "sushi": 103
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 32,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 8
+      }
+    },
+    {
+      "category": "chicken_curry",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.5789473684210527,
+      "accuracy": 0.8947368421052632,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 34,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 1,
+        "omelette": 1,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 2
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 22,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "churros",
+      "n": 375,
+      "known": false,
+      "acceptance": 0.14133333333333334,
+      "accuracy": null,
+      "predicted_class_counts": {
+        "apple_pie": 133,
+        "caesar_salad": 0,
+        "chicken_curry": 3,
+        "french_fries": 194,
+        "hamburger": 2,
+        "ice_cream": 30,
+        "omelette": 0,
+        "pizza": 1,
+        "spaghetti_bolognese": 1,
+        "sushi": 11
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 2,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 50,
+        "hamburger": 0,
+        "ice_cream": 1,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "dumplings",
+      "n": 374,
+      "known": false,
+      "acceptance": 0.008021390374331552,
+      "accuracy": null,
+      "predicted_class_counts": {
+        "apple_pie": 124,
+        "caesar_salad": 5,
+        "chicken_curry": 38,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 84,
+        "omelette": 2,
+        "pizza": 3,
+        "spaghetti_bolognese": 0,
+        "sushi": 118
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 2,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 1
+      }
+    },
+    {
+      "category": "falafel",
+      "n": 374,
+      "known": false,
+      "acceptance": 0.10160427807486631,
+      "accuracy": null,
+      "predicted_class_counts": {
+        "apple_pie": 27,
+        "caesar_salad": 43,
+        "chicken_curry": 36,
+        "french_fries": 13,
+        "hamburger": 137,
+        "ice_cream": 32,
+        "omelette": 37,
+        "pizza": 4,
+        "spaghetti_bolognese": 2,
+        "sushi": 43
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 4,
+        "chicken_curry": 1,
+        "french_fries": 4,
+        "hamburger": 24,
+        "ice_cream": 0,
+        "omelette": 4,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 1
+      }
+    },
+    {
+      "category": "french_fries",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.9473684210526315,
+      "accuracy": 1.0,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 38,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 36,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "hamburger",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.9736842105263158,
+      "accuracy": 0.9736842105263158,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 37,
+        "ice_cream": 0,
+        "omelette": 1,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 36,
+        "ice_cream": 0,
+        "omelette": 1,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "ice_cream",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.6052631578947368,
+      "accuracy": 1.0,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 38,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 23,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "omelette",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.7368421052631579,
+      "accuracy": 0.9473684210526315,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 2,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 36,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 28,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "pizza",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.8947368421052632,
+      "accuracy": 0.9473684210526315,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 1,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 1,
+        "pizza": 36,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 1,
+        "pizza": 33,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "spaghetti_bolognese",
+      "n": 38,
+      "known": true,
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 38,
+        "sushi": 0
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 38,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "sushi",
+      "n": 38,
+      "known": true,
+      "acceptance": 0.8947368421052632,
+      "accuracy": 0.9736842105263158,
+      "predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 1,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 37
+      },
+      "accepted_predicted_class_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 34
+      }
+    }
+  ],
+  "classification_confusion": [
+    [
+      33,
+      0,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      36,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      34,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      38,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      38,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      38,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      37
+    ]
+  ],
+  "class_order": [
+    "apple_pie",
+    "caesar_salad",
+    "chicken_curry",
+    "french_fries",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pizza",
+    "spaghetti_bolognese",
+    "sushi"
+  ],
+  "failures": {
+    "confident_known_errors": [
+      {
+        "sample_id": "caesar_salad/3492581.jpg",
+        "source_class": "caesar_salad",
+        "predicted_class": "hamburger",
+        "score": 0.6287645487689286,
+        "confidence": 0.7052966622263217
+      },
+      {
+        "sample_id": "pizza/220910.jpg",
+        "source_class": "pizza",
+        "predicted_class": "omelette",
+        "score": 0.6131725700292813,
+        "confidence": 0.5891369044628149
+      },
+      {
+        "sample_id": "hamburger/1545728.jpg",
+        "source_class": "hamburger",
+        "predicted_class": "omelette",
+        "score": 0.5976191282996142,
+        "confidence": 0.43904090416770264
+      },
+      {
+        "sample_id": "apple_pie/2178254.jpg",
+        "source_class": "apple_pie",
+        "predicted_class": "ice_cream",
+        "score": 0.5724316088863888,
+        "confidence": 0.48427272172770464
+      },
+      {
+        "sample_id": "apple_pie/2235547.jpg",
+        "source_class": "apple_pie",
+        "predicted_class": "ice_cream",
+        "score": 0.5012015867876747,
+        "confidence": 0.6692596290777448
+      },
+      {
+        "sample_id": "omelette/660189.jpg",
+        "source_class": "omelette",
+        "predicted_class": "chicken_curry",
+        "score": 0.46295584686497415,
+        "confidence": 0.3846856478809862
+      },
+      {
+        "sample_id": "sushi/2120484.jpg",
+        "source_class": "sushi",
+        "predicted_class": "hamburger",
+        "score": 0.46249899058546434,
+        "confidence": 0.4082347121968494
+      },
+      {
+        "sample_id": "pizza/203831.jpg",
+        "source_class": "pizza",
+        "predicted_class": "chicken_curry",
+        "score": 0.4586574325210886,
+        "confidence": 0.6317829719919625
+      },
+      {
+        "sample_id": "chicken_curry/476423.jpg",
+        "source_class": "chicken_curry",
+        "predicted_class": "sushi",
+        "score": 0.43519489775261444,
+        "confidence": 0.6763428580607854
+      },
+      {
+        "sample_id": "chicken_curry/1283845.jpg",
+        "source_class": "chicken_curry",
+        "predicted_class": "omelette",
+        "score": 0.43170607600267286,
+        "confidence": 0.9107022578225467
+      },
+      {
+        "sample_id": "chicken_curry/1842322.jpg",
+        "source_class": "chicken_curry",
+        "predicted_class": "sushi",
+        "score": 0.424495951026168,
+        "confidence": 0.3810481243908012
+      },
+      {
+        "sample_id": "apple_pie/3297976.jpg",
+        "source_class": "apple_pie",
+        "predicted_class": "ice_cream",
+        "score": 0.4042554046858592,
+        "confidence": 0.5243764788882493
+      },
+      {
+        "sample_id": "omelette/913969.jpg",
+        "source_class": "omelette",
+        "predicted_class": "chicken_curry",
+        "score": 0.381807195934986,
+        "confidence": 0.7883389053751
+      },
+      {
+        "sample_id": "apple_pie/1158360.jpg",
+        "source_class": "apple_pie",
+        "predicted_class": "omelette",
+        "score": 0.3802099053150421,
+        "confidence": 0.402509879490608
+      },
+      {
+        "sample_id": "apple_pie/330431.jpg",
+        "source_class": "apple_pie",
+        "predicted_class": "chicken_curry",
+        "score": 0.3540351882691226,
+        "confidence": 0.5245068056214643
+      },
+      {
+        "sample_id": "caesar_salad/2228238.jpg",
+        "source_class": "caesar_salad",
+        "predicted_class": "hamburger",
+        "score": 0.31789683033517957,
+        "confidence": 0.41072295169772494
+      },
+      {
+        "sample_id": "chicken_curry/2523126.jpg",
+        "source_class": "chicken_curry",
+        "predicted_class": "ice_cream",
+        "score": 0.019222620811764124,
+        "confidence": 0.424702502389323
+      }
+    ],
+    "accepted_unfamiliar": [
+      {
+        "sample_id": "caprese_salad/1621053.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.776136419491032,
+        "confidence": 0.9963962365421211
+      },
+      {
+        "sample_id": "churros/3167920.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.7700397975107914,
+        "confidence": 0.9898965857963132
+      },
+      {
+        "sample_id": "falafel/424280.jpg",
+        "source_class": "falafel",
+        "predicted_class": "french_fries",
+        "score": 0.7626171291491612,
+        "confidence": 0.933638058430084
+      },
+      {
+        "sample_id": "falafel/1633691.jpg",
+        "source_class": "falafel",
+        "predicted_class": "caesar_salad",
+        "score": 0.7588967218645053,
+        "confidence": 0.9864048114356493
+      },
+      {
+        "sample_id": "caprese_salad/1151024.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.7573757702601935,
+        "confidence": 0.9939541213688539
+      },
+      {
+        "sample_id": "falafel/1793136.jpg",
+        "source_class": "falafel",
+        "predicted_class": "hamburger",
+        "score": 0.7535850281518958,
+        "confidence": 0.9936190594011791
+      },
+      {
+        "sample_id": "falafel/988764.jpg",
+        "source_class": "falafel",
+        "predicted_class": "hamburger",
+        "score": 0.7476428267617299,
+        "confidence": 0.9978149098637499
+      },
+      {
+        "sample_id": "churros/2136119.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.7471564669685266,
+        "confidence": 0.9910802298807647
+      },
+      {
+        "sample_id": "caprese_salad/2959915.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.7417795215223804,
+        "confidence": 0.9911431797004818
+      },
+      {
+        "sample_id": "churros/17547.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.7258074185114705,
+        "confidence": 0.9883865197079098
+      },
+      {
+        "sample_id": "caprese_salad/1269797.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.7221893167035502,
+        "confidence": 0.9880090149395924
+      },
+      {
+        "sample_id": "falafel/2628288.jpg",
+        "source_class": "falafel",
+        "predicted_class": "hamburger",
+        "score": 0.7123071630291472,
+        "confidence": 0.9868976567680472
+      },
+      {
+        "sample_id": "churros/2327747.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.7110972320235139,
+        "confidence": 0.9826484275075057
+      },
+      {
+        "sample_id": "caprese_salad/595704.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.7074577367371077,
+        "confidence": 0.9597336786634255
+      },
+      {
+        "sample_id": "falafel/290589.jpg",
+        "source_class": "falafel",
+        "predicted_class": "hamburger",
+        "score": 0.7035115117830515,
+        "confidence": 0.9905960093965286
+      },
+      {
+        "sample_id": "dumplings/3906101.jpg",
+        "source_class": "dumplings",
+        "predicted_class": "caesar_salad",
+        "score": 0.6968251624446664,
+        "confidence": 0.9595555432277054
+      },
+      {
+        "sample_id": "caprese_salad/1332549.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.6950063365555155,
+        "confidence": 0.9965752697677172
+      },
+      {
+        "sample_id": "caprese_salad/2818900.jpg",
+        "source_class": "caprese_salad",
+        "predicted_class": "caesar_salad",
+        "score": 0.6895178576098715,
+        "confidence": 0.9930606414412196
+      },
+      {
+        "sample_id": "churros/2113245.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.6873750924083321,
+        "confidence": 0.9814098304493571
+      },
+      {
+        "sample_id": "churros/2842152.jpg",
+        "source_class": "churros",
+        "predicted_class": "french_fries",
+        "score": 0.6864980439162672,
+        "confidence": 0.9779700107878094
+      }
+    ]
+  }
+}

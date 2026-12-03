@@ -27,3 +27,7 @@ class Prediction(BaseModel):
     policy_method: str = 'full'
     explanation_scope: str | None = None
     heatmap_png: str | None = None
+    acceptance_score: float | None = Field(default=None,allow_inf_nan=False)
+    acceptance_threshold: float | None = Field(default=None,allow_inf_nan=False)
+    acceptance_method: str | None = None
+    research_stage: str | None = None

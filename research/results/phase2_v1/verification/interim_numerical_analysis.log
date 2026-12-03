@@ -1,0 +1,18 @@
+python : Traceback (most recent call last):
+At line:2 char:1
++ python -m research.phase2.analyze --root runs/phase2_v1 *> runs/phase ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\RR\nutrivision-research\research\phase2\analyze.py", line 213, in <module>
+    args=p.parse_args();analyze(args.root,args.bootstraps)
+                        ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\RR\nutrivision-research\research\phase2\analyze.py", line 199, in analyze
+    if not np.isclose(value,expected[key],rtol=1e-8,atol=1e-9):raise ValueError(f'Secondary reanalysis mismatch {path} 
+{key}')
+                                                               
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Secondary reanalysis mismatch runs\phase2_v1\adaptation\convnext_tiny_discriminative_seed42\report.json nll

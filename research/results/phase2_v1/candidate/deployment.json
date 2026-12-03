@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "kind": "frozen_feature_classifier",
+  "architecture": "dinov2_vits14",
+  "seed": 42,
+  "classes": [
+    "apple_pie",
+    "caesar_salad",
+    "chicken_curry",
+    "french_fries",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pizza",
+    "spaghetti_bolognese",
+    "sushi"
+  ],
+  "temperature": 0.5250806451285579,
+  "threshold": 0.9749241185140224,
+  "rejection_method": "embedding_distance",
+  "rejection_threshold": 0.5935642667626342,
+  "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+  "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+  "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+  "source_encoder_sha256": "ac92acdd87d461f6f3f67ad6ba98d90112b21a5b85ee8dc93c73dbf658a8bf69",
+  "calibration_sha256": "78d9da00a61092a25013155e9ba5b5d3d4d46e983015889798d903ea90ed9aec",
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "dino_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "stage": "development_candidate",
+  "preprocessing": "EXIF RGB resize256 center224 ImageNet; L2 encoder vector",
+  "final_test_evaluated": false
+}

@@ -9,7 +9,10 @@ __pycache__/
 data/
 runs/
 .research_deps/
+build/
+*.egg-info/
 *.pt
 *.pth
 var/
 !research/results/cpu_pilot/**/*.npz
+!research/results/phase2_v1/**/*.npz

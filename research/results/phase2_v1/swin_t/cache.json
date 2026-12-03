@@ -1,0 +1,15 @@
+{
+  "configuration": {
+    "architecture": "swin_t",
+    "protocol_sha256": "9f3e4b613f46f51f9fd2c54114ed57e91460b0b042fee9c4c694bfa9d7da936f",
+    "pretrained_provenance_sha256": "c69c686d02d767f63fe5110a5f7eb69e89eec0859b79f8304fee949adada1912",
+    "rows": 11236,
+    "dimensions": 768,
+    "dtype": "float32"
+  },
+  "completed_rows": 11236,
+  "complete": true,
+  "elapsed_seconds_since_resume": 729.2811115999939,
+  "features_sha256": "7c07ad0ce5bb20e25ccc324c80116231a32d27d58322c46ff1ed82693f056943",
+  "encoder_sha256": "ea657746946efb6ce00c28cacb110298c8ac5aed409ceaa416cc3a453f35c7cc"
+}

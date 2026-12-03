@@ -1,0 +1,80 @@
+{
+  "scope": "All selected-head accepted known errors, plus highest-scoring accepted unfamiliar image per category. Purposive inspected development examples, not prevalence estimates or corrected labels. Contact sheet shows full photos, not exact model crops; images remain local.",
+  "selection_architecture": "dinov2_vits14",
+  "seed": 42,
+  "method": "embedding_distance",
+  "cases": [
+    {
+      "sample_id": "caesar_salad/3492581.jpg",
+      "image_sha256": "3b38ce530af03ab766096a146315d43bae5c35cf07b7e535027e0c40ec2c46d7",
+      "source_class": "caesar_salad",
+      "predicted_class": "hamburger",
+      "kind": "accepted_known_error",
+      "score": 0.6287645487689286,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "hamburger/1545728.jpg",
+      "image_sha256": "4e7d3486176abced609ad16b49aa93eaa2a2821f9b6a16626caf4f6ee51f0d9e",
+      "source_class": "hamburger",
+      "predicted_class": "omelette",
+      "kind": "accepted_known_error",
+      "score": 0.5976191282996142,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "pizza/220910.jpg",
+      "image_sha256": "d9d058456eaea1ecadae9b03c9b7a000478ac119d8498d50c7041dd362aa09b0",
+      "source_class": "pizza",
+      "predicted_class": "omelette",
+      "kind": "accepted_known_error",
+      "score": 0.6131725700292813,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "beignets/840684.jpg",
+      "image_sha256": "2f736c1bf2c7cde76a15103a1747ad875dcd115e0ec480bc014437666ecb5635",
+      "source_class": "beignets",
+      "predicted_class": "apple_pie",
+      "kind": "accepted_unfamiliar",
+      "score": 0.6242688615925187,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "source_class": "caprese_salad",
+      "predicted_class": "caesar_salad",
+      "kind": "accepted_unfamiliar",
+      "score": 0.776136419491032,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "churros/3167920.jpg",
+      "image_sha256": "f1c92042c62a3a4a8b085c1c6fdef0b67256ba787f347f794b8b488b22e55639",
+      "source_class": "churros",
+      "predicted_class": "french_fries",
+      "kind": "accepted_unfamiliar",
+      "score": 0.7700397975107914,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "dumplings/3906101.jpg",
+      "image_sha256": "963828f598cf089bc12d70eea1418152ac948472ce54fea57af01086085ba5eb",
+      "source_class": "dumplings",
+      "predicted_class": "caesar_salad",
+      "kind": "accepted_unfamiliar",
+      "score": 0.6968251624446664,
+      "cutoff": 0.5935642667626342
+    },
+    {
+      "sample_id": "falafel/424280.jpg",
+      "image_sha256": "9d6e41fb34cd4b67efa83d2be1632b08034ce7a54ed2f60c50ca33c5bb9a85eb",
+      "source_class": "falafel",
+      "predicted_class": "french_fries",
+      "kind": "accepted_unfamiliar",
+      "score": 0.7626171291491612,
+      "cutoff": 0.5935642667626342
+    }
+  ]
+}

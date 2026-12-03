@@ -1,5 +1,61 @@
 # Reproduction runbook
 
+## Larger frozen-feature and adaptation development study
+
+This is a separate ten-known-class development study. See [phase-two protocol](docs/Phase2_Protocol.md), [implementation runbook](research/phase2/README.md), and the executed `docs/Phase2_Research_Report.md` when complete. It does not certify a final full-fine-tuning benchmark. The official test split also has historical NutriVision exposure; this phase performs no new test inference, and a newly untouched external confirmation remains necessary.
+
+Use the benchmark/dev dependencies below and acquire/prefetch the official dataset/weights first. Set TORCH_HOME to the absolute cached directory. The archived dataset fingerprint audit is checked rather than silently regenerated during optimization. On a new machine, `prepare_audit` can rebuild that structural audit and restore its public historical protocol without training models.
+
+```powershell
+$env:TORCH_HOME = (Resolve-Path data/pretrained).Path
+python -m research.phase2.prepare_audit
+python -m research.phase2.cache_features
+python -m research.phase2.train_cached --wait
+python -m research.phase2.select --wait
+python -m research.phase2.adapt --wait
+python -m research.phase2.diagnose_pilot
+python -m research.phase2.data_ablation --wait
+python -m research.phase2.probe_refit --wait
+python -m research.phase2.finish
+```
+
+The cache, head, selection and adaptation commands can run in separate terminals; CPU contention affects elapsed time. Frozen heads train on 5,993 images for 100 epochs. The separate adaptation stress study uses 100 training images, eight epochs and one seed; it is not the large-data fine-tuning comparison. Nested data ablations use fixed 100/500/1,500-image subsets and the same 100-epoch head recipe. `diagnose_pilot` requires locally retained original pilot model/recovery weights; those binaries are not in Git. It is not needed to train the larger frozen-feature models, but is required to reproduce the historical parameter interventions themselves.
+
+Repeat identical commands to resume batch-flushed extraction or epoch optimization state. Retain source, metadata, official initialization, image bytes, seeds and recipe; altered budgets require a separately versioned study. Each selected/recovery weight file is retained locally. Copy `runs/phase2_v1` and `data/pretrained` to a backup location before removing the workspace. Public hashes are an integrity registry, not a checkpoint hosting service. The same physical CPU/environment as the pilot is recorded; timings exclude some checkpoint serialization and are not architecture speed benchmarks.
+
+To check compact published metrics and all paired-bootstrap analyses without images, weights, Torch or sklearn:
+
+```powershell
+python -m pip install 'numpy>=1.26,<3'
+python -m research.phase2.reanalyze
+```
+
+This checks artifact hashes and works in a scratch copy. To retain a separate numerical reproduction or redraw figures, copy `research/results/phase2_v1` into a new scratch directory, run `python -m research.phase2.analyze --root PATH`, then `python -m research.phase2.figures --root PATH` (Matplotlib required). Do not replace the preserved historical evidence. The optional benchmark package includes the phase-two modules and FastAPI feature adapter.
+
+The current GitHub repository is private. To honor the no-paid-compute constraint, hosted CI is guarded to run automatically only on public repositories; private pushes skip the runner. Run the recorded unit checks and numerical reanalysis locally. No private hosted minutes or cloud GPU purchases are requested by this workflow. See [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) for the distinction between standard public runners and private included/billable usage.
+
+The published `candidate` directory also contains learned head tensors, calibration/policy metadata, training-derived rejection geometry and fitting provenance. Reconstruct its official frozen encoder plus trained head for inference **without Food-101 or retraining**, using benchmark/dev dependencies and free official weight downloads:
+
+```powershell
+New-Item -ItemType Directory -Force data/pretrained | Out-Null
+$env:TORCH_HOME = (Resolve-Path data/pretrained).Path
+python -m research.phase2.reconstruct --output runs/published_candidate
+$env:NUTRIVISION_RUN = 'runs/published_candidate'
+python -m nutrivision.cli serve
+```
+
+Use a new output directory. Reconstruction checks official encoder tensor identity and compact artifact hashes, then binds its own serialized weight/policy hashes. Binary serialization can differ from the author's original checkpoint despite identical learned tensors; source hashes are retained. The development decision rule and calibration are preserved. The original execution checks exact head tensors and real-photo parity between both deployments; `reconstruction_verification.json` records the result.
+
+After `finish` has actually exported and verified a qualifying candidate, run it explicitly:
+
+```powershell
+$env:NUTRIVISION_RUN = 'runs/phase2_v1/deployment'
+Remove-Item Env:NUTRIVISION_POLICY -ErrorAction SilentlyContinue
+python -m nutrivision.cli serve
+```
+
+This deployment is labeled `development_candidate`, with its frozen rejection score/cutoff. The additive `acceptance_*` response fields govern arbitrary-score decisions; legacy `threshold` remains the probability cutoff. The real-image contract check uses development-audit images only. The legacy full-benchmark exporter continues to reject pilots; the separate development export makes no final-winner claim.
+
 ## New architecture study
 
 The current protocol and limitations are in [Research_Protocol.md](docs/Research_Protocol.md). Keep new runs separate from all historical evidence. Install Python 3.12 and a compatible PyTorch build, then `python -m pip install -e '.[benchmark,dev]'`. A CUDA build/GPU is recommended for the full comparison; CPU pilot results are not the full benchmark.

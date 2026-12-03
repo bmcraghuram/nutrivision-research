@@ -1,0 +1,5 @@
+{
+  "scope": "Same workspace-local dependencies and physical CPU as the prior executed pilot; environment/hardware files copied from preserved verification evidence. No paid compute or GPU provisioned.",
+  "requirements_sha256": "0479d41c701f1db5251a401df2689d9c33801b72ff8e37faf08a05a34f3c767a",
+  "hardware_sha256": "9ed26f1dfa5f0637763fb0972b479bcc88ebd5a38cd03c7d0e5cba80e136ed49"
+}

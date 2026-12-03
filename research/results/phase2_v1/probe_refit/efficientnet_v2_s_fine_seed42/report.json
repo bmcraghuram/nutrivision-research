@@ -1,0 +1,16 @@
+{
+  "architecture": "efficientnet_v2_s",
+  "condition": "fine_seed42",
+  "source_sha256": "74076108255dd5768a7a3789b21055bbe69fe966fb2782b6f504ed2255650c76",
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "training_images": 100,
+  "validation_images": 100,
+  "ridge_lambda": 0.01,
+  "normalization": "unit features; training-only feature/one-hot centering",
+  "preprocessing": "EXIF RGB resize256 center224 ImageNet",
+  "macro_f1": 0.6216041998936735,
+  "accuracy": 0.63,
+  "raw_cache_sha256": "c000c69482b4c9256ab8b039a0f01d54ff7a69fc751038340bf82ca0c2d6b74d",
+  "evidence_sha256": "6c38e290f5b995440a5e754b1920edb7903ae7ebac9672ad25549a4cc808ff43",
+  "scope": "Fixed post hoc ridge readout on 100 original training/100 inspected validation images. Not a new benchmark, probability model, or candidate for primary selection."
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "Post hoc fixed-lambda ridge fits on 100 pilot train/100 inspected validation images. Shared frozen reference, three archived fine-tuned encoders. Bootstrap pairs images and retains all encoder seeds together. Cannot prove information destruction or new-category generalization.",
+  "normal_equation_checks": 8,
+  "bootstraps": 1000,
+  "results": [
+    {
+      "architecture": "efficientnet_v2_s",
+      "frozen_ridge_macro_f1": 0.7486454938400018,
+      "fine_ridge_macro_f1_mean": 0.6521107401470169,
+      "fine_encoder_seed_sd": 0.027246959131720073,
+      "difference": {
+        "estimate": -0.09653475369298492,
+        "lower_95": -0.18809066859124746,
+        "upper_95": -0.008880051424095587
+      },
+      "fine_seed_macro_f1": {
+        "42": 0.6216041998936735,
+        "43": 0.6606999249460549,
+        "44": 0.6740280956013222
+      }
+    },
+    {
+      "architecture": "dinov2_vits14",
+      "frozen_ridge_macro_f1": 0.8787886382623226,
+      "fine_ridge_macro_f1_mean": 0.6741265216439535,
+      "fine_encoder_seed_sd": 0.13690033944741845,
+      "difference": {
+        "estimate": -0.20466211661836908,
+        "lower_95": -0.2764277294656775,
+        "upper_95": -0.14022628068772594
+      },
+      "fine_seed_macro_f1": {
+        "42": 0.5169607351712615,
+        "43": 0.7674025974025975,
+        "44": 0.7380162323580011
+      }
+    }
+  ]
+}

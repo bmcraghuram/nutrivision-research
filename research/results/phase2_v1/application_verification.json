@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "scope": "Four real development-audit photos, six score contracts and four selected-policy HTTP predictions; not an accuracy estimate or test evaluation.",
+  "direct_score_checks": 24,
+  "http_predictions": 4,
+  "history_checks": true,
+  "tamper_checks": [
+    "geometry.npz",
+    "model.pt"
+  ],
+  "final_test_used": false,
+  "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+  "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+  "checks": [
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "confidence",
+      "decision": "abstained",
+      "saved_score": 0.424702502389323,
+      "api_score": 0.42470253982093437
+    },
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "inverse_entropy",
+      "decision": "abstained",
+      "saved_score": 0.27050329820032293,
+      "api_score": 0.27050332601264093
+    },
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "energy",
+      "decision": "abstained",
+      "saved_score": 2.443747376585983,
+      "api_score": 2.4437474303622286
+    },
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "embedding_distance",
+      "decision": "abstained",
+      "saved_score": 0.019222620811764124,
+      "api_score": 0.019222620565014253
+    },
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "mahalanobis",
+      "decision": "abstained",
+      "saved_score": -105.14931733657318,
+      "api_score": -105.1493170081569
+    },
+    {
+      "sample_id": "chicken_curry/2523126.jpg",
+      "image_sha256": "55e0e19d30bae963ea53060d862d6e272cd8e1994187d7b9c1481a4816d5865a",
+      "method": "nearest_neighbor",
+      "decision": "abstained",
+      "saved_score": 0.10591776669025421,
+      "api_score": 0.1059178039431572
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "confidence",
+      "decision": "accepted",
+      "saved_score": 0.9995857630762642,
+      "api_score": 0.9995857626395244
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "inverse_entropy",
+      "decision": "accepted",
+      "saved_score": 0.9980434137240445,
+      "api_score": 0.9980434118496646
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "energy",
+      "decision": "accepted",
+      "saved_score": 4.745954885104753,
+      "api_score": 4.745954432843638
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "embedding_distance",
+      "decision": "accepted",
+      "saved_score": 0.9467504609359476,
+      "api_score": 0.9467504595641827
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "mahalanobis",
+      "decision": "accepted",
+      "saved_score": -20.31346146318808,
+      "api_score": -20.313461871752324
+    },
+    {
+      "sample_id": "french_fries/145012.jpg",
+      "image_sha256": "149deb0735558be93e814260f1d4ee565ba1063d98feb0a6010eeb68271e7678",
+      "method": "nearest_neighbor",
+      "decision": "accepted",
+      "saved_score": 0.9247899651527405,
+      "api_score": 0.9247899055480957
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "confidence",
+      "decision": "abstained",
+      "saved_score": 0.6861446221587186,
+      "api_score": 0.6861443766507943
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "inverse_entropy",
+      "decision": "abstained",
+      "saved_score": 0.46351453278853594,
+      "api_score": 0.46351424309652234
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "energy",
+      "decision": "abstained",
+      "saved_score": 2.597678576299564,
+      "api_score": 2.5976783631547447
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "embedding_distance",
+      "decision": "abstained",
+      "saved_score": 0.06518940174485838,
+      "api_score": 0.06518940262106147
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "mahalanobis",
+      "decision": "abstained",
+      "saved_score": -94.16777704434608,
+      "api_score": -94.16777703509162
+    },
+    {
+      "sample_id": "churros/2327883.jpg",
+      "image_sha256": "bca4a40378a788cd9f099b42f2a7013158b0220d389b0474e711837c18b60df6",
+      "method": "nearest_neighbor",
+      "decision": "abstained",
+      "saved_score": 0.19465091824531555,
+      "api_score": 0.19465094804763794
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "confidence",
+      "decision": "accepted",
+      "saved_score": 0.9963962365421211,
+      "api_score": 0.9963962380572178
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "inverse_entropy",
+      "decision": "accepted",
+      "saved_score": 0.9876894634430332,
+      "api_score": 0.9876894681913806
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "energy",
+      "decision": "accepted",
+      "saved_score": 4.102932526961635,
+      "api_score": 4.102932737899972
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "embedding_distance",
+      "decision": "accepted",
+      "saved_score": 0.776136419491032,
+      "api_score": 0.7761364200852098
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "mahalanobis",
+      "decision": "accepted",
+      "saved_score": -56.281425265689,
+      "api_score": -56.281425301524564
+    },
+    {
+      "sample_id": "caprese_salad/1621053.jpg",
+      "image_sha256": "418caf56eb02e32d8e4cfd024951d7958f295c5a46241816acc9b129c6c01909",
+      "method": "nearest_neighbor",
+      "decision": "accepted",
+      "saved_score": 0.7180895805358887,
+      "api_score": 0.7180895805358887
+    }
+  ]
+}
