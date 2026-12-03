@@ -1,0 +1,25 @@
+{
+  "checkpoints": [
+    {
+      "path": "runs/phase3_v1/exploratory_peft/adapter/last.pt",
+      "bytes": 88668621,
+      "sha256": "4742b9bf9d3001d03552298100e70d3db72263ec723047ec2b4510ad21989932"
+    },
+    {
+      "path": "runs/phase3_v1/exploratory_peft/adapter/model.pt",
+      "bytes": 88411212,
+      "sha256": "a1b4ce36b2f5509035ba8401df837be866d4e3c15b2c69121037c88ba7e21e8f"
+    },
+    {
+      "path": "runs/phase3_v1/exploratory_peft/lora/last.pt",
+      "bytes": 88504749,
+      "sha256": "6d262be34c17ffac18b61cccacc8ed9345af4320788ab0c6f9bfac9a51410a3b"
+    },
+    {
+      "path": "runs/phase3_v1/exploratory_peft/lora/model.pt",
+      "bytes": 88357136,
+      "sha256": "01435d942a5dd3a49e3ac197af1530cce1265fe1f791ee3ace3bdf8ae50fbfe9"
+    }
+  ],
+  "storage": "Local ignored full selected/last model and optimizer/RNG checkpoints; separately back up. Compact PEFT deltas exported by audit script."
+}

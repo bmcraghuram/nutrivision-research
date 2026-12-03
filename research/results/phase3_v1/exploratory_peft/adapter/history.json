@@ -1,0 +1,162 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.676301634311676,
+    "selection_macro_f1": 0.9899749373433584,
+    "selection_nll": 0.20219228794672456,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.0,
+      "encoder.0.blocks.10.adapter_down.bias": 0.0,
+      "encoder.0.blocks.10.adapter_up.weight": 0.3429439663887024,
+      "encoder.0.blocks.10.adapter_up.bias": 0.8802728652954102,
+      "encoder.0.blocks.11.adapter_down.weight": 0.0,
+      "encoder.0.blocks.11.adapter_down.bias": 0.0,
+      "encoder.0.blocks.11.adapter_up.weight": 0.1014019325375557,
+      "encoder.0.blocks.11.adapter_up.bias": 0.17538923025131226,
+      "head.weight": 0.10794053226709366,
+      "head.bias": 0.12464027106761932
+    },
+    "seconds": 54.135709899972426
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6681588888168335,
+    "selection_macro_f1": 0.9899749373433584,
+    "selection_nll": 0.20314594287393603,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.011368393898010254,
+      "encoder.0.blocks.10.adapter_down.bias": 0.0019004147034138441,
+      "encoder.0.blocks.10.adapter_up.weight": 0.09860749542713165,
+      "encoder.0.blocks.10.adapter_up.bias": 0.30114632844924927,
+      "encoder.0.blocks.11.adapter_down.weight": 0.016880616545677185,
+      "encoder.0.blocks.11.adapter_down.bias": 0.0007979642250575125,
+      "encoder.0.blocks.11.adapter_up.weight": 0.09371963143348694,
+      "encoder.0.blocks.11.adapter_up.bias": 0.052577290683984756,
+      "head.weight": 0.06169811263680458,
+      "head.bias": 0.06176905333995819
+    },
+    "seconds": 34.54313619999448
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6602197432518006,
+    "selection_macro_f1": 0.9799498746867167,
+    "selection_nll": 0.2051962525383356,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.024270836263895035,
+      "encoder.0.blocks.10.adapter_down.bias": 0.004856894724071026,
+      "encoder.0.blocks.10.adapter_up.weight": 0.089004285633564,
+      "encoder.0.blocks.10.adapter_up.bias": 0.24690493941307068,
+      "encoder.0.blocks.11.adapter_down.weight": 0.01598590798676014,
+      "encoder.0.blocks.11.adapter_down.bias": 0.0013969988794997334,
+      "encoder.0.blocks.11.adapter_up.weight": 0.04461022466421127,
+      "encoder.0.blocks.11.adapter_up.bias": 0.0495111458003521,
+      "head.weight": 0.03984983637928963,
+      "head.bias": 0.04495410621166229
+    },
+    "seconds": 29.185189899988472
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6521002197265625,
+    "selection_macro_f1": 0.9703577124629756,
+    "selection_nll": 0.20742507649257466,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.05320568382740021,
+      "encoder.0.blocks.10.adapter_down.bias": 0.005022416356950998,
+      "encoder.0.blocks.10.adapter_up.weight": 0.17967930436134338,
+      "encoder.0.blocks.10.adapter_up.bias": 0.2450239360332489,
+      "encoder.0.blocks.11.adapter_down.weight": 0.04616006463766098,
+      "encoder.0.blocks.11.adapter_down.bias": 0.002470256993547082,
+      "encoder.0.blocks.11.adapter_up.weight": 0.059977442026138306,
+      "encoder.0.blocks.11.adapter_up.bias": 0.03319663554430008,
+      "head.weight": 0.06934883445501328,
+      "head.bias": 0.029232770204544067
+    },
+    "seconds": 31.505678999994416
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.6445426607131958,
+    "selection_macro_f1": 0.9703577124629756,
+    "selection_nll": 0.20830693294770491,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.009092448279261589,
+      "encoder.0.blocks.10.adapter_down.bias": 0.0015625671949237585,
+      "encoder.0.blocks.10.adapter_up.weight": 0.0436648353934288,
+      "encoder.0.blocks.10.adapter_up.bias": 0.0889912024140358,
+      "encoder.0.blocks.11.adapter_down.weight": 0.015012744814157486,
+      "encoder.0.blocks.11.adapter_down.bias": 0.0013649648753926158,
+      "encoder.0.blocks.11.adapter_up.weight": 0.01441857311874628,
+      "encoder.0.blocks.11.adapter_up.bias": 0.018040800467133522,
+      "head.weight": 0.018251407891511917,
+      "head.bias": 0.018769606947898865
+    },
+    "seconds": 30.195857199985767
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6396544361114502,
+    "selection_macro_f1": 0.9703577124629756,
+    "selection_nll": 0.20913341701676152,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.11555483937263489,
+      "encoder.0.blocks.10.adapter_down.bias": 0.02511250600218773,
+      "encoder.0.blocks.10.adapter_up.weight": 0.27054712176322937,
+      "encoder.0.blocks.10.adapter_up.bias": 0.5907400250434875,
+      "encoder.0.blocks.11.adapter_down.weight": 0.08749614655971527,
+      "encoder.0.blocks.11.adapter_down.bias": 0.007121454458683729,
+      "encoder.0.blocks.11.adapter_up.weight": 0.0735703557729721,
+      "encoder.0.blocks.11.adapter_up.bias": 0.11046627908945084,
+      "head.weight": 0.07754339277744293,
+      "head.bias": 0.09718583524227142
+    },
+    "seconds": 31.62504839999019
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.6360830473899841,
+    "selection_macro_f1": 0.9703577124629756,
+    "selection_nll": 0.20946593985244952,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.09499617666006088,
+      "encoder.0.blocks.10.adapter_down.bias": 0.015175814740359783,
+      "encoder.0.blocks.10.adapter_up.weight": 0.2623307406902313,
+      "encoder.0.blocks.10.adapter_up.bias": 0.3739616572856903,
+      "encoder.0.blocks.11.adapter_down.weight": 0.10700055211782455,
+      "encoder.0.blocks.11.adapter_down.bias": 0.007559299934655428,
+      "encoder.0.blocks.11.adapter_up.weight": 0.16422408819198608,
+      "encoder.0.blocks.11.adapter_up.bias": 0.08980647474527359,
+      "head.weight": 0.09727638214826584,
+      "head.bias": 0.08916988223791122
+    },
+    "seconds": 30.19623309999588
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.634477653503418,
+    "selection_macro_f1": 0.9703577124629756,
+    "selection_nll": 0.20953419106341545,
+    "trainable_parameters": 29226,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.adapter_down.weight": 0.06222791597247124,
+      "encoder.0.blocks.10.adapter_down.bias": 0.010198061354458332,
+      "encoder.0.blocks.10.adapter_up.weight": 0.2239023894071579,
+      "encoder.0.blocks.10.adapter_up.bias": 0.3053913712501526,
+      "encoder.0.blocks.11.adapter_down.weight": 0.0916505753993988,
+      "encoder.0.blocks.11.adapter_down.bias": 0.006189791020005941,
+      "encoder.0.blocks.11.adapter_up.weight": 0.07760007679462433,
+      "encoder.0.blocks.11.adapter_up.bias": 0.04918853938579559,
+      "head.weight": 0.0550345778465271,
+      "head.bias": 0.03622128814458847
+    },
+    "seconds": 31.36918069998501
+  }
+]

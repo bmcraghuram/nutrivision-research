@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "transport": "Actual uvicorn subprocess and localhost HTTP, not TestClient",
+  "http_predictions": 10,
+  "checks": [
+    {
+      "route": "/",
+      "status": "passed"
+    },
+    {
+      "route": "/assets/app.js",
+      "status": "passed"
+    },
+    {
+      "route": "/docs",
+      "status": "passed"
+    },
+    {
+      "cohort": "official",
+      "sample_id": "chicken_curry/1558797.jpg",
+      "kind": "known",
+      "decision": "abstained",
+      "saved_score": 0.28055751671027546,
+      "http_score": 0.2805575167102755,
+      "latency_ms": 135.6
+    },
+    {
+      "cohort": "official",
+      "sample_id": "french_fries/3368541.jpg",
+      "kind": "known",
+      "decision": "accepted",
+      "saved_score": 0.952675550952154,
+      "http_score": 0.9526755509521537,
+      "latency_ms": 133.6
+    },
+    {
+      "cohort": "official",
+      "sample_id": "edamame/459251.jpg",
+      "kind": "unfamiliar",
+      "decision": "abstained",
+      "saved_score": 0.14115021851994236,
+      "http_score": 0.1411502185199424,
+      "latency_ms": 137.7
+    },
+    {
+      "cohort": "official",
+      "sample_id": "baklava/3769622.jpg",
+      "kind": "unfamiliar",
+      "decision": "accepted",
+      "saved_score": 0.7115529091289361,
+      "http_score": 0.7115529091289361,
+      "latency_ms": 142.9
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:204065571",
+      "kind": "known",
+      "decision": "abstained",
+      "saved_score": 0.2744019237591835,
+      "http_score": 0.2744019237591836,
+      "latency_ms": 162.6
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:203635346",
+      "kind": "known",
+      "decision": "accepted",
+      "saved_score": 0.8650026086365619,
+      "http_score": 0.8650026086365621,
+      "latency_ms": 184.6
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:203661327",
+      "kind": "unfamiliar",
+      "decision": "abstained",
+      "saved_score": 0.1704541452018011,
+      "http_score": 0.17045414520180113,
+      "latency_ms": 173.6
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:186074057",
+      "kind": "unfamiliar",
+      "decision": "accepted",
+      "saved_score": 0.7910800574034609,
+      "http_score": 0.7910800574034611,
+      "latency_ms": 191.2
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:204195919",
+      "kind": "nonfood",
+      "decision": "abstained",
+      "saved_score": 0.033162629029560325,
+      "http_score": 0.03316262902956031,
+      "latency_ms": 177.8
+    },
+    {
+      "cohort": "external",
+      "sample_id": "commons:204189357",
+      "kind": "nonfood",
+      "decision": "abstained",
+      "saved_score": 0.10627339266756392,
+      "http_score": 0.10627339266756392,
+      "latency_ms": 223.7
+    }
+  ],
+  "model_and_policy_changed": false,
+  "external_nutrition_service": "Not queried; food recognition does not infer nutrient quantities",
+  "scope": "Prediction parity and application behavior on real images, not additional independent accuracy evidence"
+}

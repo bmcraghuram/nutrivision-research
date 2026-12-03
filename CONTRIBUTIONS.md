@@ -1,5 +1,11 @@
 # Contributions and provenance
 
+## Frozen evaluation and independent-source external extension
+
+Codex assisted Phase 3 artifact auditing, pre-inference manifest/policy sealing, actual reserved official inference, licensed Commons acquisition, full Food-101 duplicate screening, a blinded review of 199 retrieved candidates, external labels and co-occurrence flags, actual external inference, paired image perturbations, LoRA/adapter optimization, uncertainty and failure analysis, figures, learned-tensor exports, real localhost FastAPI validation and research/faculty documentation. No independent expert label adjudication or human verification is implied. All 98 retained labels were frozen before external model inference. The selected model and thresholds were preserved despite external degradation.
+
+Actual results and negative findings are in `docs/Consolidated_Research_Report.md` and `research/results/phase3_v1`. Standard architectures, pretrained weights, calibration/rejection methods, LoRA and adapters are established methods. The contribution is empirical research and reproducible engineering; no new algorithm or publication is claimed. Applicants should personally inspect code, calculations, licenses, source photos and explanations and disclose this assistance under institutional rules before presenting or submitting the work. Full-budget multi-seed fine-tuning, independent expert adjudication and a larger independent external cohort remain outstanding.
+
 The historical original prototype is recovered user-supplied source. The later training, rejection and fresh evaluation notebooks are recovered historical artifacts from an AI-assisted project workflow. The existing record documents a food-recognition reliability study, a comparison of established rejection scores, a failure-driven view ablation and an inconclusive fresh test.
 
 The repository organization and current documentation are AI-assisted. The author should verify all code, describe which research decisions and implementations they personally made, and record assistance in accordance with each institution's requirements. Do not claim sole authorship of generated code or a novel algorithm, publication or proven robustness.

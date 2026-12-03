@@ -1,0 +1,155 @@
+{
+  "scope": "Final committed implementation snapshot; protocol/manifest/model hashes separately sealed before inference. Reporting/metadata-check wording was refined after outcomes; no fitted artifacts changed.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "working_tree_sha256": "20f7c53bc79ff26b9131c06de0ee513f07975b229150d93e39ccfc7a9c5742c7",
+      "canonical_lf_sha256": "20f7c53bc79ff26b9131c06de0ee513f07975b229150d93e39ccfc7a9c5742c7"
+    },
+    {
+      "path": ".gitignore",
+      "working_tree_sha256": "e1210268e39d106d9a2d36f7e48f60f70ea353b8c12d9701b4782d93f296459a",
+      "canonical_lf_sha256": "1409731eeef71750b6a0633e9fea0468d4f82311702f336e5c94b3ec3e58cc23"
+    },
+    {
+      "path": "CONTRIBUTIONS.md",
+      "working_tree_sha256": "80eddf1606a48abc2881339b5c9a64f22001afa83197cc30cba3dde4beb66960",
+      "canonical_lf_sha256": "90a2d4e1b63cbe6f03632038cb624be0dbd9b583a1fd2f29e51c3aacffe6ffd3"
+    },
+    {
+      "path": "docs/Consolidated_Research_Report.md",
+      "working_tree_sha256": "7cbf8256a754523dd5da6263dda5c1909ba60b3dcff3165541ca63c40462b5c7",
+      "canonical_lf_sha256": "7cbf8256a754523dd5da6263dda5c1909ba60b3dcff3165541ca63c40462b5c7"
+    },
+    {
+      "path": "docs/Faculty_Presentation_Guide.md",
+      "working_tree_sha256": "19980377c1107e79e4c7ae697da7b5975a67432c8d5d8c28069d904cedd197fe",
+      "canonical_lf_sha256": "19980377c1107e79e4c7ae697da7b5975a67432c8d5d8c28069d904cedd197fe"
+    },
+    {
+      "path": "docs/Phase3_Protocol.md",
+      "working_tree_sha256": "20512002680de3e0c4e0dfc67b5b24a8defcacbb85ffb2703b5cd68f75849cf5",
+      "canonical_lf_sha256": "20512002680de3e0c4e0dfc67b5b24a8defcacbb85ffb2703b5cd68f75849cf5"
+    },
+    {
+      "path": "nutrivision/feature_inference.py",
+      "working_tree_sha256": "0b28f3ddb39796682ab5f11d4b2d553273aed04c25b9c555a1e5a2c5b4b4864a",
+      "canonical_lf_sha256": "0b28f3ddb39796682ab5f11d4b2d553273aed04c25b9c555a1e5a2c5b4b4864a"
+    },
+    {
+      "path": "nutrivision/web/app.js",
+      "working_tree_sha256": "b45a32bc36caa749d771452b2a85be2521ef70b24cc49c51578c87882081e42b",
+      "canonical_lf_sha256": "be8393552a1d9f0f80ca6e4eb60e81e5a4a04fca7e7957c06e9eae743e39e5d8"
+    },
+    {
+      "path": "pyproject.toml",
+      "working_tree_sha256": "7f121625f444ad09066fa146c0bd55e63a287cbb340fdebb148e1b7e69f2e902",
+      "canonical_lf_sha256": "b0f4cb641bf5bde7d9744a71a89c152eafed6ce64f562c1a8d9987cf31056012"
+    },
+    {
+      "path": "README.md",
+      "working_tree_sha256": "98ab6f114ea0c8f0a7c92c4767e68d54ad68bbf608df08bb704f36a1fdc48488",
+      "canonical_lf_sha256": "98ab6f114ea0c8f0a7c92c4767e68d54ad68bbf608df08bb704f36a1fdc48488"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "working_tree_sha256": "fae878ec34ee5cdeb84de6f1f99f409a19ed9bd47da8e9755c3be33f742f8edd",
+      "canonical_lf_sha256": "6f0cef17b760db0e530eeb394ac5fe9b912155a101d123a34e43df73d44db43c"
+    },
+    {
+      "path": "research/phase3/__init__.py",
+      "working_tree_sha256": "0df3f1deea74ed9f08d0bfd3d0013a054840f7de08e8a536611069fb419179cc",
+      "canonical_lf_sha256": "0df3f1deea74ed9f08d0bfd3d0013a054840f7de08e8a536611069fb419179cc"
+    },
+    {
+      "path": "research/phase3/acquire_external.py",
+      "working_tree_sha256": "d9b22aef7f1427b6dd655d03a6a10fb4c3028307416675c6b3e1a3020adfa8de",
+      "canonical_lf_sha256": "d9b22aef7f1427b6dd655d03a6a10fb4c3028307416675c6b3e1a3020adfa8de"
+    },
+    {
+      "path": "research/phase3/audit.py",
+      "working_tree_sha256": "79eced85c655beef35fad01b12c88d31ee9b245596899d535de812571d58642a",
+      "canonical_lf_sha256": "79eced85c655beef35fad01b12c88d31ee9b245596899d535de812571d58642a"
+    },
+    {
+      "path": "research/phase3/common.py",
+      "working_tree_sha256": "77f24c86582a1f72c67877a9acbdf8f9961544b95e159f23d3095f5b2ef0983d",
+      "canonical_lf_sha256": "77f24c86582a1f72c67877a9acbdf8f9961544b95e159f23d3095f5b2ef0983d"
+    },
+    {
+      "path": "research/phase3/evaluate.py",
+      "working_tree_sha256": "191c4a8f39521134c6fba7c9e3ab30591f3aba10bf2c3839c51e9aa03b487234",
+      "canonical_lf_sha256": "191c4a8f39521134c6fba7c9e3ab30591f3aba10bf2c3839c51e9aa03b487234"
+    },
+    {
+      "path": "research/phase3/export_peft.py",
+      "working_tree_sha256": "c0e1eb71249a04511e10c386d36fda40e735f4ddd1ad49fa1f97e69d0a783186",
+      "canonical_lf_sha256": "c0e1eb71249a04511e10c386d36fda40e735f4ddd1ad49fa1f97e69d0a783186"
+    },
+    {
+      "path": "research/phase3/freeze.py",
+      "working_tree_sha256": "b5f38a5acaaebdc62d118e452351dbd9ae97f9af2c45bcab01329a764d0e2056",
+      "canonical_lf_sha256": "b5f38a5acaaebdc62d118e452351dbd9ae97f9af2c45bcab01329a764d0e2056"
+    },
+    {
+      "path": "research/phase3/label_review_decisions.py",
+      "working_tree_sha256": "dc6fe52c3688307fbd23020fcc9f5a18f52fe16af46b825b00f91f8eb0eff748",
+      "canonical_lf_sha256": "dc6fe52c3688307fbd23020fcc9f5a18f52fe16af46b825b00f91f8eb0eff748"
+    },
+    {
+      "path": "research/phase3/peft.py",
+      "working_tree_sha256": "112d03f8ee95b2134db73a898e064528fb95d0c219bf0ca446097b56cce910a2",
+      "canonical_lf_sha256": "112d03f8ee95b2134db73a898e064528fb95d0c219bf0ca446097b56cce910a2"
+    },
+    {
+      "path": "research/phase3/publish.py",
+      "working_tree_sha256": "72411241952a1a09e290abbb9f26fbd7011a13fcb505b7e15e47a4f80b6d285a",
+      "canonical_lf_sha256": "72411241952a1a09e290abbb9f26fbd7011a13fcb505b7e15e47a4f80b6d285a"
+    },
+    {
+      "path": "research/phase3/README.md",
+      "working_tree_sha256": "861ba4b51d1df19e02140ca5d2079f18759e426efacf33c82e015d6ceb3c220c",
+      "canonical_lf_sha256": "861ba4b51d1df19e02140ca5d2079f18759e426efacf33c82e015d6ceb3c220c"
+    },
+    {
+      "path": "research/phase3/report.py",
+      "working_tree_sha256": "91db31f628398c1cab446d6f38a50239f6537042c2a495e281d23901b5d79418",
+      "canonical_lf_sha256": "91db31f628398c1cab446d6f38a50239f6537042c2a495e281d23901b5d79418"
+    },
+    {
+      "path": "research/phase3/review_external.py",
+      "working_tree_sha256": "89e4cd1c32c1d1e460e066c80770cf7e3d9c6a73ac8ce9b43c017c646fa3d8db",
+      "canonical_lf_sha256": "89e4cd1c32c1d1e460e066c80770cf7e3d9c6a73ac8ce9b43c017c646fa3d8db"
+    },
+    {
+      "path": "research/phase3/serve.py",
+      "working_tree_sha256": "88d81f9c9b0b205d07accb1b58ea7639240460679a0e42ea94fd181c04fbba4f",
+      "canonical_lf_sha256": "88d81f9c9b0b205d07accb1b58ea7639240460679a0e42ea94fd181c04fbba4f"
+    },
+    {
+      "path": "research/phase3/statistics.py",
+      "working_tree_sha256": "b3eabd7fe032631c2c94fcc3365ba7c176fdc0e07905d95e4f0ca49d0636b565",
+      "canonical_lf_sha256": "b3eabd7fe032631c2c94fcc3365ba7c176fdc0e07905d95e4f0ca49d0636b565"
+    },
+    {
+      "path": "research/phase3/stress.py",
+      "working_tree_sha256": "e598cc6111ebda40b015498079d7cb64db0cbdac9e380217ac36333884e44dff",
+      "canonical_lf_sha256": "e598cc6111ebda40b015498079d7cb64db0cbdac9e380217ac36333884e44dff"
+    },
+    {
+      "path": "research/phase3/verify_evidence.py",
+      "working_tree_sha256": "1fcbc5133d99a8b100b20655b6d5782f5fa5365203a04db4273418d24f7a738a",
+      "canonical_lf_sha256": "1fcbc5133d99a8b100b20655b6d5782f5fa5365203a04db4273418d24f7a738a"
+    },
+    {
+      "path": "research/phase3/verify_http.py",
+      "working_tree_sha256": "71f7430af88c73d55079c50b57ef512be7a9b6d4ce1b46e79c1641baa27e62dc",
+      "canonical_lf_sha256": "71f7430af88c73d55079c50b57ef512be7a9b6d4ce1b46e79c1641baa27e62dc"
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "working_tree_sha256": "968ed7a5f876323e16fcdb0a6252e5828a4e4db75abb9b51a3787fb1d8505fad",
+      "canonical_lf_sha256": "968ed7a5f876323e16fcdb0a6252e5828a4e4db75abb9b51a3787fb1d8505fad"
+    }
+  ]
+}

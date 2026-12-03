@@ -1,0 +1,1218 @@
+[
+  {
+    "sample_id": "commons:164628043",
+    "path": "data/phase3_external/164628043.jpg",
+    "source_class": "ice_cream",
+    "label": 5,
+    "kind": "known",
+    "group": "aab271c9ab586961",
+    "fingerprints": {
+      "sha256": "13d679dd13af470a846fd226b630e242cf5813009ddee38755934b6799633f00",
+      "pixel_sha256": "186bfbd838519ab290d1df777a5dc3fae962784ca3d1441564fb8bc3d87ef792",
+      "dhash": "11365165595516094995",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "13d679dd13af470a846fd226b630e242cf5813009ddee38755934b6799633f00",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Alaniarq",
+      "credit": "Own work",
+      "capture_date": "2024-10-26",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 12 mini",
+        "DateTime": "2024:10:26 09:56:32",
+        "DateTimeOriginal": "2024:10:26 09:56:32",
+        "DateTimeDigitized": "2024:10:26 09:56:32"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Participantes del recorrido hist\u00f3rico de la asignatura An\u00e1lisis y cr\u00edtica de la arquitectura a trav\u00e9s de la historia C en octubre 2024",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Algunos_participantes_del_recorrido_hist%C3%B3rico_de_la_asignatura_An%C3%A1lisis_y_cr%C3%ADtica_de_la_arquitectura_a_trav%C3%A9s_de_la_historia_C_en_octubre_2024.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Algunos_participantes_del_recorrido_hist%C3%B3rico_de_la_asignatura_An%C3%A1lisis_y_cr%C3%ADtica_de_la_arquitectura_a_trav%C3%A9s_de_la_historia_C_en_octubre_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "4c1de0eebf1cafd205b96aa3dbac935a1f573eed",
+      "upload_timestamp": "2025-05-03T18:54:48Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Algunos_participantes_del_recorrido_hist%C3%B3rico_de_la_asignatura_An%C3%A1lisis_y_cr%C3%ADtica_de_la_arquitectura_a_trav%C3%A9s_de_la_historia_C_en_octubre_2024.jpg/1280px-Algunos_participantes_del_recorrido_hist%C3%B3rico_de_la_asignatura_An%C3%A1lisis_y_cr%C3%ADtica_de_la_arquitectura_a_trav%C3%A9s_de_la_historia_C_en_octubre_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 164628043,
+      "title": "File:Algunos participantes del recorrido hist\u00f3rico de la asignatura An\u00e1lisis y cr\u00edtica de la arquitectura a trav\u00e9s de la historia C en octubre 2024.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:175548307",
+    "path": "data/phase3_external/175548307.jpg",
+    "source_class": "pizza",
+    "label": 7,
+    "kind": "known",
+    "group": "bcc1ee81e7bb6ee5",
+    "fingerprints": {
+      "sha256": "de2dd4cae78dbadda5df941527239513a1279aa0a9a667c7080808921d43b0cd",
+      "pixel_sha256": "8316f1681216a7be398339795c78c3e4b4a2625611fe7a6d234ef5e8f2745fd8",
+      "dhash": "14765308566921824360",
+      "width": 1280,
+      "height": 318
+    },
+    "sha256": "de2dd4cae78dbadda5df941527239513a1279aa0a9a667c7080808921d43b0cd",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "TheWxResearcher",
+      "credit": "Own work",
+      "capture_date": "2025-09-01",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 16",
+        "DateTime": "2025:09:05 22:02:10",
+        "DateTimeOriginal": "2025:09:01 14:28:53",
+        "DateTimeDigitized": "2025:09:01 14:28:53"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "The Detroit skyline as it appeared from Windsor, Ontario on a sunny Labor Day 2025, known as the \u201cMotor City,\u201d Detroit sits on the Detroit River and anchors the Midwest\u2019s third-largest regional economy after Chicago and Minneapolis-St Paul, its home to about 645,000 residents as of the 2024 census estimate update. The city is famous for its role in automotive history, its Motown and music heritage, and its designation as the first U.S. UNESCO \u201cCity of Design.\u201d While Detroit struggled with decades of population decline, it has recently seen signs of growth and revitalization, fueled by downtown investment, restored buildings, and a celebrated 5.5-mile riverfront voted the best in the nation. Metro Detroit counts over 5.4 million people (combined statistical area) and a GDP near $276 billion, driven heavily by the auto industry. The city boasts over 100 parks, distinctive foods like Detroit-style pizza and Coney dogs, and is one of the few U.S. cities with all four major sports teams based downtown. Despite lingering challenges, Detroit is reshaping itself as a city of culture, innovation, and resilience.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Detroit_Skyline_from_Windsor_2025-09-01_(cropped).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Detroit_Skyline_from_Windsor_2025-09-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "fc0082f94e138a522f85a63d941c5d68809c7ca5",
+      "upload_timestamp": "2025-09-25T05:28:22Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Detroit_Skyline_from_Windsor_2025-09-01_%28cropped%29.jpg/1280px-Detroit_Skyline_from_Windsor_2025-09-01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 175548307,
+      "title": "File:Detroit Skyline from Windsor 2025-09-01 (cropped).jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:174172870",
+    "path": "data/phase3_external/174172870.jpg",
+    "source_class": "pizza",
+    "label": 7,
+    "kind": "known",
+    "group": "bcc1ee81e7bb6ee5",
+    "fingerprints": {
+      "sha256": "9a012672b1fa558479ed17a66142c349c7ef95a7e12a767423c4bc1396b6272a",
+      "pixel_sha256": "53c3f277628d99b68a304f6a47521244d4bbe71ad58e684d73d5cda4482e6b81",
+      "dhash": "5064921535998898400",
+      "width": 1280,
+      "height": 754
+    },
+    "sha256": "9a012672b1fa558479ed17a66142c349c7ef95a7e12a767423c4bc1396b6272a",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "TheWxResearcher",
+      "credit": "Own work",
+      "capture_date": "2025-09-01",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 16",
+        "DateTime": "2025:09:01 12:55:45",
+        "DateTimeOriginal": "2025:09:01 12:55:45",
+        "DateTimeDigitized": "2025:09:01 12:55:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Detroit, known as the \u201cMotor City,\u201d sits on the Detroit River and anchors the Midwest\u2019s third-largest regional economy after Chicago and Minneapolis-St Paul, its home to about 645,000 residents as of the 2024 census estimate update. The city is famous for its role in automotive history, its Motown and music heritage, and its designation as the first U.S. UNESCO \u201cCity of Design.\u201d While Detroit struggled with decades of population decline, it has recently seen signs of growth and revitalization, fueled by downtown investment, restored buildings, and a celebrated 5.5-mile riverfront voted the best in the nation. Metro Detroit counts over 5.4 million people and a GDP near $276 billion, driven heavily by the auto industry. The city boasts over 100 parks, distinctive foods like Detroit-style pizza and Coney dogs, and is one of the few U.S. cities with all four major sports teams based downtown. Despite lingering challenges, Detroit is reshaping itself as a city of culture, innovation, and resilience.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Detroit_Skyline_from_Windsor_2025-09-01_4.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Detroit_Skyline_from_Windsor_2025-09-01_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "0018e4a3c818b1569ce2242fb57b684ef0ebe17e",
+      "upload_timestamp": "2025-09-01T20:50:09Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Detroit_Skyline_from_Windsor_2025-09-01_4.jpg/1280px-Detroit_Skyline_from_Windsor_2025-09-01_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 174172870,
+      "title": "File:Detroit Skyline from Windsor 2025-09-01 4.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:160603953",
+    "path": "data/phase3_external/160603953.jpg",
+    "source_class": "pizza",
+    "label": 7,
+    "kind": "known",
+    "group": "f05103b7997bae71",
+    "fingerprints": {
+      "sha256": "8430392457446321245c283816175dd73edd62cbcefdbc7e2c2a778ea42afa7d",
+      "pixel_sha256": "8ab2c569c2d0f385a402cafd0cfb01943048fd3ec3022608c83cfd2cdafe5a4e",
+      "dhash": "6645049697918422791",
+      "width": 1280,
+      "height": 800
+    },
+    "sha256": "8430392457446321245c283816175dd73edd62cbcefdbc7e2c2a778ea42afa7d",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "UnpetitproleX",
+      "credit": "Own work",
+      "capture_date": "2024-08-11",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 15 Pro",
+        "DateTime": "2025:02:26 04:12:08",
+        "DateTimeOriginal": "2024:08:11 09:01:18"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A small shrine dedicated to Hindu god Shiva carved into a boulder near the high-altitude glacial Gangabal Lake in the Himalayas of the northern Indian territory of Jammu and Kashmir. The lake is located at the base of the Harmukh mountain which is also called the \"Kailash of Kashmir\" because it is considered to be the Himalayan abode of lord Shiva according to Kashmiri Hindu tradition. The lake, called Gangabal meaning 'place of Ganga' in Kashmiri, is considered sacred by Hindus and used by Kashmiri Hindus to immerse the ashes of their dead after cremation. It has been described as a place of pilgrimage in several ancient Hindu texts, such as the Mahabharata, Vishnu Smriti and Nilmata Purana.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Shiva_shrine,_Gangabal_Lake.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Shiva_shrine%2C_Gangabal_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "6347f666f3153e9335902747be6b371523972338",
+      "upload_timestamp": "2025-02-25T22:44:10Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shiva_shrine%2C_Gangabal_Lake.jpg/1280px-Shiva_shrine%2C_Gangabal_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 160603953,
+      "title": "File:Shiva shrine, Gangabal Lake.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:148477604",
+    "path": "data/phase3_external/148477604.jpg",
+    "source_class": "sushi",
+    "label": 9,
+    "kind": "known",
+    "group": "cdee33b322d59d44",
+    "fingerprints": {
+      "sha256": "c7b01fb956bf0873da25405a17a5c450db4c19834965b5cbb7b4008703bb00b7",
+      "pixel_sha256": "8467bdbf707e59f2750c6449fb042280cb0e2e2b9eb2be8e2f0514d2ec24039e",
+      "dhash": "7595718155537599853",
+      "width": 1280,
+      "height": 1707
+    },
+    "sha256": "c7b01fb956bf0873da25405a17a5c450db4c19834965b5cbb7b4008703bb00b7",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "BURYDLA 603 MPPOA",
+      "credit": "Own work",
+      "capture_date": "2024-05-10",
+      "camera_metadata": {
+        "Make": "Xiaomi",
+        "DateTime": "2024:05:10 21:44:25",
+        "Model": "23030RAC7Y",
+        "DateTimeOriginal": "2024:05:10 21:44:25",
+        "DateTimeDigitized": "2024:05:10 21:44:25"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "HK STD \u6e2f\u9435 MTR \u5927\u570d\u7ad9 Tai Wai Station shop in May 2024",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HK_STD_%E6%B8%AF%E9%90%B5_MTR_%E5%A4%A7%E5%9C%8D%E7%AB%99_Tai_Wai_Station_shop_food_%E7%88%AD%E9%AE%AE_Sushi_Take-Away_May_2024_R12S_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/HK_STD_%E6%B8%AF%E9%90%B5_MTR_%E5%A4%A7%E5%9C%8D%E7%AB%99_Tai_Wai_Station_shop_food_%E7%88%AD%E9%AE%AE_Sushi_Take-Away_May_2024_R12S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "fbc0ff4bafba2f96a217d8a01467b6f65a9e3acd",
+      "upload_timestamp": "2024-05-18T15:00:05Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/HK_STD_%E6%B8%AF%E9%90%B5_MTR_%E5%A4%A7%E5%9C%8D%E7%AB%99_Tai_Wai_Station_shop_food_%E7%88%AD%E9%AE%AE_Sushi_Take-Away_May_2024_R12S_01.jpg/1280px-HK_STD_%E6%B8%AF%E9%90%B5_MTR_%E5%A4%A7%E5%9C%8D%E7%AB%99_Tai_Wai_Station_shop_food_%E7%88%AD%E9%AE%AE_Sushi_Take-Away_May_2024_R12S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 148477604,
+      "title": "File:HK STD \u6e2f\u9435 MTR \u5927\u570d\u7ad9 Tai Wai Station shop food \u722d\u9bae Sushi Take-Away May 2024 R12S 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:150585851",
+    "path": "data/phase3_external/150585851.jpg",
+    "source_class": "croissant",
+    "label": -1,
+    "kind": "unfamiliar",
+    "group": "415199ac40e4c1fd",
+    "fingerprints": {
+      "sha256": "589ca41830f09f0b34b4db646d471fcb84b3caef3a33f451aa194d0bb1f8f027",
+      "pixel_sha256": "35953ba6a6e85b43760c51cf6b2d4ce179fd30395fde206a718dd898a33d1322",
+      "dhash": "4693811585504376562",
+      "width": 1280,
+      "height": 1247
+    },
+    "sha256": "589ca41830f09f0b34b4db646d471fcb84b3caef3a33f451aa194d0bb1f8f027",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Merikanto",
+      "credit": "Own work",
+      "capture_date": "2024-07-21",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "January Rain of Middle East",
+      "page_url": "https://commons.wikimedia.org/wiki/File:January_Rain_Middle_East_1.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/January_Rain_Middle_East_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "7b2f46410b29d0a7b6a49b95ce5f83b8cb03f051",
+      "upload_timestamp": "2024-07-21T09:14:05Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/January_Rain_Middle_East_1.png/1280px-January_Rain_Middle_East_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 150585851,
+      "title": "File:January Rain Middle East 1.png"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:150585049",
+    "path": "data/phase3_external/150585049.jpg",
+    "source_class": "croissant",
+    "label": -1,
+    "kind": "unfamiliar",
+    "group": "415199ac40e4c1fd",
+    "fingerprints": {
+      "sha256": "fe18ff512a6787f20f3a0ae10c12f81553faf9011f0770b03ba1d985046033cc",
+      "pixel_sha256": "f5e0891ca1f703dda925346275242a86c46a7c9cebfa1dfaaa190dea2dc88801",
+      "dhash": "14512787972181750370",
+      "width": 1280,
+      "height": 1243
+    },
+    "sha256": "fe18ff512a6787f20f3a0ae10c12f81553faf9011f0770b03ba1d985046033cc",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Merikanto",
+      "credit": "Own work",
+      "capture_date": "2024-07-21",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "January Temperature of Middle East",
+      "page_url": "https://commons.wikimedia.org/wiki/File:January_Temperature_Middle_East_1.png",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/January_Temperature_Middle_East_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "fcb30f16f1437178f83c0fd87162278ef61212cf",
+      "upload_timestamp": "2024-07-21T08:39:52Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/January_Temperature_Middle_East_1.png/1280px-January_Temperature_Middle_East_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 150585049,
+      "title": "File:January Temperature Middle East 1.png"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:203102078",
+    "path": "data/phase3_external/203102078.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "239adc5d1af4f6a4",
+    "fingerprints": {
+      "sha256": "ab90c052e0fb6709f86ab4dc9cbb843b74457373189d1cf64181b84fcf51391d",
+      "pixel_sha256": "bc857af5c729c7fa9f276a4b06397cbee55badf9182c9c0c9d75d168843b5a3f",
+      "dhash": "3985584902893153173",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "ab90c052e0fb6709f86ab4dc9cbb843b74457373189d1cf64181b84fcf51391d",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Benreis",
+      "credit": "Own work",
+      "capture_date": "2024-06-05",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "SM-G990B",
+        "DateTime": "2024:06:05 15:04:34",
+        "DateTimeOriginal": "2024:06:05 15:04:34",
+        "DateTimeDigitized": "2024:06:05 15:04:34"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "The Leichlingen (Rhineland) Flower Bath (Bl\u00fctenbad) after its renovation in 2024.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCtenbad_Leichlingen_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Bl%C3%BCtenbad_Leichlingen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "e4a1325672028166ad1fa955ca4fd21aea60d467",
+      "upload_timestamp": "2026-11-11T15:32:37Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bl%C3%BCtenbad_Leichlingen_01.jpg/1280px-Bl%C3%BCtenbad_Leichlingen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203102078,
+      "title": "File:Bl\u00fctenbad Leichlingen 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:188522141",
+    "path": "data/phase3_external/188522141.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "80dbde430c1833e9",
+    "fingerprints": {
+      "sha256": "78c00cb2079035f5c6b2365d463f106bdb92b837f66ad03daa8d5512eabb9d5f",
+      "pixel_sha256": "5e31ff848cd00140894c8dbc136ff8e19dda187e58409ef986c3806bfbd31531",
+      "dhash": "8009062008342870890",
+      "width": 1280,
+      "height": 854
+    },
+    "sha256": "78c00cb2079035f5c6b2365d463f106bdb92b837f66ad03daa8d5512eabb9d5f",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dappasolomon001",
+      "credit": "Own work",
+      "capture_date": "2024-12-28",
+      "camera_metadata": {},
+      "capture_evidence": "page_declared_capture_date",
+      "description": "This is an image with the theme \"Rites and Rituals\" from:",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Signing_of_Marriage_Register_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Signing_of_Marriage_Register_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "dda78c48839205fc16990878f4b7cb9f0181a8bb",
+      "upload_timestamp": "2026-04-09T07:07:59Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Signing_of_Marriage_Register_01.jpg/1280px-Signing_of_Marriage_Register_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 188522141,
+      "title": "File:Signing of Marriage Register 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:175845072",
+    "path": "data/phase3_external/175845072.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "8ea5f9164e3c9895",
+    "fingerprints": {
+      "sha256": "b8f0609298709d24b82dab40f584ad4cdb814bc3d364a760999d87d601a410c0",
+      "pixel_sha256": "64ac9d6b26b5e78d4e9192bc8a30b9b850eead6723df2fdba6ab5eb31177d233",
+      "dhash": "15030436283926616714",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "b8f0609298709d24b82dab40f584ad4cdb814bc3d364a760999d87d601a410c0",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Southwold1966",
+      "credit": "Own work",
+      "capture_date": "2025-09-30",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPad",
+        "DateTime": "2025:09:23 13:02:00",
+        "DateTimeOriginal": "2025:09:23 13:02:00",
+        "DateTimeDigitized": "2025:09:23 13:02:00"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "==Summary==\n\n.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork{border:1px solid var(--border-color-base,#a2a9b1);background-color:var(--background-color-interactive-subtle,#f8f9fa);padding:5px;font-size:95%;border-spacing:2px;box-sizing:border-box;margin:0;width:100%;color:inherit}.mw-parser-output table.commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{vertical-align:top}.mw-parser-output table.commons-file-information-table>tbody>tr>td,.mw-parser-output table.commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:4px}.mw-parser-output .fileinfo-paramfield{background:#ccf;text-align:right;padding-right:0.4em;width:15%;font-weight:bold;color:inherit}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{border-top:0;padding-top:0;margin-top:-8px}@media only screen and (max-width:719px){.mw-parser-output table.commons-file-information-table,.mw-parser-output .commons-file-information-table .fileinfotpl-type-information,.mw-parser-output .commons-file-information-table .fileinfotpl-type-artwork{border-spacing:0;padding:0;word-break:break-word;width:100%!important}.mw-parser-output .commons-file-information-table>tbody,.mw-parser-output .fileinfotpl-type-information>tbody,.mw-parser-output .fileinfotpl-type-artwork>tbody{display:block}.mw-parser-output .commons-file-information-table>tbody>tr>td,.mw-parser-output .commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:0.2em 0.4em;text-align:left;text-align:start}.mw-parser-output .commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{display:flex;flex-direction:column}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{margin-top:-1px}.mw-parser-output table .fileinfo-paramfield{box-sizing:border-box;flex:1 0 100%;width:100%}}.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork,.mw-parser-output .fileinfo-paramfield{color:var(--color-base,#202122)}html.skin-theme-clientpref-night .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-night .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-os .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}}\n\n\nLays of the Scottish Cavaliers and other poems. With illustrations by Joseph Noel Paton, R. S. A., and Waller H. Paton.\n\n\n\nAuthor\n\n\nAytoun, William Edmondstone\n\n\n\nTitle\n\n\nLays of the Scottish Cavaliers and other poems. With illustrations by Joseph Noel Paton, R. S. A., and Waller H. Paton.\n\n\n\nObject type\nbook binding\n\n\n\nDate\n\n1863date QS:P571,+1863-00-00T00:00:00Z/9\n\n\n\nDimensions\n\n190 \u00d7 245 \u00d7 35 mm (7.48 \u00d7 9.64 \u00d7 1.37 in)\n\n\n\nCollection\n\nBritish Library\n\n\n\nAccession number\n\n\nC188b177\n\n\n\nPlace of creation\n\nEdinburgh and London: William Blackwood and Sons, 1863. 268p. Edinburgh: Printed by R. & R. Clark.\n\n\n\nNotes\n\nMany of the illustrations are signed with the monogram \u201cNP\u201d(JNP?), i.e. Joseph Noel Paton. In the \u2018List of Illustrations\u2019, the engravers are listed as: John Thompson, Dalziel, William James Linton, Thomas, Edmund Evans, Edward Whymper, Patterson, Green, Cooper, Adam.  Beige endpapers and pastedowns. The heraldic bookplate of de Beaumont is on the upper pastedown. He has noted on the upper endpaper verso: \u2018Blackwell Oxford PBFA 10.2003 \u00a3160\u2019. Beige endpapers and pastedowns. Gilt edges. Gilt turn-ins, with a \u2018zig-zag\u2019 pattern. Bevelled boards. Red Morocco. Both covers are blocked identically in gold and in relief. There is a border of repeating squares, each composed of four triangles. On each corner, a shield is blocked in gold with the heraldry picked out in relief. There is a motto blocked in a pennant beneath each shield. The mottos are: top left \u2013 \u2018in defense\u2019; top right: \u2018jamais arriere\u2019 (never behind); bottom left \u2013 \u2018n oubliez\u2019- (do not forget); bottom right \u2013\u2018recta sursum\u2019 (straight up). The inner central quatrefoil is delineated by three rules blocked in gold. At its head and its tail, a thistle and a fleur-de-lis are blocked in gold. On the centre, there are three crossed swords, with a gilt pennant having the motto picked out in relief: \u2018Nemo me impune lacessit\u2019 (No one provokes me with impunity). The spine is blocked in gold. At the head a crown and thistle are blocked. Beneath these, is the title: \u201c/ Lays/ of the/ Scottish/ Cavaliers/ by/ W. Aytoun./\u201d in \u2018medieval\u2019 lettering. In the middle of the spine a laurel wreath and a broken sword are blocked. Then the letters: \u201c/ Illustrated/ by/ J. Noel Paton./\u201d then a fleur-de-lis. At the tail is the imprint: \u201c/ Blackwood & Son/ Edinburgh & London/\u201d. Tipped in at the rear is a sale slip for a drawing by Noel Paton, entitled: \u201cTwo lovers in a garden\u201d. Written by de Beaumont on this slip: \u201cThis is the drawing in the Rupert Toovey sale E. Sussex 10th October 2001 with much else of Noel Paton from a descendent who lived locally. A group (of drawings in ink and in pencil) which I bought at the same sale are inserted in my copy of Aytoun\u2019s Lays of the Scottish Cavaliers, 1863.\u201d We can view the original drawing alongside the published version. The inserts are: page1 -  drawing for page header \u201cEdinburgh after Flodden\u201d; page 27 \u2013 pencil drawing for the header \u201cThe Execution of Montrose\u201d; page 48 \u2013 pencil drawing for the tail-piece of \u201cThe Execution of Montrose\u201d; page 49 \u2013 two pencil drawings to accompany the header for \u201cThe  Heart of the Bruce\u201d; page 51 & 52- four pencil/ ink drawings to accompany the tail-piece of \u201cThe Heart of the Bruce\u201d; page 69 \u2013 one ink drawing to accompany the header of \u201cThe Burial March of Dundee\u201d; facing page 122 \u201cThe Island of the Scots\u201d, a ink drawing for the tail-piece; page 138 a pencil drawing, recto, accompanying the header for \u201cCharles Edward at Versailles\u201d; ditto, page 138, showing de Beaumont\u2019s note on the verso of the drawing; page 163 \u2013 a pencil drawing of \u201cmonument of the statue, St. Peter\u2019s Rome\u201d; page 193 \u2013 an ink drawing for the title page of \u201cMiscellaneous Poems\u201d; page 214 \u2013 two drawings (ink and pencil?) accompanying the tail-piece of \u201cHermotimus\u201d; page 215 \u2013 one pencil drawing accompanying the poem \u201cOenone\u201d; page 231 \u2013 one pencil drawing accompanying the tail-piece for \u201cThe Burial Flower\u201d; [not paginated] an ink sketch for a header (unused?). The Sun (London newspaper) of 24 November 1863, page 1, col. 2, carries an advertisement by Blackwood: \u201c\u2026small 4to., printed on toned paper, bound in gilt cloth, 21s.\u201d Copies bound in morocco would have a higher purchase price. This book acquired with the generous assistance of the British Library Collections Trust. BL Legal deposit copy at shelf mark 2292.i.1 - Original upper cover used as a doublure, in a BM rebinding. Marbled edges. Red pebble grain cloth. There is a wide border of repeating squares, each composed of four triangles. On each corner, a shield is blocked in and a motto blocked in a pennant beneath each shield. The mottos are likely to be: top left \u2013 \u2018in defense\u2019; top right: \u2018jamais arriere\u2019 (never behind); bottom left \u2013 \u2018n oubliez\u2019- do not forger; bottom right \u2013\u2018recta sursum\u2019 (straight up). The inner central oval is delineated by three rules blocked in gold. At its head and its tail, a thistle and a fleur-de-lis are blocked in gold. On the centre, there are three crossed swords, with a gilt pennant having the motto picked out in relief: \u2018Nemo me impune lacessit\u2019 (No one provokes me with impunity). The British Museum de Beaumont copy is at reg. no. 1996,1104.2 It has a green Morocco binding. On the centre of each cover, the coat of arms of Scotland is blocked in gold, surmounted by a crown.\n\n\n\nReferences\n\nThe Library of the late Robin de Beaumont. Bonhams Auction Catalogue [online sale of 31 January 2024.] Lots 140 and 141.\n\n\n\nSource/Photographer\n\nBritish Library\n\n\n\nPermission(Reusing this file)\n\n\n\n\u00a0\n\nThis file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\n\n\nThe person who associated a work with this deed has dedicated the work to the public domain by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.enCC0Creative Commons Zero, Public Domain Dedicationfalsefalse",
+      "page_url": "https://commons.wikimedia.org/wiki/File:C188b177_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/C188b177_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "1556d2d67a906569997a4cb8b9e5445035301a99",
+      "upload_timestamp": "2025-09-30T10:24:48Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/C188b177_01.jpg/1280px-C188b177_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 175845072,
+      "title": "File:C188b177 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:172952472",
+    "path": "data/phase3_external/172952472.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "d2c5303b34354be3",
+    "fingerprints": {
+      "sha256": "442f080d2eefb3b158c67deaed4098545dc968ae2d107fa58a934c3bcaa946a6",
+      "pixel_sha256": "a6bab0d8e8288d8c7037bac74faf8df830d28274c8093caef5c352b1f0b5d31d",
+      "dhash": "10318645542085800219",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "442f080d2eefb3b158c67deaed4098545dc968ae2d107fa58a934c3bcaa946a6",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Southwold1966",
+      "credit": "Own work",
+      "capture_date": "2025-08-18",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPad",
+        "DateTime": "2025:08:14 10:58:45",
+        "DateTimeOriginal": "2025:08:14 10:58:45",
+        "DateTimeDigitized": "2025:08:14 10:58:45"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "==Summary==\n\n.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork{border:1px solid var(--border-color-base,#a2a9b1);background-color:var(--background-color-interactive-subtle,#f8f9fa);padding:5px;font-size:95%;border-spacing:2px;box-sizing:border-box;margin:0;width:100%;color:inherit}.mw-parser-output table.commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{vertical-align:top}.mw-parser-output table.commons-file-information-table>tbody>tr>td,.mw-parser-output table.commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:4px}.mw-parser-output .fileinfo-paramfield{background:#ccf;text-align:right;padding-right:0.4em;width:15%;font-weight:bold;color:inherit}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{border-top:0;padding-top:0;margin-top:-8px}@media only screen and (max-width:719px){.mw-parser-output table.commons-file-information-table,.mw-parser-output .commons-file-information-table .fileinfotpl-type-information,.mw-parser-output .commons-file-information-table .fileinfotpl-type-artwork{border-spacing:0;padding:0;word-break:break-word;width:100%!important}.mw-parser-output .commons-file-information-table>tbody,.mw-parser-output .fileinfotpl-type-information>tbody,.mw-parser-output .fileinfotpl-type-artwork>tbody{display:block}.mw-parser-output .commons-file-information-table>tbody>tr>td,.mw-parser-output .commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:0.2em 0.4em;text-align:left;text-align:start}.mw-parser-output .commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{display:flex;flex-direction:column}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{margin-top:-1px}.mw-parser-output table .fileinfo-paramfield{box-sizing:border-box;flex:1 0 100%;width:100%}}.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork,.mw-parser-output .fileinfo-paramfield{color:var(--color-base,#202122)}html.skin-theme-clientpref-night .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-night .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-os .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}}\n\n\nEarly English Poems. Chaucer to Pope. Chiefly Unabridged. Illustrated with upwards of one hundred engravings on wood, from drawings by eminent artists.\n\n\n\nTitle\n\n\nEarly English Poems. Chaucer to Pope. Chiefly Unabridged. Illustrated with upwards of one hundred engravings on wood, from drawings by eminent artists.\n\n\n\nObject type\nbook binding\n\n\n\nDate\n\n1863date QS:P571,+1863-00-00T00:00:00Z/9\n\n\n\nDimensions\n\n170 \u00d7 230 \u00d7 30 mm (6.69 \u00d7 9.05 \u00d7 1.18 in)\n\n\n\nCollection\n\nBritish Library\n\n\n\nAccession number\n\n\nC188a806\n\n\n\nPlace of creation\n\nLondon: Sampson Low, Son & Co. 47, Ludgate Hill, 1863. London: R. Clay, Son and Taylor, printers. The monogram of Joseph Cundall is printed on the title page verso. xii, 308p.\n\n\n\nNotes\n\nThe heraldic bookplate of Robin de Beaumont is on the upper pastedown. In the [List of] Illustrations, the illustrators are given as (full names, where discoverable): George Thomas [i.e. possibly George Housman Thomas], Friedrich Wilhelm Keyl, Julian Portch, Edmund Morison Wimperis, Felix Darley, Myles Birket Foster, John Gilbert, J. H. Hill, Thomas Creswick, Joseph Wolf, John Callcott Horsley, Frederick Tayler, Richard Redgrave, Joseph Nash, Frederick Pickersgill, C. Stonehouse, Charles West Cope, Henry James Townsend, M.A. Madot [i.e. possibly Adolphus M. Madot], Edward Duncan, Henry Warren, Eleanor Vere Boyle. The illustration on page 307 is after E. V. Boyle, captioned: \u2018And boys in flow\u2019ry bands the tiger lead\u2019. Yellow endpapers and pastedowns. Red Morocco. Both covers are blocked identically in gold and in relief. Small repeating motifs of 1. \u2018small crosses\u2019 2. Flower heads and stems are blocked between gold fillets on the borders. Most of the cover is blocked with a pattern of (rose?) flowers and stems, with small arabesques blocked above and below the central vignette. The centre is an arabesque shaped gold lettering-piece, with the title words\u201d/ Early/ English/ Poems/\u201d blocked din relief in \u2018double letters\u2019 within it. The spine is blocked in gold and in relief. At the head and at the tail, between pairs of gold fillets blocked across the spine, a repeating pattern of \u2018small squares\u2019 is blocked in gold. The same floral patterns as on both covers surround two arabesques on the spine. The upper arabesque is a gold lettering-piece and the title words:\u201d/ Early/ English/ Poems/\u201d are blocked in relief in \u2018double letters\u2019 within it. The arabesque blocked on the lower half of the spine has small floral decorations and geometric patterns picked out in relief within it. Signed with the initial \u201cW\u201d (possibly Albert Henry Warren) in gold, within the single floral motif near the tail. This book acquired with the generous assistance of the British Library Collections Trust.  Another copy (probably) of this work is at British Library shelf mark C109d2   The British Museum P&D copy is at reg. no. 1996,1104.13 The BM copy is bound in blue morocco horizontal-grain cloth. There are numerous advertisements in newspapers published in 1863, for the edition bound in cloth, with one guinea/ 21s frequently being cited as the sale price. A binding in Morocco would be for sale at a higher price than on guinea. Tipped in at the end are details of five other copies of this work, each from a bookseller\u2019s catalogue dated from 1.1967 to 1.2009.\n\n\n\nReferences\n\nBall, Douglas. Victorian publishers\u2019 bindings. London, Library Association, 1985, p.166. McLean, Ruari. Victorian publishers\u2019 book-bindings in cloth and leather. London, Gordon Fraser, 1974, p. 95. The Library of the late Robin de Beaumont. Bonhams Auction Catalogue [online sale of 31 January 2024.] Lots 140& 141.\n\n\n\nSource/Photographer\n\nBritish Library\n\n\n\nPermission(Reusing this file)\n\n\n\n\u00a0\n\nThis file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\n\n\nThe person who associated a work with this deed has dedicated the work to the public domain by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.enCC0Creative Commons Zero, Public Domain Dedicationfalsefalse",
+      "page_url": "https://commons.wikimedia.org/wiki/File:C188a806_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/C188a806_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "0b94bb2824afcf8cb71fb9069ebe895f7f60f342",
+      "upload_timestamp": "2025-08-18T11:25:28Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/C188a806_01.jpg/1280px-C188a806_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 172952472,
+      "title": "File:C188a806 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:163100989",
+    "path": "data/phase3_external/163100989.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "e47604a9ef2e9ec8",
+    "fingerprints": {
+      "sha256": "ff4b9dba6cb7fa3f441b8231742541070414bf15246872d92f26abbe0eeec909",
+      "pixel_sha256": "1c9a264c2f19686f0a4d61bd2840beec3d4d59b1c9a3336f5c08f1d24a6435f9",
+      "dhash": "10376664374664311167",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "ff4b9dba6cb7fa3f441b8231742541070414bf15246872d92f26abbe0eeec909",
+    "provenance": {
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Southwold1966",
+      "credit": "Own work",
+      "capture_date": "2025-04-02",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPad",
+        "DateTime": "2025:03:24 10:52:56",
+        "DateTimeOriginal": "2025:03:24 10:52:56",
+        "DateTimeDigitized": "2025:03:24 10:52:56"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "==Summary==\n\n.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork{border:1px solid var(--border-color-base,#a2a9b1);background-color:var(--background-color-interactive-subtle,#f8f9fa);padding:5px;font-size:95%;border-spacing:2px;box-sizing:border-box;margin:0;width:100%;color:inherit}.mw-parser-output table.commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{vertical-align:top}.mw-parser-output table.commons-file-information-table>tbody>tr>td,.mw-parser-output table.commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:4px}.mw-parser-output .fileinfo-paramfield{background:#ccf;text-align:right;padding-right:0.4em;width:15%;font-weight:bold;color:inherit}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{border-top:0;padding-top:0;margin-top:-8px}@media only screen and (max-width:719px){.mw-parser-output table.commons-file-information-table,.mw-parser-output .commons-file-information-table .fileinfotpl-type-information,.mw-parser-output .commons-file-information-table .fileinfotpl-type-artwork{border-spacing:0;padding:0;word-break:break-word;width:100%!important}.mw-parser-output .commons-file-information-table>tbody,.mw-parser-output .fileinfotpl-type-information>tbody,.mw-parser-output .fileinfotpl-type-artwork>tbody{display:block}.mw-parser-output .commons-file-information-table>tbody>tr>td,.mw-parser-output .commons-file-information-table>tbody>tr>th,.mw-parser-output .fileinfotpl-type-information>tbody>tr>td,.mw-parser-output .fileinfotpl-type-information>tbody>tr>th,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>td,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr>th{padding:0.2em 0.4em;text-align:left;text-align:start}.mw-parser-output .commons-file-information-table>tbody>tr,.mw-parser-output .fileinfotpl-type-information>tbody>tr,.mw-parser-output .fileinfotpl-type-artwork>tbody>tr{display:flex;flex-direction:column}.mw-parser-output .commons-file-information-table+table.commons-file-information-table,.mw-parser-output .commons-file-information-table+div.commons-file-information-table>table{margin-top:-1px}.mw-parser-output table .fileinfo-paramfield{box-sizing:border-box;flex:1 0 100%;width:100%}}.mw-parser-output table.commons-file-information-table,.mw-parser-output .fileinfotpl-type-information,.mw-parser-output .fileinfotpl-type-artwork,.mw-parser-output .fileinfo-paramfield{color:var(--color-base,#202122)}html.skin-theme-clientpref-night .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-night .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .fileinfo-paramfield{background:#2a2a5c;color:white}html.skin-theme-clientpref-os .mw-parser-output .fileinfotpl-type-artwork tbody>tr>th[style*=\"#ccf\"]{background-color:#2a2a5c!important;color:white}}\n\n\nThe four gardens.\n\n\n\nAuthor\n\n\nHandasyde [pseud. i. e. Emily Handasyde Buchanan]\n\n\n\nTitle\n\n\nThe four gardens.\n\n\n\nObject type\nbook binding\n\n\n\nDate\n\n1924date QS:P571,+1924-00-00T00:00:00Z/9\n\n\n\nDimensions\n\n144 \u00d7 200 \u00d7 25 mm (5.66 \u00d7 7.87 \u00d7 0.98 in)\n\n\n\nCollection\n\nBritish Library\n\n\n\nAccession number\n\n\nC188a743\n\n\n\nPlace of creation\n\nLondon: G. T. Foulis & Company, Limited, 91, Gt. Russell Street [1924]. Edinburgh: Printed by Neill and Co., Ltd. 181p. \u201cWith four illustrations in colour from pastel by Mary G. W. Wilson [i.e. Mary Georgina Wade Wilson]\u201d\n\n\n\nNotes\n\nThe plates are mounted on grey backing paper, with printed captions. Inscribed on the upper endpaper recto: \u201c[To] Robin the flower of all gardens from Ruari [Maclean] May 1872 [sic]\u201d. Also inscribed is: Una Miller from C. L. M.(?) xmas 1925\u201d. Tipped in is a bookseller\u2019s entry for another copy, for sale by Offa\u2019s Dyke, Ludlow, 1.78. On verso of the title page: \u201cNew and revised edition published August nineteen twenty-four\u201d. Yellow dyed top edge. Lightly ploughed foredge and tail. White/ cream endpapers and pastedowns. The rectangular bookplate of Robin de Beaumont is on the upper pastedown. White paper over boards. The lower cover has the Foulis device of a cockerel standing on a bush, bottom right. The upper cover is after J. W. Simpson [i.e. Joseph William Simpson], featuring a pair of garden gates, with a standard rose planted between them. The lettering below the illustration is: \u201c/ The four/ gardens/ \u2018Handasyde\u2019/ [signed by ] Simpson]\u201d. At the head of the spine, the lettering is: \u201c/ The/ four/ gard-/ens/ Hand-/ asyde/\u201d, with \u201cFoulis\u201d printed at the tail. This book acquired with the generous assistance of the British Library Collections Trust.  \n\nAnother copy (probably) of this work is at British Library shelf mark 07030de31\n\n\n\nReferences\n\nThe Library of the late Robin de Beaumont. Bonhams Auction Catalogue [online sale of 31 January 2024.] Lot 53. Ian Elfick and Paul Harris, T.N. Foulis. The History and Bibliography of an Edinburgh Publishing House, 1998, no. 127\nTN Foulis https://en.wikipedia.org/wiki/T._N._Foulis \n\nGlasgow life:  https://libcat.csglasgow.org/web/arena/foulis\n\n\n\nSource/Photographer\n\nBritish Library\n\n\n\nPermission(Reusing this file)\n\n\n\n\u00a0\n\nThis file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.\n\n\nThe person who associated a work with this deed has dedicated the work to the public domain by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\nhttp://creativecommons.org/publicdomain/zero/1.0/deed.enCC0Creative Commons Zero, Public Domain Dedicationfalsefalse",
+      "page_url": "https://commons.wikimedia.org/wiki/File:C188a743_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/C188a743_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "2786053b0f8aa2e62eeb23e66ee846c25dbdab04",
+      "upload_timestamp": "2025-04-02T13:38:45Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/C188a743_01.jpg/1280px-C188a743_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 163100989,
+      "title": "File:C188a743 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:159438490",
+    "path": "data/phase3_external/159438490.jpg",
+    "source_class": "flower",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "ff1363666ad3f5ee",
+    "fingerprints": {
+      "sha256": "466dcfb3f8ef7d7352e07b4eb1e85d9f0b72d3a628c65aef0fa9f9a4b895faf3",
+      "pixel_sha256": "6f34382949086c387922929b277e17711f151fb50db6debee3a6b234696e09b2",
+      "dhash": "2441310081210202225",
+      "width": 1280,
+      "height": 932
+    },
+    "sha256": "466dcfb3f8ef7d7352e07b4eb1e85d9f0b72d3a628c65aef0fa9f9a4b895faf3",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jules Verne Times Two",
+      "credit": "Own work\nhttp://julesvernex2.com",
+      "capture_date": "2024-03-30",
+      "camera_metadata": {
+        "Make": "SONY",
+        "Model": "ILCE-7RM5",
+        "DateTime": "2025:02:09 17:52:21",
+        "DateTimeOriginal": "2024:03:30 10:07:48",
+        "DateTimeDigitized": "2024:03:30 10:07:48"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Cape marguerites (Dimorphotheca ecklonis) after it rained, Ponte de Sor, Portugal (approx. GPS location)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cape_marguerites_(Dimorphotheca_ecklonis)_after_it_rained,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cape_marguerites_%28Dimorphotheca_ecklonis%29_after_it_rained%2C_Ponte_de_Sor%2C_Portugal_%28approx._GPS_location%29_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "76a1c0bce22eca9b41023011cb07e4c10d2963d1",
+      "upload_timestamp": "2025-02-09T17:53:01Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Cape_marguerites_%28Dimorphotheca_ecklonis%29_after_it_rained%2C_Ponte_de_Sor%2C_Portugal_%28approx._GPS_location%29_julesvernex2.jpg/1280px-Cape_marguerites_%28Dimorphotheca_ecklonis%29_after_it_rained%2C_Ponte_de_Sor%2C_Portugal_%28approx._GPS_location%29_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 159438490,
+      "title": "File:Cape marguerites (Dimorphotheca ecklonis) after it rained, Ponte de Sor, Portugal (approx. GPS location) julesvernex2.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:192126535",
+    "path": "data/phase3_external/192126535.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "2f1f6a3968024c57",
+    "fingerprints": {
+      "sha256": "0803abf7e6bd8ea1284e0bd8c6ee469ce7abc5cc9d1a7d9f741254e31aab7e70",
+      "pixel_sha256": "bf9a76752f63784eb6d8bdf40fcf7feaaca65839d724774e992c896865a0e1a1",
+      "dhash": "1298559568112061441",
+      "width": 1280,
+      "height": 853
+    },
+    "sha256": "0803abf7e6bd8ea1284e0bd8c6ee469ce7abc5cc9d1a7d9f741254e31aab7e70",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Owen Higgins",
+      "credit": "Own work",
+      "capture_date": "2026-05-16",
+      "camera_metadata": {
+        "Make": "Canon",
+        "Model": "Canon EOS 20D",
+        "DateTime": "2026:05:16 16:10:59",
+        "DateTimeOriginal": "2026:05:16 16:10:59",
+        "DateTimeDigitized": "2026:05:16 16:10:59"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Helga Larsens Plads in Vanl\u00f8se, Copenhagen. Part of the recycling station in the square is shown. The square was originally a turning loop for tram line 1, then the bus line which replaced it, then was converted to car parking. In 2009 the square (previously unnamed) was named after the Danish politician Helga Larsen, and in 2024-2025 the square was converted to a green public space with a recycling station,  giving its current appearance.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Helga_Larsens_Plads_03.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Helga_Larsens_Plads_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "3d3d75c97b85bc6e61a2f239d797bb56effc3c0d",
+      "upload_timestamp": "2026-05-16T16:45:34Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Helga_Larsens_Plads_03.jpg/1280px-Helga_Larsens_Plads_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 192126535,
+      "title": "File:Helga Larsens Plads 03.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:192126534",
+    "path": "data/phase3_external/192126534.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "2f1f6a3968024c57",
+    "fingerprints": {
+      "sha256": "6ed911a3c1daeb39c72da68a4196032340184474ee6917e9d678c8c4582368b7",
+      "pixel_sha256": "04212c2179f8622e83d18dad17a639ced47cd87d22b1c06af78e2ea5f23d6390",
+      "dhash": "13946295547550974737",
+      "width": 1280,
+      "height": 853
+    },
+    "sha256": "6ed911a3c1daeb39c72da68a4196032340184474ee6917e9d678c8c4582368b7",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Owen Higgins",
+      "credit": "Own work",
+      "capture_date": "2026-05-16",
+      "camera_metadata": {
+        "Make": "Canon",
+        "Model": "Canon EOS 20D",
+        "DateTime": "2026:05:16 16:07:50",
+        "DateTimeOriginal": "2026:05:16 16:07:50",
+        "DateTimeDigitized": "2026:05:16 16:07:50"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Helga Larsens Plads in Vanl\u00f8se, Copenhagen. The view looks in to the square off of Jydeholmen. The square was originally a turning loop for tram line 1, then the bus line which replaced it, then was converted to car parking. In 2009 the square (previously unnamed) was named after the Danish politician Helga Larsen, and in 2024-2025 the square was converted to a green public space with a recycling station,  giving its current appearance.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Helga_Larsens_Plads_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Helga_Larsens_Plads_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "3ea472b1767cacb070d8c36f4874c497dbcfa92c",
+      "upload_timestamp": "2026-05-16T16:45:34Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Helga_Larsens_Plads_01.jpg/1280px-Helga_Larsens_Plads_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 192126534,
+      "title": "File:Helga Larsens Plads 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:184243422",
+    "path": "data/phase3_external/184243422.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "f3d4dd4bc298da2a",
+    "fingerprints": {
+      "sha256": "aadce9c4bd4c32621e1a90c47e1e173a342d786f94a7fd7ce8d8c41f8060b5c8",
+      "pixel_sha256": "cc59140d9fca35d9c7ce63fa8bd63e7a5c70dfc7ebac6c69e0786afbaf47e240",
+      "dhash": "3583383970277223032",
+      "width": 1280,
+      "height": 720
+    },
+    "sha256": "aadce9c4bd4c32621e1a90c47e1e173a342d786f94a7fd7ce8d8c41f8060b5c8",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "GabrielleMerk",
+      "credit": "Own work",
+      "capture_date": "2024-10-30",
+      "camera_metadata": {
+        "Make": "Panasonic",
+        "Model": "DMC-FZ150",
+        "DateTimeOriginal": "2024:10:30 10:01:36",
+        "DateTimeDigitized": "2024:10:30 10:01:36"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Pumpiers Sursassiala and Swiss Rega provides rescue at an accident on the Oberalp Pass near Tschamut, as car breaks through barrier.\nOn Wednesday, a car came off the main road at the Oberalppass and rolled over several times. The driver was seriously injured.\n\nThe 60-year-old drove at 09.15 on the Oberalpstrasse H19 from the pass height downhill in the direction of Sedrun. In a left turn above Chamut, his car collided with the right-handed Grisons fence and then plunged about 30 meters down a slope. Workers of a nearby construction site secured the car against another crash and provided first aid. Ten members of the Sursassiala road rescue, who together with the Rega crew and the rescue service Surselva, were assisting in the rescue service. After the emergency medical care on site, he was flown to the cantonal hospital in Graub\u00fcnden to Chur. The cantonal police of Graub\u00fcnden is investigating the exact course of the accident.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Oberalppass_Accident.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Oberalppass_Accident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "2735218062e839a553fb57d8bbba4e15ed0eeaea",
+      "upload_timestamp": "2026-02-16T16:25:29Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Oberalppass_Accident.jpg/1280px-Oberalppass_Accident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 184243422,
+      "title": "File:Oberalppass Accident.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:180449354",
+    "path": "data/phase3_external/180449354.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "5326ad4c21cdce40",
+    "fingerprints": {
+      "sha256": "9b91542ec986051de579f99c779e911e77835a0a23af7bf4757c78de865c047a",
+      "pixel_sha256": "b9426b9e59adea383c58236ade4e9ef91f627f4b88b3e2053e9468b36275cf31",
+      "dhash": "10557564551764833959",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "9b91542ec986051de579f99c779e911e77835a0a23af7bf4757c78de865c047a",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Roy Zuo",
+      "credit": "Own work",
+      "capture_date": "2025-12-20",
+      "camera_metadata": {
+        "Make": "motorola",
+        "Model": "moto g54 5G",
+        "DateTime": "2025:12:20 17:45:13",
+        "DateTimeOriginal": "2025:12:20 17:45:13",
+        "DateTimeDigitized": "2025:12:20 17:45:13"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "One year after the car attack at Magdeburg Christmas market, citizens mourn and remember the victims.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:(202512)_1st_anniversary_of_Magdeburg_car_attack_22.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%28202512%29_1st_anniversary_of_Magdeburg_car_attack_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "48acd0c3101c9effd181361022faaa1e2c56fa6a",
+      "upload_timestamp": "2025-12-21T15:41:25Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%28202512%29_1st_anniversary_of_Magdeburg_car_attack_22.jpg/1280px-%28202512%29_1st_anniversary_of_Magdeburg_car_attack_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 180449354,
+      "title": "File:(202512) 1st anniversary of Magdeburg car attack 22.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:177939101",
+    "path": "data/phase3_external/177939101.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "a529578e05dd71d0",
+    "fingerprints": {
+      "sha256": "01c145887fa120c07118ea3637222cf7950f9527d5cf3c150045759f8ca3faa4",
+      "pixel_sha256": "14ec74d3fb2cfc592b8b775d674b0f1a0953cf4e1cb36ee8960367a6094a341e",
+      "dhash": "2409105513704760099",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "01c145887fa120c07118ea3637222cf7950f9527d5cf3c150045759f8ca3faa4",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Rundvald",
+      "credit": "Own work",
+      "capture_date": "2024-08-25",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone SE (3rd generation)",
+        "DateTime": "2025:11:06 13:17:43",
+        "DateTimeOriginal": "2024:08:25 18:52:11"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A charming yellow Renault 4 Plein-Air torpedo.\nThis leisure car, perfect for the beach or the countryside, appeared on May 15, 1968. It's a Renault 4 convertible built on the R1123 chassis and features the trim of the \"Parisienne,\" which was discontinued at the same time. Its engine is the 5CV (type 800-01) with a displacement of 845 cc.\nThe conversion was carried out by Sinpar, a company that had been manufacturing Torpedo versions of the Renault 4 (based on the 4L van) since the summer of 1964, and which heavily inspired the Plein-Air. Sinpar is also well-known for manufacturing and fitting four-wheel-drive kits to the 4L since 1962, as well as to the Estafette van.\nThe conversion of a Renault 4 into a Plein-Air only affects the bodywork; the modifications include:\n- the upper part of the windshield\n- the adaptation of side panels to ensure a rigid connection between the front and rear pillars due to the removal of the doors\n- the cutting of the two quarter panels and the trunk lid\n- the adaptation of a folding soft top\nTo maintain the rigidity of the chassis and prevent body deformation, reinforcements and gussets are added to the assembly.\nThe primary color used for the Plein-Air is white (322). However, it was available in other shades, such as the yellow of this example, red, orange (345), and garden green (907), although it's difficult to know if all these colors were originally offered. It's also very difficult to say how many Plein-Airs were produced, as there are few records. The only certainty, based on serial numbers, is that at least 563 were made, as this is the highest production number among the few dozen surviving Plein-Airs listed on the website www.renault4pleinair.com by Tim Koster.\nFrom 1968 onwards, Renault sold all the parts necessary for repairing the Renault 4 Plein-Air. There was an addendum to the Renault repair manual specifically for the Plein-Air, as well as a spare parts catalog (PR808).\nIt is important to note that a Plein-Air produced by Sinpar must be an R1123 model (5 hp) and must also have its small, round, numbered \"Torp\u00e9do Sinpar Plein Air\" plaque positioned next to the Renault manufacturer's plate. If these two conditions are not met, it is not a \"genuine\" Plein-Air.\nThe Plein-Air was ultimately produced in very small numbers and quietly disappeared from the catalog around April 1970. Its high price (8,990 francs in 1968 and 1969, and 9,800 francs in 1970), as well as its launch in May 1968, certainly explain the commercial failure of this otherwise charming model. For comparison, the \"Parisienne\" R1123 was sold for 6,780 francs in 1968.\nThis short-lived car could, however, be reproduced by hand by modifying a standard Renault 4L well after 1970, as Renault sold the body conversion kit and a workshop manual describing the installation. In this case, it is only a replica, and not road-legal at that.\n\nThe yellow model shown here is a kit rather than the genuine Sinpar. It features the black plastic grille that appeared in 1974, a black plastic air vent under the windshield, and rectangular turn signals incorporating the position lights (thus replacing its small round turn signals at the front and the position lights placed on the front wings), both of which appeared in 1977.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Renault-4-Plein-Air-Torpedo-Sinpar-jaune-03-byRundvald.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Renault-4-Plein-Air-Torpedo-Sinpar-jaune-03-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "7d84dd26b284d7d42a200ed85e1f234834528fd4",
+      "upload_timestamp": "2025-11-06T14:37:06Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Renault-4-Plein-Air-Torpedo-Sinpar-jaune-03-byRundvald.jpg/1280px-Renault-4-Plein-Air-Torpedo-Sinpar-jaune-03-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 177939101,
+      "title": "File:Renault-4-Plein-Air-Torpedo-Sinpar-jaune-03-byRundvald.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:177939100",
+    "path": "data/phase3_external/177939100.jpg",
+    "source_class": "car",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "a529578e05dd71d0",
+    "fingerprints": {
+      "sha256": "3f043bd452efd9a6c7126cb2b2930712eea287ba35cebd17e57811002da10965",
+      "pixel_sha256": "b3daf60d6efcc69852b046f1cde3413e820fd33443ea2dd8efc10297e0f53314",
+      "dhash": "7847127153659672482",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "3f043bd452efd9a6c7126cb2b2930712eea287ba35cebd17e57811002da10965",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Rundvald",
+      "credit": "Own work",
+      "capture_date": "2024-08-25",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone SE (3rd generation)",
+        "DateTime": "2025:11:06 13:34:24",
+        "DateTimeOriginal": "2024:08:25 18:51:57"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "A charming yellow Renault 4 Plein-Air torpedo.\nThis leisure car, perfect for the beach or the countryside, appeared on May 15, 1968. It's a Renault 4 convertible built on the R1123 chassis and features the trim of the \"Parisienne,\" which was discontinued at the same time. Its engine is the 5CV (type 800-01) with a displacement of 845 cc.\nThe conversion was carried out by Sinpar, a company that had been manufacturing Torpedo versions of the Renault 4 (based on the 4L van) since the summer of 1964, and which heavily inspired the Plein-Air. Sinpar is also well-known for manufacturing and fitting four-wheel-drive kits to the 4L since 1962, as well as to the Estafette van.\nThe conversion of a Renault 4 into a Plein-Air only affects the bodywork; the modifications include:\n- the upper part of the windshield\n- the adaptation of side panels to ensure a rigid connection between the front and rear pillars due to the removal of the doors\n- the cutting of the two quarter panels and the trunk lid\n- the adaptation of a folding soft top\nTo maintain the rigidity of the chassis and prevent body deformation, reinforcements and gussets are added to the assembly.\nThe primary color used for the Plein-Air is white (322). However, it was available in other shades, such as the yellow of this example, red, orange (345), and garden green (907), although it's difficult to know if all these colors were originally offered. It's also very difficult to say how many Plein-Airs were produced, as there are few records. The only certainty, based on serial numbers, is that at least 563 were made, as this is the highest production number among the few dozen surviving Plein-Airs listed on the website www.renault4pleinair.com by Tim Koster.\nFrom 1968 onwards, Renault sold all the parts necessary for repairing the Renault 4 Plein-Air. There was an addendum to the Renault repair manual specifically for the Plein-Air, as well as a spare parts catalog (PR808).\nIt is important to note that a Plein-Air produced by Sinpar must be an R1123 model (5 hp) and must also have its small, round, numbered \"Torp\u00e9do Sinpar Plein Air\" plaque positioned next to the Renault manufacturer's plate. If these two conditions are not met, it is not a \"genuine\" Plein-Air.\nThe Plein-Air was ultimately produced in very small numbers and quietly disappeared from the catalog around April 1970. Its high price (8,990 francs in 1968 and 1969, and 9,800 francs in 1970), as well as its launch in May 1968, certainly explain the commercial failure of this otherwise charming model. For comparison, the \"Parisienne\" R1123 was sold for 6,780 francs in 1968.\nThis short-lived car could, however, be reproduced by hand by modifying a standard Renault 4L well after 1970, as Renault sold the body conversion kit and a workshop manual describing the installation. In this case, it is only a replica, and not road-legal at that.\n\nThe yellow model shown here is a kit rather than the genuine Sinpar. It features the black plastic grille that appeared in 1974, a black plastic air vent under the windshield, and rectangular turn signals incorporating the position lights (thus replacing its small round turn signals at the front and the position lights placed on the front wings), both of which appeared in 1977.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Renault-4-Plein-Air-Torpedo-Sinpar-jaune-02-byRundvald.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Renault-4-Plein-Air-Torpedo-Sinpar-jaune-02-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "3507cc16260f5eddc2650c475afd6f69e700429d",
+      "upload_timestamp": "2025-11-06T14:37:04Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Renault-4-Plein-Air-Torpedo-Sinpar-jaune-02-byRundvald.jpg/1280px-Renault-4-Plein-Air-Torpedo-Sinpar-jaune-02-byRundvald.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 177939100,
+      "title": "File:Renault-4-Plein-Air-Torpedo-Sinpar-jaune-02-byRundvald.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:203153693",
+    "path": "data/phase3_external/203153693.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "042344b152d698f8",
+    "fingerprints": {
+      "sha256": "9020955dab426ff77723c03eac999609c00a3c8e1005eab8f955326bc7dab040",
+      "pixel_sha256": "b7628376427d088be4e3a89e62e91e3561085f9f41e39d9e9425abee199927b4",
+      "dhash": "5624467202872657446",
+      "width": 1280,
+      "height": 720
+    },
+    "sha256": "9020955dab426ff77723c03eac999609c00a3c8e1005eab8f955326bc7dab040",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ciara N\u00ed Riain",
+      "credit": "Own work",
+      "capture_date": "2024-01-04",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "SM-A515F",
+        "DateTime": "2024:01:04 08:33:43",
+        "DateTimeOriginal": "2024:01:04 08:33:43",
+        "DateTimeDigitized": "2024:01:04 08:33:43"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Bronze cat - a sculptural water pipe in Solg\u00e5rden, the terrace of Aarhus University's main building. The cat appears to be leaping out of the yellow-brock wall, head down, paws outstretched, ready to play with the water that comes out of the spout. Below it, a bronze basin to catch the water. In this image, there is no water. White snow covers the arched back of the cat and fills the basin. The terrace is covered in snow. There is snow on the ivy. Photo (c) Ciara N\u00ed Riain",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bronze_cat_Aarhus_snow_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bronze_cat_Aarhus_snow_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "dd49b87805fe66d04ef4cdfb053912720993ad99",
+      "upload_timestamp": "2026-11-12T17:21:29Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bronze_cat_Aarhus_snow_01.jpg/1280px-Bronze_cat_Aarhus_snow_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 203153693,
+      "title": "File:Bronze cat Aarhus snow 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:202730222",
+    "path": "data/phase3_external/202730222.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "096246b73bf5710d",
+    "fingerprints": {
+      "sha256": "812d342fe7f86cfa9d5c6c479ff1acfb3e6acddd334bc01067d9c61c4d9657f4",
+      "pixel_sha256": "0dd7c518dac1f0170eb0d6dc2eea78f5a7359cba91918300cc5566481daa31ce",
+      "dhash": "1102004376215365153",
+      "width": 1280,
+      "height": 853
+    },
+    "sha256": "812d342fe7f86cfa9d5c6c479ff1acfb3e6acddd334bc01067d9c61c4d9657f4",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Travis Zhang (traviszhang.com)",
+      "credit": "Own work",
+      "capture_date": "2026-11-01",
+      "camera_metadata": {
+        "Make": "NIKON CORPORATION",
+        "Model": "NIKON D850",
+        "DateTimeOriginal": "2026:11:01 17:40:57",
+        "DateTimeDigitized": "2026:11:01 17:40:57"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "The stepped concrete beams seen from the garden path. Museum of Anthropology at UBC, 6393 NW Marine Drive, Vancouver. Building designed by Arthur Erickson, opened in 1976; the reflecting pool, part of the original design by Erickson and landscape architect Cornelia Oberlander, was added in 2010. Photographed after the Great Hall seismic upgrade (reopened 2024).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Anthropology_at_UBC_-_stepped_beams_and_path.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Museum_of_Anthropology_at_UBC_-_stepped_beams_and_path.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "43515e092cb670d56a6ed851c17345b4a628ee6a",
+      "upload_timestamp": "2026-11-03T06:44:36Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Museum_of_Anthropology_at_UBC_-_stepped_beams_and_path.jpg/1280px-Museum_of_Anthropology_at_UBC_-_stepped_beams_and_path.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202730222,
+      "title": "File:Museum of Anthropology at UBC - stepped beams and path.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:202730221",
+    "path": "data/phase3_external/202730221.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "096246b73bf5710d",
+    "fingerprints": {
+      "sha256": "84878cdc6a6655bdce2422ad0f47b5387e5540a2683acff84d4d38b8ae27198c",
+      "pixel_sha256": "2a7901324a2e4847d987200287b94c0b9194b50f27af8d3a05fc1f5513a4fd57",
+      "dhash": "15281427864572175691",
+      "width": 1280,
+      "height": 1920
+    },
+    "sha256": "84878cdc6a6655bdce2422ad0f47b5387e5540a2683acff84d4d38b8ae27198c",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Travis Zhang (traviszhang.com)",
+      "credit": "Own work",
+      "capture_date": "2026-11-01",
+      "camera_metadata": {
+        "Make": "NIKON CORPORATION",
+        "Model": "NIKON D850",
+        "DateTimeOriginal": "2026:11:01 17:39:30",
+        "DateTimeDigitized": "2026:11:01 17:39:30"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Looking up at the paired concrete beams and the glazed wall of the Great Hall. Museum of Anthropology at UBC, 6393 NW Marine Drive, Vancouver. Building designed by Arthur Erickson, opened in 1976; the reflecting pool, part of the original design by Erickson and landscape architect Cornelia Oberlander, was added in 2010. Photographed after the Great Hall seismic upgrade (reopened 2024).",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Anthropology_at_UBC_-_concrete_beams_above_the_glazed_wall.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Museum_of_Anthropology_at_UBC_-_concrete_beams_above_the_glazed_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "2be4a7c630627977ab82b8170008b5f4b50a2d59",
+      "upload_timestamp": "2026-11-03T06:44:35Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Museum_of_Anthropology_at_UBC_-_concrete_beams_above_the_glazed_wall.jpg/1280px-Museum_of_Anthropology_at_UBC_-_concrete_beams_above_the_glazed_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202730221,
+      "title": "File:Museum of Anthropology at UBC - concrete beams above the glazed wall.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:202522719",
+    "path": "data/phase3_external/202522719.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "380c0ddcc4c1e83b",
+    "fingerprints": {
+      "sha256": "2340c9b622be29928de1af442d89dc79d5e56e9d91d1cca41619ffbdd2cd8be3",
+      "pixel_sha256": "d40634c53650fe0ede7708369f06416b5ebd94ebdca554746193387fb5f7c264",
+      "dhash": "2255797797099105567",
+      "width": 1280,
+      "height": 854
+    },
+    "sha256": "2340c9b622be29928de1af442d89dc79d5e56e9d91d1cca41619ffbdd2cd8be3",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Maja1407",
+      "credit": "Own work",
+      "capture_date": "2024-12-24",
+      "camera_metadata": {
+        "Make": "NIKON CORPORATION",
+        "Model": "NIKON D700",
+        "DateTime": "2026:10:31 11:42:07",
+        "DateTimeOriginal": "2024:12:24 21:01:13",
+        "DateTimeDigitized": "2024:12:24 21:01:13"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Built in 1926. Architect was Milutin Borisavljevi\u0107.It was a house of Predrag Nikoli\u0107 when it was built. Later, after WW2 it was a City Cometee SKJ. In 90s building served as a local bank. In early 2000s house was transformed into gallery and Cultural Center",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Vila_Nikoli%C4%87_-_Kulturni_centar_Para%C4%87in.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vila_Nikoli%C4%87_-_Kulturni_centar_Para%C4%87in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "857d4262898a64e3bd4d75a92b051379c557a4f2",
+      "upload_timestamp": "2026-10-31T11:03:30Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Vila_Nikoli%C4%87_-_Kulturni_centar_Para%C4%87in.jpg/1280px-Vila_Nikoli%C4%87_-_Kulturni_centar_Para%C4%87in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 202522719,
+      "title": "File:Vila Nikoli\u0107 - Kulturni centar Para\u0107in.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:198650712",
+    "path": "data/phase3_external/198650712.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "3d51657d78de506e",
+    "fingerprints": {
+      "sha256": "0e9c1fdd1f2bbbe41e8bc5ad2aefabf144bd574c08dac1865bd14e2a5aa0ded0",
+      "pixel_sha256": "23c7280b8cc24e227545ae5acd2ca9fac22dd2ada2c80ff64744ee15052d4533",
+      "dhash": "7622463860373904958",
+      "width": 1280,
+      "height": 1707
+    },
+    "sha256": "0e9c1fdd1f2bbbe41e8bc5ad2aefabf144bd574c08dac1865bd14e2a5aa0ded0",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "YosemiteYamper",
+      "credit": "Own work",
+      "capture_date": "2024-10-22",
+      "camera_metadata": {
+        "Make": "Apple",
+        "Model": "iPhone 12 Pro",
+        "DateTime": "2024:10:22 14:08:44",
+        "DateTimeOriginal": "2024:10:22 14:08:44",
+        "DateTimeDigitized": "2024:10:22 14:08:44"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Bronze statue of Finnish writer Annikki Kariniemi (1913\u20131984) on Aavasaksa in Ylitornio, Lapland, Finland. The monument was created by sculptor Ensio Sepp\u00e4nen and erected in 1990.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Annikki_Kariniemi_statue.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Annikki_Kariniemi_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "5bc8c545b9461e0c4d537f7d71f77edfa1071100",
+      "upload_timestamp": "2026-09-01T20:15:23Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Annikki_Kariniemi_statue.jpg/1280px-Annikki_Kariniemi_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 198650712,
+      "title": "File:Annikki Kariniemi statue.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:195116888",
+    "path": "data/phase3_external/195116888.jpg",
+    "source_class": "building",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "2f392f53a75511fb",
+    "fingerprints": {
+      "sha256": "d07e4206324ba6c5079441cad0b66e53724b24682e7d128f43c402e91eea479e",
+      "pixel_sha256": "d22595db1441ca66846e212d4b1493a20e2a9720eb404bf92f1c54ea11126131",
+      "dhash": "7016950404102688519",
+      "width": 1280,
+      "height": 2233
+    },
+    "sha256": "d07e4206324ba6c5079441cad0b66e53724b24682e7d128f43c402e91eea479e",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jules Verne Times Two",
+      "credit": "Own work\nhttps://julesvernex2.com",
+      "capture_date": "2024-02-13",
+      "camera_metadata": {
+        "Make": "FUJIFILM",
+        "Model": "X-H2S",
+        "DateTime": "2026:07:04 15:15:06",
+        "DateTimeOriginal": "2024:02:13 15:26:39",
+        "DateTimeDigitized": "2024:02:13 15:26:39"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Bull's-eye window with stained-glass insets and an architectural model in the foreground, Mellingen Room, Swiss National Museum, Zurich, Switzerland",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Bull%27s-eye_window_with_stained-glass_insets_and_an_architectural_model_in_the_foreground,_Mellingen_Room,_Swiss_National_Museum,_Zurich,_Switzerland_julesvernex2.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Bull%27s-eye_window_with_stained-glass_insets_and_an_architectural_model_in_the_foreground%2C_Mellingen_Room%2C_Swiss_National_Museum%2C_Zurich%2C_Switzerland_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "56f4db1bd60c0db31333a6bdb5f83355b356dda2",
+      "upload_timestamp": "2026-07-04T14:15:46Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bull%27s-eye_window_with_stained-glass_insets_and_an_architectural_model_in_the_foreground%2C_Mellingen_Room%2C_Swiss_National_Museum%2C_Zurich%2C_Switzerland_julesvernex2.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 195116888,
+      "title": "File:Bull's-eye window with stained-glass insets and an architectural model in the foreground, Mellingen Room, Swiss National Museum, Zurich, Switzerland julesvernex2.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:179176592",
+    "path": "data/phase3_external/179176592.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "6f990f3f02f2708a",
+    "fingerprints": {
+      "sha256": "3883ea44c02da93cb95b7326af6060385cc43a0396d75d9052cfd9edcb433f93",
+      "pixel_sha256": "90ac3f541d591838a087e0bbd0226657405cae91a973b79fc9a9b2c7821771da",
+      "dhash": "2118524829123361",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "3883ea44c02da93cb95b7326af6060385cc43a0396d75d9052cfd9edcb433f93",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ZemplinTemplar",
+      "credit": "Own work",
+      "capture_date": "2024-01-28",
+      "camera_metadata": {
+        "Make": "Panasonic",
+        "Model": "DMC-TZ7",
+        "DateTime": "2025:11:30 06:15:33",
+        "DateTimeOriginal": "2024:01:28 15:30:06",
+        "DateTimeDigitized": "2024:01:28 15:30:06"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "L\u00e1vka slobody (Freedom footbridge) street and footbridge in Michalovce - Pedestrian zone and cycle path of the street after 2022 reconstruction, winter (January 2024)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:L%C3%A1vka_slobody_(Freedom_footbridge)_street_and_footbridge_in_Michalovce_-_Pedestrian_zone_and_cycle_path_of_the_street_after_2022_reconstruction,_winter_(January_2024)_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/L%C3%A1vka_slobody_%28Freedom_footbridge%29_street_and_footbridge_in_Michalovce_-_Pedestrian_zone_and_cycle_path_of_the_street_after_2022_reconstruction%2C_winter_%28January_2024%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "63a434d5f365e3d37d9d43659a118f7ffad528ba",
+      "upload_timestamp": "2025-11-30T06:32:38Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/L%C3%A1vka_slobody_%28Freedom_footbridge%29_street_and_footbridge_in_Michalovce_-_Pedestrian_zone_and_cycle_path_of_the_street_after_2022_reconstruction%2C_winter_%28January_2024%29_01.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 179176592,
+      "title": "File:L\u00e1vka slobody (Freedom footbridge) street and footbridge in Michalovce - Pedestrian zone and cycle path of the street after 2022 reconstruction, winter (January 2024) 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:179176588",
+    "path": "data/phase3_external/179176588.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "6f990f3f02f2708a",
+    "fingerprints": {
+      "sha256": "67018802fb6523bb57f7b9fa3f479982b93c1a511ed10d5d3fa9c2b2e4447115",
+      "pixel_sha256": "303dca871ca2e727e4acf9f8b38674d0a19f7b6fb9e4d210e0b4c7799715e312",
+      "dhash": "17354360879557359897",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "67018802fb6523bb57f7b9fa3f479982b93c1a511ed10d5d3fa9c2b2e4447115",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ZemplinTemplar",
+      "credit": "Own work",
+      "capture_date": "2024-01-28",
+      "camera_metadata": {
+        "Make": "Panasonic",
+        "Model": "DMC-TZ7",
+        "DateTime": "2025:11:30 06:13:49",
+        "DateTimeOriginal": "2024:01:28 15:21:22",
+        "DateTimeDigitized": "2024:01:28 15:21:22"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Kostoln\u00e9 n\u00e1mestie (Church Square) in Michalovce - Pedestrian zone after 2022 reconstruction, signpost at western end, winter (January 2024)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kostoln%C3%A9_n%C3%A1mestie_(Church_Square)_in_Michalovce_-_Pedestrian_zone_after_2022_reconstruction,_signpost_at_western_end,_winter_(January_2024)_01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Kostoln%C3%A9_n%C3%A1mestie_%28Church_Square%29_in_Michalovce_-_Pedestrian_zone_after_2022_reconstruction%2C_signpost_at_western_end%2C_winter_%28January_2024%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "5a078fd84c2e691ecb1d9350ba92e1dfd359afee",
+      "upload_timestamp": "2025-11-30T06:32:35Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Kostoln%C3%A9_n%C3%A1mestie_%28Church_Square%29_in_Michalovce_-_Pedestrian_zone_after_2022_reconstruction%2C_signpost_at_western_end%2C_winter_%28January_2024%29_01.jpg/1280px-Kostoln%C3%A9_n%C3%A1mestie_%28Church_Square%29_in_Michalovce_-_Pedestrian_zone_after_2022_reconstruction%2C_signpost_at_western_end%2C_winter_%28January_2024%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 179176588,
+      "title": "File:Kostoln\u00e9 n\u00e1mestie (Church Square) in Michalovce - Pedestrian zone after 2022 reconstruction, signpost at western end, winter (January 2024) 01.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:149650631",
+    "path": "data/phase3_external/149650631.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "962c1edd39dca57f",
+    "fingerprints": {
+      "sha256": "7e0d3a30978dd2ad970c5789eec5b61003657303ce5f8759f468c328bd381a2c",
+      "pixel_sha256": "68824e4f2721dfcbfa2b5217b5a428958dc89dff24af7bbcb261dfef355e5065",
+      "dhash": "1373383351812452525",
+      "width": 1280,
+      "height": 960
+    },
+    "sha256": "7e0d3a30978dd2ad970c5789eec5b61003657303ce5f8759f468c328bd381a2c",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "PantheraLeo1359531",
+      "credit": "Own work",
+      "capture_date": "2024-06-23",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S23 Ultra",
+        "DateTime": "2024:06:23 18:42:09",
+        "DateTimeOriginal": "2024:06:23 13:01:34",
+        "DateTimeDigitized": "2024:06:23 13:01:34"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Bicycle event in Hofer Peuntweg on Sunday. Refreshments are served after a bike ride. Despite the focus on cycling, there were many motorized vehicles on site, including in the Netto parking lot.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130134cens.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130134cens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "adf2a411c4db388ef4d27c8e07b7cf3a499593e4",
+      "upload_timestamp": "2024-06-23T16:47:37Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130134cens.jpg/1280px-Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130134cens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 149650631,
+      "title": "File:Fahrradveranstaltung im Hofer Peuntweg 20240623 130134cens.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:149650629",
+    "path": "data/phase3_external/149650629.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "962c1edd39dca57f",
+    "fingerprints": {
+      "sha256": "eed62a917d7473766804bfe72cc7310d48f3e9c89ea120c7d9ace996788c9984",
+      "pixel_sha256": "263c607a01a47bc73db4503292a0c1a2c567bed501aa308ec45e5030b2b64943",
+      "dhash": "4000479060802598960",
+      "width": 1280,
+      "height": 693
+    },
+    "sha256": "eed62a917d7473766804bfe72cc7310d48f3e9c89ea120c7d9ace996788c9984",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "PantheraLeo1359531",
+      "credit": "Own work",
+      "capture_date": "2024-06-23",
+      "camera_metadata": {
+        "Make": "samsung",
+        "Model": "Galaxy S23 Ultra",
+        "DateTime": "2024:06:23 18:43:22",
+        "DateTimeOriginal": "2024:06:23 13:01:38",
+        "DateTimeDigitized": "2024:06:23 13:01:38"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Bicycle event in Hofer Peuntweg on Sunday. Refreshments are served after a bike ride. Despite the focus on cycling, there were many motorized vehicles on site, including in the Netto parking lot. Here is a textual guide.",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130138.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "4b4564d254a656e4c3f7f2e608bc6b0836e22716",
+      "upload_timestamp": "2024-06-23T16:48:56Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130138.jpg/1280px-Fahrradveranstaltung_im_Hofer_Peuntweg_20240623_130138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 149650629,
+      "title": "File:Fahrradveranstaltung im Hofer Peuntweg 20240623 130138.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:147385139",
+    "path": "data/phase3_external/147385139.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "1e6496279673c1dc",
+    "fingerprints": {
+      "sha256": "20561e20a46b700536929593de71d6c9d42b1b779ce9150e401e32da52d8f684",
+      "pixel_sha256": "ae99afcba51da307b2bba97f1e47d6b87353c99bbd46d92c67474e3e3466ee8d",
+      "dhash": "1358102883070931481",
+      "width": 1280,
+      "height": 1024
+    },
+    "sha256": "20561e20a46b700536929593de71d6c9d42b1b779ce9150e401e32da52d8f684",
+    "provenance": {
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "artist": "Matti Blume",
+      "credit": "Own work",
+      "capture_date": "2024-04-13",
+      "camera_metadata": {
+        "Make": "Canon",
+        "Model": "Canon EOS 5D Mark IV",
+        "DateTime": "2024:04:14 22:47:59",
+        "DateTimeOriginal": "2024:04:13 13:01:08",
+        "DateTimeDigitized": "2024:04:13 13:01:08"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "Contestant mounting his bicycle after unloading at a Cargo Bike Racing event during VELOBerlin 2024",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Transport_bicycle_racing,_Velo_24,_Berlin_(VB243666).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Transport_bicycle_racing%2C_Velo_24%2C_Berlin_%28VB243666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "0d830e5d540f9289235a85b7630452f6f6edbdc7",
+      "upload_timestamp": "2024-04-14T20:49:01Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Transport_bicycle_racing%2C_Velo_24%2C_Berlin_%28VB243666%29.jpg/1280px-Transport_bicycle_racing%2C_Velo_24%2C_Berlin_%28VB243666%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 147385139,
+      "title": "File:Transport bicycle racing, Velo 24, Berlin (VB243666).jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  },
+  {
+    "sample_id": "commons:144872952",
+    "path": "data/phase3_external/144872952.jpg",
+    "source_class": "bicycle",
+    "label": -1,
+    "kind": "nonfood",
+    "group": "02bd085aad151531",
+    "fingerprints": {
+      "sha256": "46d86b0e5cc2e00d59b9c85c169816d70b48c81eca41b2f02e5dd5548830605a",
+      "pixel_sha256": "5b5f0793fb00f48b53a4d714d8bd07311f29254cc093798f9f74780a47adb79f",
+      "dhash": "9503072041982583568",
+      "width": 1280,
+      "height": 576
+    },
+    "sha256": "46d86b0e5cc2e00d59b9c85c169816d70b48c81eca41b2f02e5dd5548830605a",
+    "provenance": {
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Clic",
+      "credit": "Own work",
+      "capture_date": "2024-02-01",
+      "camera_metadata": {
+        "Make": "Xiaomi",
+        "Model": "2201123G",
+        "DateTime": "2024:02:01 11:13:22",
+        "DateTimeDigitized": "2024:02:01 11:13:22",
+        "DateTimeOriginal": "2024:02:01 11:13:22"
+      },
+      "capture_evidence": "matching_camera_and_page_year",
+      "description": "DB IC2 Steuerwagen \"Oberer Neckar\", dem Namen nach f\u00e4hrt dieser Zug \u00fcblicherweise in S\u00fcddeutschland, \nIC 2432 Cottbus Hbf -> Norddeich Mole, \nBahnhof Nienburg (Weser), \n\nTaken on\u00a01 February 2024",
+      "page_url": "https://commons.wikimedia.org/wiki/File:DB_IC2_Nienburg_2402011113.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/DB_IC2_Nienburg_2402011113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "declared_original_sha1": "2b84da022957a8ccbf86afdfeb7a2b3e9e15547d",
+      "upload_timestamp": "2024-02-01T12:59:05Z",
+      "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/DB_IC2_Nienburg_2402011113.jpg/1280px-DB_IC2_Nienburg_2402011113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page_id": 144872952,
+      "title": "File:DB IC2 Nienburg 2402011113.jpg"
+    },
+    "review_status": "pending_blinded_visual_review"
+  }
+]

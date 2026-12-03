@@ -1,0 +1,441 @@
+{
+  "created_utc": "2026-12-03T01:58:50.998822+00:00",
+  "manifest_sha256": "10679be5c9ceebc155e1a3ba25b28179030670b4ecb1ef4b02eaaf749c67d2b0",
+  "annotations_sha256": "70d5d22aa34aa2dd8fcea39acd248584d4a06a4aea3be006362244363472c1c6",
+  "labels_frozen_before_inference": true,
+  "n": 98,
+  "counts": {
+    "apple_pie": 6,
+    "bicycle": 3,
+    "building": 3,
+    "caesar_salad": 8,
+    "car": 2,
+    "cat": 1,
+    "chicken_curry": 8,
+    "croissant": 1,
+    "dog": 2,
+    "donut": 4,
+    "flower": 4,
+    "french_fries": 8,
+    "frozen_yogurt": 0,
+    "greek_salad": 4,
+    "hamburger": 3,
+    "hot_dog": 3,
+    "ice_cream": 8,
+    "omelette": 8,
+    "pizza": 3,
+    "ramen": 4,
+    "sashimi": 0,
+    "spaghetti_bolognese": 8,
+    "spaghetti_carbonara": 4,
+    "sushi": 3
+  },
+  "excluded": [
+    {
+      "sample_id": "commons:198278421",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:198278310",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:192036293",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:191849225",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204155189",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204195918",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204195699",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204195697",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:202791652",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:202791654",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204195162",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204191056",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204070402",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203970533",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203948383",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204132435",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204115756",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203683426",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203683418",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204186625",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203213762",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203187608",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:194405837",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:163493600",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204129798",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203986803",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203986802",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203418609",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203384228",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203376087",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203376085",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:202004659",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:201957777",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:201743109",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204147465",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204160129",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204147464",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204138560",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204129038",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204129037",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204092395",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204072946",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203801980",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203801976",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203269311",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203212966",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:192420556",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203890079",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203890075",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203850025",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203713881",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203615027",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203615022",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203396003",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:186110947",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:179284250",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:178935899",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:178372943",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203976398",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203938823",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203828301",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203827068",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203683425",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203659078",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203658756",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203428917",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203249017",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203249016",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203949358",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203942714",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203942713",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203100898",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:202970659",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:202968199",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:202927160",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:204065553",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204062349",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:182102762",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:181390621",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:180527901",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:179531850",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203395841",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203382043",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203919347",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:203891307",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:164934872",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:162413460",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203430579",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:203405518",
+      "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order."
+    },
+    {
+      "sample_id": "commons:202685270",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:202685271",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:181605628",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:161279169",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:156806271",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204109445",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204109443",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204155345",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204190639",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204190638",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204141346",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    },
+    {
+      "sample_id": "commons:204126146",
+      "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review."
+    }
+  ],
+  "review": "AI-assisted visual/metadata review, no model predictions; not independent expert recipe adjudication",
+  "independence": "Own-work and post2023 capture-date metadata; matching camera year when available. Third-party dates are not cryptographically authenticated."
+}

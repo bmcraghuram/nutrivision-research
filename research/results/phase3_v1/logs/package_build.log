@@ -1,0 +1,18 @@
+Processing .\.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nutrivision-research
+  Building wheel for nutrivision-research (pyproject.toml): started
+  Building wheel for nutrivision-research (pyproject.toml): finished with status 'done'
+  Created wheel for nutrivision-research: filename=nutrivision_research-3.0.0-py3-none-any.whl size=185429 sha256=bca4e57a56e620dd8508b2a1cf91000a4a9eeb64e64698234314c5e2e02f84aa
+  Stored in directory: C:\Users\RR\AppData\Local\Temp\pip-ephem-wheel-cache-epv9xpdl\wheels\4c\26\a1\13079b5bf5f157ab81f119851eefab001c488e4ddf6f8c9a06
+Successfully built nutrivision-research
+python : 
+At line:2 char:149
++ ... _phase3.py; python -m pip wheel . --no-deps --no-build-isolation --wh ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 26.2.1 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip

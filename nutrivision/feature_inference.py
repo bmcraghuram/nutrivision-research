@@ -67,7 +67,7 @@ class FeatureModelService:
 
     def status(self):
         return dict(ready=self.model is not None,detail=self.error,explanation_available=False,
-                    stage='development candidate; final test pending',classes=list(self.calibration.classes) if self.model else [],
+                    stage='frozen Phase 2 candidate; see separate evaluation records',classes=list(self.calibration.classes) if self.model else [],
                     model_sha256=self.calibration.model_sha256 if self.model else None,
                     policy=self.policy.payload() if self.model else None,policy_sha256=self.digest if self.model else None)
 

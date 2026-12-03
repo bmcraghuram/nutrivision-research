@@ -1,0 +1,33 @@
+python : Using cache found in 
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:184
++ ... EXITCODE }; python -m research.phase3.evaluate *> runs/phase3_v1/offi ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+C:\Users\RR\nutrivision-research\.research_deps\PIL\TiffImagePlugin.py:950: UserWarning: Truncated File Read
+  warnings.warn(str(msg))
+official inferred 400 / 4997
+official inferred 800 / 4997
+official inferred 1200 / 4997
+official inferred 1600 / 4997
+official inferred 2000 / 4997
+official inferred 2400 / 4997
+official inferred 2800 / 4997
+official inferred 3200 / 4997
+official inferred 3600 / 4997
+official inferred 4000 / 4997
+official inferred 4400 / 4997
+official inferred 4800 / 4997
+official inferred 4997 / 4997
+Completed frozen evaluation official

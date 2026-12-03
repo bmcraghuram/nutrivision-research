@@ -1,0 +1,121 @@
+{
+  "queries": {
+    "apple_pie": [
+      "\"apple pie\""
+    ],
+    "caesar_salad": [
+      "\"Caesar salad\""
+    ],
+    "chicken_curry": [
+      "\"chicken curry\"",
+      "\"butter chicken\""
+    ],
+    "french_fries": [
+      "\"French fries\""
+    ],
+    "hamburger": [
+      "hamburger",
+      "cheeseburger"
+    ],
+    "ice_cream": [
+      "\"ice cream\""
+    ],
+    "omelette": [
+      "omelette",
+      "omelet"
+    ],
+    "pizza": [
+      "pizza"
+    ],
+    "spaghetti_bolognese": [
+      "\"spaghetti bolognese\"",
+      "\"spaghetti alla bolognese\""
+    ],
+    "sushi": [
+      "sushi"
+    ],
+    "croissant": [
+      "croissant"
+    ],
+    "donut": [
+      "doughnut",
+      "donut"
+    ],
+    "greek_salad": [
+      "\"Greek salad\""
+    ],
+    "hot_dog": [
+      "\"hot dog\""
+    ],
+    "ramen": [
+      "ramen"
+    ],
+    "sashimi": [
+      "sashimi"
+    ],
+    "spaghetti_carbonara": [
+      "\"spaghetti carbonara\""
+    ],
+    "frozen_yogurt": [
+      "\"frozen yogurt\""
+    ],
+    "dog": [
+      "\"domestic dog\""
+    ],
+    "cat": [
+      "\"domestic cat\""
+    ],
+    "flower": [
+      "flower"
+    ],
+    "car": [
+      "automobile"
+    ],
+    "building": [
+      "building"
+    ],
+    "bicycle": [
+      "bicycle"
+    ]
+  },
+  "known": [
+    "apple_pie",
+    "caesar_salad",
+    "chicken_curry",
+    "french_fries",
+    "hamburger",
+    "ice_cream",
+    "omelette",
+    "pizza",
+    "spaghetti_bolognese",
+    "sushi"
+  ],
+  "nonfood": [
+    "dog",
+    "cat",
+    "flower",
+    "car",
+    "building",
+    "bicycle"
+  ],
+  "minimum_capture_year": 2024,
+  "maximum_capture_year": 2026,
+  "candidate_known_per_class": 12,
+  "candidate_other_per_class": 6,
+  "maximum_author_session_per_class": 2,
+  "page_limit_per_query": 4,
+  "results_per_page": 50,
+  "sort": "create_timestamp_desc",
+  "duplicate_hamming": 4,
+  "licensing": [
+    "CC0",
+    "CC BY 4.0",
+    "CC BY-SA 4.0",
+    "CC BY 3.0",
+    "CC BY-SA 3.0"
+  ],
+  "maximum_image_bytes": 8388608,
+  "thumbnail_width": 1024,
+  "labels_not_reviewed": true,
+  "model_predictions_never_used": true
+}

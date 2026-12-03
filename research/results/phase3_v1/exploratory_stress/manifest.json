@@ -1,0 +1,1002 @@
+[
+  {
+    "sample_id": "apple_pie/2663191.jpg",
+    "path": "data/food-101/images/apple_pie/2663191.jpg",
+    "sha256": "3490f53d23593a2a53bb85cf8653af394cd0f4bcd8efe807ad0381dcdd728681",
+    "source_class": "apple_pie",
+    "label": 0,
+    "group": "apple_pie",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "apple_pie/2881877.jpg",
+    "path": "data/food-101/images/apple_pie/2881877.jpg",
+    "sha256": "bcdf3abb51bb8090d957f88e9b141b9990efc02b7f4bc38709dbc69035e67ffd",
+    "source_class": "apple_pie",
+    "label": 0,
+    "group": "apple_pie",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "apple_pie/305590.jpg",
+    "path": "data/food-101/images/apple_pie/305590.jpg",
+    "sha256": "49b452cfedec038b98e1f53e26cb12c015c709abc41fa5f817b88b42a844654b",
+    "source_class": "apple_pie",
+    "label": 0,
+    "group": "apple_pie",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "apple_pie/688983.jpg",
+    "path": "data/food-101/images/apple_pie/688983.jpg",
+    "sha256": "27ad3405385c092210253e9df8c996c047440ac852ec640dd1eb39313adab2b5",
+    "source_class": "apple_pie",
+    "label": 0,
+    "group": "apple_pie",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "apple_pie/693210.jpg",
+    "path": "data/food-101/images/apple_pie/693210.jpg",
+    "sha256": "af085859df3a496e6fa0b2ecfc3d6cd7139f457cc01c27e1feb0001aacb09e35",
+    "source_class": "apple_pie",
+    "label": 0,
+    "group": "apple_pie",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "baklava/1547472.jpg",
+    "path": "data/food-101/images/baklava/1547472.jpg",
+    "sha256": "19c1fba35b412ab4981abb2f91f3cb1ac589c7d2b5790d543b5dc4232b1d3dc2",
+    "source_class": "baklava",
+    "label": -1,
+    "group": "baklava",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "baklava/1601530.jpg",
+    "path": "data/food-101/images/baklava/1601530.jpg",
+    "sha256": "fcf14f49c20cbb1a81624a45fb9dd713f9117ebc4c66bb7ee7224d9395b3f6a9",
+    "source_class": "baklava",
+    "label": -1,
+    "group": "baklava",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "baklava/2532310.jpg",
+    "path": "data/food-101/images/baklava/2532310.jpg",
+    "sha256": "89039f43901f0521bf87abfcef8b7bc9aec340df39ada341af9c6d9e5c704077",
+    "source_class": "baklava",
+    "label": -1,
+    "group": "baklava",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "baklava/295863.jpg",
+    "path": "data/food-101/images/baklava/295863.jpg",
+    "sha256": "6458b1bd6e1d15616dd0e0af444cf5ece3f3e07dc9a86741248e9014b7096b61",
+    "source_class": "baklava",
+    "label": -1,
+    "group": "baklava",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "baklava/3517946.jpg",
+    "path": "data/food-101/images/baklava/3517946.jpg",
+    "sha256": "5de71b626f7ce43f133ca5b03690e4a880d095dcd82aac2e2fac8943e641e576",
+    "source_class": "baklava",
+    "label": -1,
+    "group": "baklava",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "beef_carpaccio/1440469.jpg",
+    "path": "data/food-101/images/beef_carpaccio/1440469.jpg",
+    "sha256": "c215df92df236c4cb55502abfbd30a1cb0d0be1480be354e6e56e6c599da21e4",
+    "source_class": "beef_carpaccio",
+    "label": -1,
+    "group": "beef_carpaccio",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "beef_carpaccio/2704813.jpg",
+    "path": "data/food-101/images/beef_carpaccio/2704813.jpg",
+    "sha256": "a96ba56178ed08c44d45ddf695284e316d3de281473f2464d22053803a5d9923",
+    "source_class": "beef_carpaccio",
+    "label": -1,
+    "group": "beef_carpaccio",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "beef_carpaccio/3156761.jpg",
+    "path": "data/food-101/images/beef_carpaccio/3156761.jpg",
+    "sha256": "4b0f3b8dbca09e2d96f8be80c4e35ef3eed6bfb11a82b6ed4d8bab71415de11f",
+    "source_class": "beef_carpaccio",
+    "label": -1,
+    "group": "beef_carpaccio",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "beef_carpaccio/3477399.jpg",
+    "path": "data/food-101/images/beef_carpaccio/3477399.jpg",
+    "sha256": "9c22d6052df871f8e536a89464de0c32cb11b93cc4fcdf92a9007faa249ae47b",
+    "source_class": "beef_carpaccio",
+    "label": -1,
+    "group": "beef_carpaccio",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "beef_carpaccio/945594.jpg",
+    "path": "data/food-101/images/beef_carpaccio/945594.jpg",
+    "sha256": "73c8554e78e16066c0eaf5a71c08d07370ddc9943eed71ea85e926d77a290c7a",
+    "source_class": "beef_carpaccio",
+    "label": -1,
+    "group": "beef_carpaccio",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "caesar_salad/2113788.jpg",
+    "path": "data/food-101/images/caesar_salad/2113788.jpg",
+    "sha256": "e70a469d5a3f1d16f70d07739f333b88720515221a59e332123e56f22ea2cb9a",
+    "source_class": "caesar_salad",
+    "label": 1,
+    "group": "caesar_salad",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "caesar_salad/240649.jpg",
+    "path": "data/food-101/images/caesar_salad/240649.jpg",
+    "sha256": "674a7e8e18d3f2ceba7572bca3102c1606eece6f07b812df9823d6a94d5b957f",
+    "source_class": "caesar_salad",
+    "label": 1,
+    "group": "caesar_salad",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "caesar_salad/2528543.jpg",
+    "path": "data/food-101/images/caesar_salad/2528543.jpg",
+    "sha256": "5dee82f7fb7ce86d22f8db163c7ac4958f40cdf4a2de77d47c5bad77455da294",
+    "source_class": "caesar_salad",
+    "label": 1,
+    "group": "caesar_salad",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "caesar_salad/3775936.jpg",
+    "path": "data/food-101/images/caesar_salad/3775936.jpg",
+    "sha256": "cdf9fdbec6c2dfe7a0171631d0ca119a2730f6ea2b27eb746a2e1733fc19543a",
+    "source_class": "caesar_salad",
+    "label": 1,
+    "group": "caesar_salad",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "caesar_salad/680811.jpg",
+    "path": "data/food-101/images/caesar_salad/680811.jpg",
+    "sha256": "93a08babe3c2c42308f3b2aa06597c94de57175f0ee659f9797a2fb3e7a96861",
+    "source_class": "caesar_salad",
+    "label": 1,
+    "group": "caesar_salad",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "chicken_curry/1558797.jpg",
+    "path": "data/food-101/images/chicken_curry/1558797.jpg",
+    "sha256": "517b3cc4813f32ef9c7bcf9007c77de100c248f75cc5e57c3e84d637bbcb20e3",
+    "source_class": "chicken_curry",
+    "label": 2,
+    "group": "chicken_curry",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "chicken_curry/2411032.jpg",
+    "path": "data/food-101/images/chicken_curry/2411032.jpg",
+    "sha256": "de7f91a902843128953f09f7fbbc318cbf4363bdde4e5bbf0170b658f191ddc6",
+    "source_class": "chicken_curry",
+    "label": 2,
+    "group": "chicken_curry",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "chicken_curry/3078675.jpg",
+    "path": "data/food-101/images/chicken_curry/3078675.jpg",
+    "sha256": "d13e127efe848a6b54f476205d3750d4f94b74ce30fa0226f4bf56bc059a4ad6",
+    "source_class": "chicken_curry",
+    "label": 2,
+    "group": "chicken_curry",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "chicken_curry/392185.jpg",
+    "path": "data/food-101/images/chicken_curry/392185.jpg",
+    "sha256": "3e0dbca02ad491af596048c52e62f22314b3543cbe78eeeda9b29556fce47364",
+    "source_class": "chicken_curry",
+    "label": 2,
+    "group": "chicken_curry",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "chicken_curry/505734.jpg",
+    "path": "data/food-101/images/chicken_curry/505734.jpg",
+    "sha256": "d3cc9b54b58eb4d83f7c6df5e6c5886f07cf6ade3afe99d09d2716757fe32dfd",
+    "source_class": "chicken_curry",
+    "label": 2,
+    "group": "chicken_curry",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "clam_chowder/1417038.jpg",
+    "path": "data/food-101/images/clam_chowder/1417038.jpg",
+    "sha256": "d67749679943515ea630b0a2906beb73daeef1a5dde150a7822e1d68e1eb4fad",
+    "source_class": "clam_chowder",
+    "label": -1,
+    "group": "clam_chowder",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "clam_chowder/2792940.jpg",
+    "path": "data/food-101/images/clam_chowder/2792940.jpg",
+    "sha256": "667963a6995ee2f86a501a2cc7f87b44788554af5409d1531e7b0622fa94c6a1",
+    "source_class": "clam_chowder",
+    "label": -1,
+    "group": "clam_chowder",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "clam_chowder/3129750.jpg",
+    "path": "data/food-101/images/clam_chowder/3129750.jpg",
+    "sha256": "f8a6752f30a0989e7c80ce8eada6516853e9ad14b9fb99e987d8a57cc5c29d3b",
+    "source_class": "clam_chowder",
+    "label": -1,
+    "group": "clam_chowder",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "clam_chowder/3594447.jpg",
+    "path": "data/food-101/images/clam_chowder/3594447.jpg",
+    "sha256": "03f22723c079cc4a5f6438f37a5b053ac134b9ef4b77020329c8a45a427055e2",
+    "source_class": "clam_chowder",
+    "label": -1,
+    "group": "clam_chowder",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "clam_chowder/3868218.jpg",
+    "path": "data/food-101/images/clam_chowder/3868218.jpg",
+    "sha256": "017c4471c7740474468680fc05ed5734b5c30b559866b239d3a84220cd9ccbf0",
+    "source_class": "clam_chowder",
+    "label": -1,
+    "group": "clam_chowder",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "edamame/118247.jpg",
+    "path": "data/food-101/images/edamame/118247.jpg",
+    "sha256": "50dd6846ba8f1be3247d0414f2079778144a67c378b8eea4a3637f6e27a9d04a",
+    "source_class": "edamame",
+    "label": -1,
+    "group": "edamame",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "edamame/124755.jpg",
+    "path": "data/food-101/images/edamame/124755.jpg",
+    "sha256": "cbc77c652ee89764cafcc52b50b57d9ae9d2c443cf0723445d2342000ac96111",
+    "source_class": "edamame",
+    "label": -1,
+    "group": "edamame",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "edamame/1318975.jpg",
+    "path": "data/food-101/images/edamame/1318975.jpg",
+    "sha256": "3cbe7c169071cd8cd81c7d208f737120c97ad29ad0de6ae6793eff1903713784",
+    "source_class": "edamame",
+    "label": -1,
+    "group": "edamame",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "edamame/2109435.jpg",
+    "path": "data/food-101/images/edamame/2109435.jpg",
+    "sha256": "a1d71e45f4ae372674f77e32abccfde33b456a8b0fdba5bb662187990065bc77",
+    "source_class": "edamame",
+    "label": -1,
+    "group": "edamame",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "edamame/2994496.jpg",
+    "path": "data/food-101/images/edamame/2994496.jpg",
+    "sha256": "a54b8d7385f8695b5879a2fdd91193899357fd68a7392167ce38a86dbda4c473",
+    "source_class": "edamame",
+    "label": -1,
+    "group": "edamame",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "french_fries/1772806.jpg",
+    "path": "data/food-101/images/french_fries/1772806.jpg",
+    "sha256": "44c4650cb4bd07d6e6a7a6f37ae8eda5ced6a870ec274c300dea8eab6482c548",
+    "source_class": "french_fries",
+    "label": 3,
+    "group": "french_fries",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "french_fries/2885926.jpg",
+    "path": "data/food-101/images/french_fries/2885926.jpg",
+    "sha256": "c4c857feadcd0f2e689dae8c0f940a530a4c446f88a6b3308b1659f9337c77a6",
+    "source_class": "french_fries",
+    "label": 3,
+    "group": "french_fries",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "french_fries/3022848.jpg",
+    "path": "data/food-101/images/french_fries/3022848.jpg",
+    "sha256": "e7f84f58e6cb383349163c86857d38e9700de761ecd9679798d2cd551226d0c6",
+    "source_class": "french_fries",
+    "label": 3,
+    "group": "french_fries",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "french_fries/3337777.jpg",
+    "path": "data/food-101/images/french_fries/3337777.jpg",
+    "sha256": "bce41f9fdb71537261f86d4f11cc46c4199a7045481b0cdeca80a8bbb83fea43",
+    "source_class": "french_fries",
+    "label": 3,
+    "group": "french_fries",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "french_fries/3881337.jpg",
+    "path": "data/food-101/images/french_fries/3881337.jpg",
+    "sha256": "7eeaa3fe3d73ee5ce4a61ab5426c255c1603efc71fed097e45905aac00d7a575",
+    "source_class": "french_fries",
+    "label": 3,
+    "group": "french_fries",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "gyoza/2741597.jpg",
+    "path": "data/food-101/images/gyoza/2741597.jpg",
+    "sha256": "7befc900b641a816a90ec59b7e018ec48424b746d888607323932a3fb4999063",
+    "source_class": "gyoza",
+    "label": -1,
+    "group": "gyoza",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "gyoza/2866556.jpg",
+    "path": "data/food-101/images/gyoza/2866556.jpg",
+    "sha256": "78febc545a3fc5523550b606eb124af7bf3665645ab668026d854dcd2909c459",
+    "source_class": "gyoza",
+    "label": -1,
+    "group": "gyoza",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "gyoza/3134351.jpg",
+    "path": "data/food-101/images/gyoza/3134351.jpg",
+    "sha256": "a3be0a420cb91291ffda8ba24b61b25897c159d877c6a490b97fe597096a29fe",
+    "source_class": "gyoza",
+    "label": -1,
+    "group": "gyoza",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "gyoza/3187460.jpg",
+    "path": "data/food-101/images/gyoza/3187460.jpg",
+    "sha256": "e05662b97dcb4861c67ae709e4ce1f414f8f629035b2818a4b9fd4d6df9a7dfa",
+    "source_class": "gyoza",
+    "label": -1,
+    "group": "gyoza",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "gyoza/842103.jpg",
+    "path": "data/food-101/images/gyoza/842103.jpg",
+    "sha256": "69c0d0151c0b267c63426affeab5dbf7f1f5cbdd0057f4bb7ae7a2ad03cc4bc8",
+    "source_class": "gyoza",
+    "label": -1,
+    "group": "gyoza",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "hamburger/1960715.jpg",
+    "path": "data/food-101/images/hamburger/1960715.jpg",
+    "sha256": "c20abf1085a1aa077d3c66b9dc14883abeedd2f1dcb3f44fa89baf9c8c289f43",
+    "source_class": "hamburger",
+    "label": 4,
+    "group": "hamburger",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "hamburger/2218533.jpg",
+    "path": "data/food-101/images/hamburger/2218533.jpg",
+    "sha256": "d55e4e7e8e4eb33f33d4aa42354d9a9709355a22b1749f55d2328ed3f7d48b2d",
+    "source_class": "hamburger",
+    "label": 4,
+    "group": "hamburger",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "hamburger/3295316.jpg",
+    "path": "data/food-101/images/hamburger/3295316.jpg",
+    "sha256": "db0f659d221b2e2aea2ae57f7bf93efd1c84e36aeab83eb4e8f5d4b46d15dc8a",
+    "source_class": "hamburger",
+    "label": 4,
+    "group": "hamburger",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "hamburger/3726429.jpg",
+    "path": "data/food-101/images/hamburger/3726429.jpg",
+    "sha256": "5f96a4211b0af7969e776f518ac93e7f7540856b0da99bd04a29a848ec2e9763",
+    "source_class": "hamburger",
+    "label": 4,
+    "group": "hamburger",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "hamburger/588037.jpg",
+    "path": "data/food-101/images/hamburger/588037.jpg",
+    "sha256": "7bea58f81e186c873e514f8df26bdd1b74dee6290dfa1ada560c01ba52abe441",
+    "source_class": "hamburger",
+    "label": 4,
+    "group": "hamburger",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "hummus/1104014.jpg",
+    "path": "data/food-101/images/hummus/1104014.jpg",
+    "sha256": "02d81ac6dda7049920184b3f4cf79c0ee28012c21e923d8841412528da3fc04a",
+    "source_class": "hummus",
+    "label": -1,
+    "group": "hummus",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "hummus/1168761.jpg",
+    "path": "data/food-101/images/hummus/1168761.jpg",
+    "sha256": "d196acf4161d6e63bab0d671d11a7328a0ba3094ca1ed571322ebe7378922424",
+    "source_class": "hummus",
+    "label": -1,
+    "group": "hummus",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "hummus/1179937.jpg",
+    "path": "data/food-101/images/hummus/1179937.jpg",
+    "sha256": "51d6eb2e516a52687c97b3c8df57a023fcd1d20c01c0ba6cccfab3c264b7aff1",
+    "source_class": "hummus",
+    "label": -1,
+    "group": "hummus",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "hummus/1466561.jpg",
+    "path": "data/food-101/images/hummus/1466561.jpg",
+    "sha256": "2333fe18fc640b3209b610708da17a65dd524418340eb81976a15d5c7125bb76",
+    "source_class": "hummus",
+    "label": -1,
+    "group": "hummus",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "hummus/3467281.jpg",
+    "path": "data/food-101/images/hummus/3467281.jpg",
+    "sha256": "e159076bd1dbe68f3fd0c1f7d38129eabb600e0c087bf06526e04c02fc421047",
+    "source_class": "hummus",
+    "label": -1,
+    "group": "hummus",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "ice_cream/138570.jpg",
+    "path": "data/food-101/images/ice_cream/138570.jpg",
+    "sha256": "4764baf06cfc25b38fb99c6723c1aea970971d247f16ba3b006cde9ab92ea64d",
+    "source_class": "ice_cream",
+    "label": 5,
+    "group": "ice_cream",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "ice_cream/1879191.jpg",
+    "path": "data/food-101/images/ice_cream/1879191.jpg",
+    "sha256": "3fc7a915c7d85bad559fb6a8068cfe493d2842f59aad38ae517700f99a6cf5ae",
+    "source_class": "ice_cream",
+    "label": 5,
+    "group": "ice_cream",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "ice_cream/1918103.jpg",
+    "path": "data/food-101/images/ice_cream/1918103.jpg",
+    "sha256": "df2fb1deb80c7d19021526faa1c9c20753e481bffb0858f5f428b882038687c0",
+    "source_class": "ice_cream",
+    "label": 5,
+    "group": "ice_cream",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "ice_cream/3210539.jpg",
+    "path": "data/food-101/images/ice_cream/3210539.jpg",
+    "sha256": "27487fdea543d9be8820fd968c53cae60531d9132bc6cce62b5de27bda98d4b2",
+    "source_class": "ice_cream",
+    "label": 5,
+    "group": "ice_cream",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "ice_cream/649649.jpg",
+    "path": "data/food-101/images/ice_cream/649649.jpg",
+    "sha256": "3129dceb45547ab0ff54a1483251b90234faf5bb8fc2a462604f9f4285240ad5",
+    "source_class": "ice_cream",
+    "label": 5,
+    "group": "ice_cream",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "lobster_bisque/1008682.jpg",
+    "path": "data/food-101/images/lobster_bisque/1008682.jpg",
+    "sha256": "c6b268f47262d2cf3ea374c27c1736fa9d279f45008da758ac1eb99574d5a72c",
+    "source_class": "lobster_bisque",
+    "label": -1,
+    "group": "lobster_bisque",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "lobster_bisque/3441875.jpg",
+    "path": "data/food-101/images/lobster_bisque/3441875.jpg",
+    "sha256": "d0d62e873e4ea9ee32edc09063f4ea5548bc95e7612433eade8c6f3ed2a04eba",
+    "source_class": "lobster_bisque",
+    "label": -1,
+    "group": "lobster_bisque",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "lobster_bisque/3875924.jpg",
+    "path": "data/food-101/images/lobster_bisque/3875924.jpg",
+    "sha256": "678a49c093378243d9d1f7698996670c8df776a26fcd5d9fb1d3b923fafe9437",
+    "source_class": "lobster_bisque",
+    "label": -1,
+    "group": "lobster_bisque",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "lobster_bisque/604648.jpg",
+    "path": "data/food-101/images/lobster_bisque/604648.jpg",
+    "sha256": "32cd785f6025b0ad2796b5343bd1d2f0c88b376669b2b59b590937004e9ce401",
+    "source_class": "lobster_bisque",
+    "label": -1,
+    "group": "lobster_bisque",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "lobster_bisque/862708.jpg",
+    "path": "data/food-101/images/lobster_bisque/862708.jpg",
+    "sha256": "ab62e8bee169df4465d58b907aee0a9d679cf0254d5da08db629e3a173cf4fff",
+    "source_class": "lobster_bisque",
+    "label": -1,
+    "group": "lobster_bisque",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "miso_soup/1231389.jpg",
+    "path": "data/food-101/images/miso_soup/1231389.jpg",
+    "sha256": "c4cf74af2b15703e6d5175d59edfce19d0ef80fb5bed63504f554b00f9f807da",
+    "source_class": "miso_soup",
+    "label": -1,
+    "group": "miso_soup",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "miso_soup/1918547.jpg",
+    "path": "data/food-101/images/miso_soup/1918547.jpg",
+    "sha256": "dc8e63ca59933aade70d45d5a459dd82834bc6625cd22de74a06a3e18682e74b",
+    "source_class": "miso_soup",
+    "label": -1,
+    "group": "miso_soup",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "miso_soup/2078106.jpg",
+    "path": "data/food-101/images/miso_soup/2078106.jpg",
+    "sha256": "2af443f525e8b6b52bfc0536d61f7263877d5cb05029ba25b7044e0ef6015328",
+    "source_class": "miso_soup",
+    "label": -1,
+    "group": "miso_soup",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "miso_soup/312662.jpg",
+    "path": "data/food-101/images/miso_soup/312662.jpg",
+    "sha256": "e2ad9b58702f89c0622931c934338efd2be42752a6f1ac36787021d1a7a8c3c1",
+    "source_class": "miso_soup",
+    "label": -1,
+    "group": "miso_soup",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "miso_soup/3520005.jpg",
+    "path": "data/food-101/images/miso_soup/3520005.jpg",
+    "sha256": "64fb90817437edb0fcb71e185873dc28a4ad7962ea74948f8c96f224776882a3",
+    "source_class": "miso_soup",
+    "label": -1,
+    "group": "miso_soup",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "omelette/210505.jpg",
+    "path": "data/food-101/images/omelette/210505.jpg",
+    "sha256": "a80520f74312fb3b96a12aaa009fcfe121a15b1b3c26ad337182ced810b56ab0",
+    "source_class": "omelette",
+    "label": 6,
+    "group": "omelette",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "omelette/3663378.jpg",
+    "path": "data/food-101/images/omelette/3663378.jpg",
+    "sha256": "07735dbe3d824fc2ed3a0903a637c8c06f09b1c0ec8d8c3934c316feb5e08865",
+    "source_class": "omelette",
+    "label": 6,
+    "group": "omelette",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "omelette/3766623.jpg",
+    "path": "data/food-101/images/omelette/3766623.jpg",
+    "sha256": "787b6ea6aec8592705758b17bfd1316821fb2cfb053d413ed9df2de8ab0d7534",
+    "source_class": "omelette",
+    "label": 6,
+    "group": "omelette",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "omelette/524027.jpg",
+    "path": "data/food-101/images/omelette/524027.jpg",
+    "sha256": "9de666bc4a29707cf9a457a6391d52b599db86896f3a309b58c981ea54ca8ab3",
+    "source_class": "omelette",
+    "label": 6,
+    "group": "omelette",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "omelette/921123.jpg",
+    "path": "data/food-101/images/omelette/921123.jpg",
+    "sha256": "871e74fa1437ba86622b43b9b30aed99e6010fe96e8e47d8cf3ccee07bd1fa55",
+    "source_class": "omelette",
+    "label": 6,
+    "group": "omelette",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "paella/2083247.jpg",
+    "path": "data/food-101/images/paella/2083247.jpg",
+    "sha256": "044e0059e3905446b08cdafcc84343ff25a8bb9878d9eed4759a21608e74f58e",
+    "source_class": "paella",
+    "label": -1,
+    "group": "paella",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "paella/2336457.jpg",
+    "path": "data/food-101/images/paella/2336457.jpg",
+    "sha256": "855a3235aa999af5458fe1a77ba812dfeb9a80f3027eef8b50cf4dbffe83d329",
+    "source_class": "paella",
+    "label": -1,
+    "group": "paella",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "paella/3335446.jpg",
+    "path": "data/food-101/images/paella/3335446.jpg",
+    "sha256": "36e79669f94a23a8ce6d7b1ec885fbb27d1888da250546dd6ab09b9daa4b1dcd",
+    "source_class": "paella",
+    "label": -1,
+    "group": "paella",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "paella/3385497.jpg",
+    "path": "data/food-101/images/paella/3385497.jpg",
+    "sha256": "0ff7bd70b827c63a510244cc90199ba87a085df0dffd19424c188b7fba0bdf4b",
+    "source_class": "paella",
+    "label": -1,
+    "group": "paella",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "paella/3651460.jpg",
+    "path": "data/food-101/images/paella/3651460.jpg",
+    "sha256": "a896900c63b1bda9715be8fbe85e297f989959cbdaa461e92c80cd573a1da5b5",
+    "source_class": "paella",
+    "label": -1,
+    "group": "paella",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "pizza/2827154.jpg",
+    "path": "data/food-101/images/pizza/2827154.jpg",
+    "sha256": "e98845198da34d0a42cfe0e1c202c4d8fda0ea84a4bdcda3602d048d22a97aba",
+    "source_class": "pizza",
+    "label": 7,
+    "group": "pizza",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "pizza/300157.jpg",
+    "path": "data/food-101/images/pizza/300157.jpg",
+    "sha256": "44ccdccad8f6803a2854ad731a4f4c6d6305f0b398371a987f5e2f0d6ca6cb92",
+    "source_class": "pizza",
+    "label": 7,
+    "group": "pizza",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "pizza/309892.jpg",
+    "path": "data/food-101/images/pizza/309892.jpg",
+    "sha256": "b8612bc98b81419ba7be6c90f0b55a87bb8bd5e1d78257bad4baf3d319f155e2",
+    "source_class": "pizza",
+    "label": 7,
+    "group": "pizza",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "pizza/324942.jpg",
+    "path": "data/food-101/images/pizza/324942.jpg",
+    "sha256": "235a1e3321f3405c048e0a32a10e87610b08e52f383fa83a1642e55a2a0a645b",
+    "source_class": "pizza",
+    "label": 7,
+    "group": "pizza",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "pizza/537575.jpg",
+    "path": "data/food-101/images/pizza/537575.jpg",
+    "sha256": "780d8a3431adccfacf87b635f92966cbb6a5e98aa2c0d221880f0f71a414213a",
+    "source_class": "pizza",
+    "label": 7,
+    "group": "pizza",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "ramen/2339284.jpg",
+    "path": "data/food-101/images/ramen/2339284.jpg",
+    "sha256": "274b0226803ac58fc5277e71842b86764e6f36bb68951b56215aa8a544005bcb",
+    "source_class": "ramen",
+    "label": -1,
+    "group": "ramen",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "ramen/2693039.jpg",
+    "path": "data/food-101/images/ramen/2693039.jpg",
+    "sha256": "5ca95059287619098b599aad7a89153e4dac35380e307e46e0884d74294475cb",
+    "source_class": "ramen",
+    "label": -1,
+    "group": "ramen",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "ramen/405268.jpg",
+    "path": "data/food-101/images/ramen/405268.jpg",
+    "sha256": "2f17f3b50486982e7706ad584a0f56c2e822e3f8b31a24325d181699dc8742fd",
+    "source_class": "ramen",
+    "label": -1,
+    "group": "ramen",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "ramen/416921.jpg",
+    "path": "data/food-101/images/ramen/416921.jpg",
+    "sha256": "fd9ef65257a2bae9c0bc56b660cbc7cb1f7fb1b5298db8042f9143f04d420c57",
+    "source_class": "ramen",
+    "label": -1,
+    "group": "ramen",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "ramen/8764.jpg",
+    "path": "data/food-101/images/ramen/8764.jpg",
+    "sha256": "136aae413f5ccf7ce51119d04823e1c2878d61ed1ba5c68cc037ab5b450910a8",
+    "source_class": "ramen",
+    "label": -1,
+    "group": "ramen",
+    "cohort": "official",
+    "kind": "unfamiliar"
+  },
+  {
+    "sample_id": "spaghetti_bolognese/1253740.jpg",
+    "path": "data/food-101/images/spaghetti_bolognese/1253740.jpg",
+    "sha256": "0a27c11e904556c24ae862d167872c744d6e95ad27a2e8566486de7c85af09e0",
+    "source_class": "spaghetti_bolognese",
+    "label": 8,
+    "group": "spaghetti_bolognese",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "spaghetti_bolognese/1622623.jpg",
+    "path": "data/food-101/images/spaghetti_bolognese/1622623.jpg",
+    "sha256": "a8567fe4430545f372da200bddb9c0a39df8614afbe7e4fb5b4afb06262be632",
+    "source_class": "spaghetti_bolognese",
+    "label": 8,
+    "group": "spaghetti_bolognese",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "spaghetti_bolognese/3282534.jpg",
+    "path": "data/food-101/images/spaghetti_bolognese/3282534.jpg",
+    "sha256": "38203b560bf0edbca883ea1d9f6bddf452434819cb3a7eeb51aa5d650620d5ad",
+    "source_class": "spaghetti_bolognese",
+    "label": 8,
+    "group": "spaghetti_bolognese",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "spaghetti_bolognese/3365657.jpg",
+    "path": "data/food-101/images/spaghetti_bolognese/3365657.jpg",
+    "sha256": "9dfacf63e6661dfdbfb741d1ef9fe83138728c417d8527ae590da52fb7bf3449",
+    "source_class": "spaghetti_bolognese",
+    "label": 8,
+    "group": "spaghetti_bolognese",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "spaghetti_bolognese/587469.jpg",
+    "path": "data/food-101/images/spaghetti_bolognese/587469.jpg",
+    "sha256": "9ee154d3f8b011a8cf0417d0f4db592378a55612c9eafeead110dc2500369694",
+    "source_class": "spaghetti_bolognese",
+    "label": 8,
+    "group": "spaghetti_bolognese",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "sushi/2378406.jpg",
+    "path": "data/food-101/images/sushi/2378406.jpg",
+    "sha256": "14a99ee426127c32f7656a7a04c9da1430e7deae8c81093fae805f11ead28df8",
+    "source_class": "sushi",
+    "label": 9,
+    "group": "sushi",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "sushi/2903125.jpg",
+    "path": "data/food-101/images/sushi/2903125.jpg",
+    "sha256": "23646d888245eef587d986e3b708ac1e3733ed4cb2d5a704707f18e23f01e269",
+    "source_class": "sushi",
+    "label": 9,
+    "group": "sushi",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "sushi/3324724.jpg",
+    "path": "data/food-101/images/sushi/3324724.jpg",
+    "sha256": "f9a7f7508a799e46521439fb7efe88d5bc63efea864cf9cbf5503a1b839f333e",
+    "source_class": "sushi",
+    "label": 9,
+    "group": "sushi",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "sushi/3401466.jpg",
+    "path": "data/food-101/images/sushi/3401466.jpg",
+    "sha256": "860eedbaabf4a57eea936903ee7a93f48ffd2a8a2d047177f4f414d14e530c11",
+    "source_class": "sushi",
+    "label": 9,
+    "group": "sushi",
+    "cohort": "official",
+    "kind": "known"
+  },
+  {
+    "sample_id": "sushi/3494950.jpg",
+    "path": "data/food-101/images/sushi/3494950.jpg",
+    "sha256": "4f70f1a6a7af3cee51e9983a4331c16cd0504ec8e934b98e398933039f62d732",
+    "source_class": "sushi",
+    "label": 9,
+    "group": "sushi",
+    "cohort": "official",
+    "kind": "known"
+  }
+]

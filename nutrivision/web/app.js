@@ -35,7 +35,7 @@ function renderPrediction(data) {
   }
   $('threshold-note').textContent = `Policy ${data.policy_method} / threshold ${(data.threshold * 100).toFixed(1)}%. ${data.decision === 'abstained' ? 'Confidence is below the acceptance threshold. Treat the class suggestion cautiously.' : 'Accepted by the confidence policy; correctness is not guaranteed.'}`;
   if (data.acceptance_method) {
-    $('threshold-note').textContent = `Acceptance rule: ${data.acceptance_method.replaceAll('_', ' ')} / score ${data.acceptance_score.toFixed(4)} / cutoff ${data.acceptance_threshold.toFixed(4)}. ${data.decision === 'abstained' ? 'Below the acceptance cutoff.' : 'Accepted by the research policy; correctness is not guaranteed.'} Development candidate; final test evaluation is pending.`;
+    $('threshold-note').textContent = `Acceptance rule: ${data.acceptance_method.replaceAll('_', ' ')} / score ${data.acceptance_score.toFixed(4)} / cutoff ${data.acceptance_threshold.toFixed(4)}. ${data.decision === 'abstained' ? 'Below the acceptance cutoff.' : 'Accepted by the research policy; correctness is not guaranteed.'} Frozen Phase 2 candidate; completed evaluations are listed below.`;
   }
   $('explanation').hidden = !data.heatmap_png;
   if(data.heatmap_png) $('heatmap').src = data.heatmap_png;

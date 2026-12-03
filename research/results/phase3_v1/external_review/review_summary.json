@@ -1,0 +1,34 @@
+{
+  "reviewed": 199,
+  "included": 98,
+  "counts": {
+    "apple_pie": 6,
+    "bicycle": 3,
+    "building": 3,
+    "caesar_salad": 8,
+    "car": 2,
+    "cat": 1,
+    "chicken_curry": 8,
+    "croissant": 1,
+    "dog": 2,
+    "donut": 4,
+    "flower": 4,
+    "french_fries": 8,
+    "greek_salad": 4,
+    "hamburger": 3,
+    "hot_dog": 3,
+    "ice_cream": 8,
+    "omelette": 8,
+    "pizza": 3,
+    "ramen": 4,
+    "spaghetti_bolognese": 8,
+    "spaghetti_carbonara": 4,
+    "sushi": 3
+  },
+  "policy": "Inspect first8/4 and reserve candidates in fixed retrieval order; replace excluded hits from same acquired pool before external inference. No outcome access.",
+  "absent_categories": [
+    "sashimi",
+    "frozen_yogurt"
+  ],
+  "limitations": "Search convenience cohort, small imbalanced classes; source metadata may be inaccurate. Flags describe visible co-occurrence, not segmentation."
+}

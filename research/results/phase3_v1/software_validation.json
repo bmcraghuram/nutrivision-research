@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "application_research_unit_tests": 37,
+  "fresh_benchmark_contract_tests": 5,
+  "actual_http_predictions": 10,
+  "prediction_records_reanalyzed": 5095,
+  "perturbed_real_image_forward_passes": 700,
+  "peft_methods_trained": 2,
+  "peft_epochs_each": 8,
+  "scope": "Software fixtures are not research performance evidence; actual image/optimization results have separate records.",
+  "python": "3.14.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "identity": {
+    "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+    "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+    "temperature": 0.5250806451285579,
+    "method": "embedding_distance",
+    "cutoff": 0.5935642667626342,
+    "confidence_cutoff": 0.9749241185140224,
+    "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+    "classes": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ]
+  }
+}

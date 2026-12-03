@@ -2,13 +2,27 @@
 
 **Research software and experimental case study** — food recognition, selective prediction, calibration, and unfamiliar-class rejection. Unpublished; not a clinical nutrition tool.
 
+## Completed frozen-model evaluation and external study
+
+The preserved Phase 2 DINOv2 model and policy have been evaluated without post-result tuning. On 4,997 reserved official images (2,498 known / 2,499 unfamiliar), known accuracy is **97.60%**, coverage **82.55%**, accepted-known error **1.07%**, and unfamiliar acceptance **4.52%**. The official dataset has historical exposure; this is not newly untouched test evidence.
+
+A licensed Commons cohort contains **98 real photographs**, labeled and sealed before inference. Known accuracy falls to **76.19%** (63 photos), with **46.03%** coverage and two errors among 29 accepted known predictions. Four of 20 unfamiliar foods and zero of 15 nonfood images are accepted. The external sample is small and imbalanced, with source/recipe/date uncertainty and one AI-assisted reviewer. Prototype rejection does not outperform the fixed confidence comparator on all endpoints. These negative findings remain recorded.
+
+Seven actual paired degradation conditions and two actual eight-epoch LoRA/adapter fits extend the study. LoRA preserves a ceiling-limited development score; the adapter degrades it. They remain exploratory and cannot replace the candidate. The full-budget multi-seed fine-tuning benchmark remains incomplete. No paid compute was used.
+
+- [Consolidated academic report](docs/Consolidated_Research_Report.md), [Phase 3 protocol](docs/Phase3_Protocol.md), and [faculty presentation guide](docs/Faculty_Presentation_Guide.md)
+- [Verified predictions, tables, intervals, figures, learned PEFT weights and provenance](research/results/phase3_v1)
+- [Phase 3 execution/reanalysis guide](research/phase3/README.md) and [reproduction instructions](REPRODUCIBILITY.md)
+
+Actual localhost FastAPI validation passed on ten real-image uploads with frozen-score/probability/decision parity, history, UI and evaluation reports. Launch the selected local model and completed records with `python -m research.phase3.serve`; configure `NUTRIVISION_RUN` if using a reconstructed bundle. Large recovery checkpoints and raw images remain local with hashes and need separate backup. Compact learned tensors and per-image evidence are committed.
+
 ## Executed larger-data CPU development study
 
 The second study completed 69 fresh neural optimization runs: 12 independent 100-epoch frozen-encoder heads on 5,993 training images, 36 matched 100-epoch heads on nested 100/500/1,500-image subsets, and 21 bounded eight-epoch adaptation comparisons. Eight additional ridge-readout fits and 30 archived-checkpoint reference/intervention conditions investigate fine-tuning degradation. Swin-Tiny and ConvNeXt-Tiny received execution priority; all four pretrained systems remained eligible under the fixed selection rule.
 
 Validation selected **DINOv2 ViT-S/14, seed 42, with class-prototype cosine rejection**. On the inspected development-audit subset (380 known/1,872 unfamiliar images), the selected head achieves macro-F1 **0.9553**, known coverage **79.21%**, and unfamiliar acceptance **7.26%**; three of 301 accepted known predictions are wrong. The report includes conditional paired-image intervals, calibration, all six rejection scores, negative results and systematic failure analysis. No new official-test inference was performed.
 
-These are ten-known-class pretrained-system development results. The adaptation comparisons use 100 images and one seed, so they do not establish a final multi-seed full-fine-tuning benchmark. The official test split has historical exposure; newly untouched external confirmation remains necessary. Pretraining overlap, noisy source labels and capture dependence remain limitations.
+These are ten-known-class pretrained-system development results. The adaptation comparisons use 100 images and one seed, so they do not establish a final multi-seed full-fine-tuning benchmark. The official test split has historical exposure; Phase 3 supplies a small independently sourced external cohort, while larger expert-adjudicated confirmation remains necessary. Pretraining overlap, noisy source labels and capture dependence remain limitations.
 
 - [Executed research report](docs/Phase2_Research_Report.md), [fixed protocol](docs/Phase2_Protocol.md), and [visual failure review](docs/Phase2_Visual_Failure_Review.md)
 - [Versioned numerical evidence, logs, figures and portable candidate](research/results/phase2_v1)

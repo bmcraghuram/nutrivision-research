@@ -1,0 +1,33 @@
+{
+  "status": "candidates_acquired_pending_review",
+  "counts": {
+    "apple_pie": 12,
+    "caesar_salad": 12,
+    "chicken_curry": 12,
+    "french_fries": 12,
+    "hamburger": 12,
+    "ice_cream": 12,
+    "omelette": 12,
+    "pizza": 12,
+    "spaghetti_bolognese": 12,
+    "sushi": 12,
+    "croissant": 6,
+    "donut": 6,
+    "greek_salad": 6,
+    "hot_dog": 6,
+    "ramen": 6,
+    "sashimi": 6,
+    "spaghetti_carbonara": 6,
+    "frozen_yogurt": 6,
+    "dog": 6,
+    "cat": 1,
+    "flower": 6,
+    "car": 6,
+    "building": 6,
+    "bicycle": 6
+  },
+  "n": 199,
+  "exclusions": 629,
+  "created_utc": "2026-12-03T01:55:07.034257+00:00",
+  "configuration_sha256": "8b008b161f517e7eb05e6742e999ed001751738fb3a591699b6d42bf0d7f2dd8"
+}

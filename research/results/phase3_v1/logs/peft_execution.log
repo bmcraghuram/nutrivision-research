@@ -1,0 +1,35 @@
+python : Using cache found in 
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+At line:2 char:101
++ ... -research'; python -m research.phase3.peft *> runs/phase3_v1/peft_exe ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Using cache fou...2a1631e92725fc8:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8\d
+inov2\layers\block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+PEFT lora epoch 1 selection F1 1.0
+PEFT lora epoch 2 selection F1 1.0
+PEFT lora epoch 3 selection F1 1.0
+PEFT lora epoch 4 selection F1 1.0
+PEFT lora epoch 5 selection F1 1.0
+PEFT lora epoch 6 selection F1 1.0
+PEFT lora epoch 7 selection F1 1.0
+PEFT lora epoch 8 selection F1 1.0
+Using cache found in 
+C:\Users\RR\nutrivision-research\data\pretrained\hub\facebookresearch_dinov2_7764ea0f912e53c92e82eb78a2a1631e92725fc8
+PEFT adapter epoch 1 selection F1 0.99
+PEFT adapter epoch 2 selection F1 0.99
+PEFT adapter epoch 3 selection F1 0.9799
+PEFT adapter epoch 4 selection F1 0.9704
+PEFT adapter epoch 5 selection F1 0.9704
+PEFT adapter epoch 6 selection F1 0.9704
+PEFT adapter epoch 7 selection F1 0.9704
+PEFT adapter epoch 8 selection F1 0.9704

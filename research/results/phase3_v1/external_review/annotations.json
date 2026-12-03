@@ -1,0 +1,1793 @@
+{
+  "commons:204065571": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 1,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203904239": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 2,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:199014941": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 3,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:198278421": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 4,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:198278310": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 5,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:198170074": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 6,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:192036293": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 7,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:191849225": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 8,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204187598": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 9,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204155189": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 10,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204147455": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 11,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204141364": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 12,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195919": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 13,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195918": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 14,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195699": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 15,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195697": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 16,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203334643": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 17,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202791652": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 18,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202791654": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 19,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:201728186": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 20,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:189509861": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 21,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:189301074": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 22,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:186686393": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 23,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179839402": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 24,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195163": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 25,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195162": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 26,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204194387": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 27,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204191056": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 28,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204189357": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 29,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204061134": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 30,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204058427": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 31,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204055562": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 32,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204055104": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 33,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204054160": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 34,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204043748": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 35,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203977434": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 36,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203976520": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 37,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204070402": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 38,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204056708": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 39,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203970533": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 40,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203948383": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 41,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204155376": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 42,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204155351": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 43,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204132435": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 44,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204115756": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 45,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204070126": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 46,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204064082": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 47,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203683426": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 48,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203683418": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 49,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204186629": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 50,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204186625": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 51,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204162507": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 52,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204162497": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 53,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203976128": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 54,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203949564": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 55,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203940331": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 56,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203939624": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 57,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203863424": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 58,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203842951": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 59,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203828588": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 60,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203826118": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 61,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203213762": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 62,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203187608": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 63,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:194405837": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 64,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:163493600": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 65,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:190777506": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 66,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:178589773": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 67,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:178134191": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 68,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:166651615": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 69,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204129798": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 70,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203986803": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 71,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203986802": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 72,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203635346": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 73,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203418609": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 74,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203384228": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 75,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203376087": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 76,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203376085": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 77,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203787023": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 78,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202004659": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 79,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:201957777": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 80,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:201743109": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 81,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204147465": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 82,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204101093": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 83,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204097147": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 84,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204068694": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 85,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204058556": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 86,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203978682": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 87,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203977126": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 88,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203970545": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 89,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204055116": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 90,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204055060": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 91,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203964409": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 92,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203930466": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 93,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203686849": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 94,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203686847": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 95,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203555127": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 96,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203364472": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 97,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204160129": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 98,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204147464": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 99,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204138560": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 100,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204129038": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 101,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204129037": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 102,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204092395": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 103,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204072946": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 104,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204068628": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 105,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203970473": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 106,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203934630": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 107,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203920393": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 108,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203686857": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 109,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203801980": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 110,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203801976": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 111,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203269311": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 112,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203212966": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 113,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202827062": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 114,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:197071461": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 115,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:190327155": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 116,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:184362155": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 117,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:183820844": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 118,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:183726509": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 119,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:183724889": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 120,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:182102763": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 121,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:194064320": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 122,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:192420556": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 123,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:186074057": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 124,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:184053775": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 125,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203970463": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 126,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203890079": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 127,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203890075": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 128,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203850025": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 129,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203713881": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 130,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203615027": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 131,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203615022": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 132,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203396003": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "page",
+    "contact_sheet_number": 133,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:186110950": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 1,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:186110947": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 2,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179284252": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 3,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179284250": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 4,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179160731": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 5,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179091097": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 6,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:178935899": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 7,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:178372943": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 8,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203976398": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 9,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203938823": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 10,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203828301": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 11,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203827068": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 12,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203683425": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 13,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203659078": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 14,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203658756": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 15,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203428917": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 16,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203256909": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 17,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203256907": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 18,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203249017": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 19,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203249016": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 20,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203963706": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 21,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203949358": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 22,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203942714": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 23,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203942713": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 24,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203100898": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 25,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202970659": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 26,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202968199": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 27,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202927160": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 28,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204068569": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 29,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204065553": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 30,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204062349": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 31,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204060930": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 32,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:182102762": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 33,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:181390621": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 34,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:180527901": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 35,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:179531850": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 36,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203395841": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 37,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203386775": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 38,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203382043": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 39,
+    "multiple_foods": false,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203276806": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 40,
+    "multiple_foods": true,
+    "known_food_present": true,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203919347": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 41,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203891307": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 42,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203661327": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 43,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203661325": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 44,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:164934872": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 45,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:162413460": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 46,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:200837533": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 47,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:200837528": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 48,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203430579": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 49,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:203405518": {
+    "status": "exclude",
+    "reason": "Eligible photograph beyond fixed category cap, after blinded exclusions in retrieval order.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 50,
+    "multiple_foods": true,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202685270": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 51,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:202685271": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 52,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:182308313": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 53,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:181605628": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 54,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:161279169": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 55,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:156806271": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 56,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204109445": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 57,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204109443": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 58,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204161224": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 59,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204155345": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 60,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204190639": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 61,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204190638": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 62,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195630": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 63,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204195627": {
+    "status": "include",
+    "reason": "Photograph visibly contains the metadata-named dish/object; recipe identity supported by source description.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 64,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204141346": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 65,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  },
+  "commons:204126146": {
+    "status": "exclude",
+    "reason": "Wrong search referent, uncertain recipe, non-photographic/composite content, or visually redundant scene; excluded during blinded review.",
+    "contact_sheet_set": "remaining_page",
+    "contact_sheet_number": 66,
+    "multiple_foods": false,
+    "known_food_present": false,
+    "label_confidence": "source-supported visual label, single AI-assisted reviewer; no independent expert adjudication"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "accuracy": {
+    "estimate": 0.0,
+    "lower_95": 0.0,
+    "upper_95": 0.0
+  },
+  "known_coverage": {
+    "estimate": -0.020000000000000018,
+    "lower_95": -0.06000000000000005,
+    "upper_95": 0.0
+  },
+  "unknown_acceptance": {
+    "estimate": 0.0,
+    "lower_95": 0.0,
+    "upper_95": 0.0
+  }
+}

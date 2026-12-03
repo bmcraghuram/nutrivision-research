@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "method": "lora",
+      "epoch": 8,
+      "optimizer_states": 6,
+      "rng_states_present": true,
+      "actual_gradient_flow": true,
+      "exports": [
+        {
+          "path": "research/results/phase3_v1/exploratory_peft/lora/selected_trainable_weights.npz",
+          "sha256": "ab7f71ee62a861fb5467eaa1da777f783d510839230952a99c928d28ec6c60c8",
+          "parameters": 16138
+        },
+        {
+          "path": "research/results/phase3_v1/exploratory_peft/lora/last_trainable_weights.npz",
+          "sha256": "3d7784d07db2c034138cf8ea1748b3a53158aa223fc283fc98af8576776d6a5b",
+          "parameters": 16138
+        }
+      ],
+      "reconstruction": "Instantiate pinned DINOv2 + same trained head; inject method with research.phase3.peft.inject; overlay these named trainable tensors on the frozen base. Exploratory only; no calibrated rejection bundle."
+    },
+    {
+      "method": "adapter",
+      "epoch": 8,
+      "optimizer_states": 10,
+      "rng_states_present": true,
+      "actual_gradient_flow": true,
+      "exports": [
+        {
+          "path": "research/results/phase3_v1/exploratory_peft/adapter/selected_trainable_weights.npz",
+          "sha256": "01cde37f0c3e44118e5f95711e6361cd4a2533d02a571ceab2f7856efef41e87",
+          "parameters": 29226
+        },
+        {
+          "path": "research/results/phase3_v1/exploratory_peft/adapter/last_trainable_weights.npz",
+          "sha256": "e56fe156043b333106472e183807dc0e7f22f36795e7d1d9bda29fd0ea5ecb79",
+          "parameters": 29226
+        }
+      ],
+      "reconstruction": "Instantiate pinned DINOv2 + same trained head; inject method with research.phase3.peft.inject; overlay these named trainable tensors on the frozen base. Exploratory only; no calibrated rejection bundle."
+    }
+  ]
+}

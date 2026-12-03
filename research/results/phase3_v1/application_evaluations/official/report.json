@@ -1,0 +1,16 @@
+{
+  "created_at": "2026-12-03T01:42:34.043447+00:00",
+  "policy_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+  "policy": {
+    "method": "embedding_distance"
+  },
+  "metrics": {
+    "accuracy_id": 0.9759807846277022,
+    "coverage_id": 0.8254603682946358,
+    "error_rate_accepted_id": 0.01066925315227934,
+    "acceptance_rate_ood": 0.045218087234893956
+  },
+  "scope": "Reserved official test: historically exposed dataset, frozen prospective evaluation",
+  "research_report": "docs/Consolidated_Research_Report.md",
+  "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34"
+}

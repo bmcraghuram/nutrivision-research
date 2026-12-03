@@ -1,5 +1,21 @@
 # Reproduction runbook
 
+## Frozen Phase 3 evidence and local deployment
+
+The selected Phase 2 bundle is unchanged. Run `python -m research.phase3.verify_evidence` to check byte hashes and reconstruct all 5,095 official/external head logits, prototype scores, probabilities and metrics using NumPy and committed evidence. This does not rerun the pretrained encoder or optimization. `research/results/phase3_v1` includes exact manifests, external source/license attributions and a pre-inference label seal, all outputs, 2,000-draw conditional uncertainty analyses, PNG/SVG/PDF figures and actual learned LoRA/adapter tensors.
+
+For full image inference, install `.[benchmark,dev]`, reconstruct the candidate using the Phase 2 instructions below and use the pinned DINOv2 revision. Set `NUTRIVISION_RUN` to the reconstructed bundle, `TORCH_HOME` to its pretrained cache and run `python -m research.phase3.serve`. Separate completed official/external records appear without rewriting historical deployment metadata. `python -m research.phase3.verify_http` executes actual local HTTP parity checks against the author-run candidate and retained real photos; adjust the candidate path in `research.phase3.common` for another checkout layout.
+
+The author execution used Python 3.14 on Windows CPU, with research dependencies in `.research_deps`; set `PYTHONPATH` to that directory plus the repository for that environment. Prefer the recorded dependency snapshots and validate a clean environment. Python >=3.12 is supported, but cross-platform bitwise inference equality is not guaranteed. No GPU or paid compute was provisioned.
+
+For image evaluation, acquire/validate official Food-101 with the existing fresh-benchmark workflow and preserve the official split. `python -m research.phase3.freeze` verifies identity and reserved indices before `python -m research.phase3.evaluate`. It resumes flushed features/logits under `runs/phase3_v1/official`; completed evidence is verified and skipped. It never fits. The official dataset was historically exposed and is not newly untouched test data.
+
+External raw photographs remain in `data/phase3_external`; hashes, original/source-page/download URLs, licenses, credits and date evidence are in the sealed manifest. Re-download the exact linked thumbnail bytes and require recorded SHA256, or retain a separate licensed backup. Remote changes may prevent exact recovery. A new `python -m research.phase3.acquire_external --broad-search` retrieval depends on the live index and is a new cohort, not exact historical reproduction. Do not relabel the confirmation cohort after outcomes; future development needs new images. Source photos are not covered by the software license.
+
+`python -m research.phase3.stress` resumes the seven fixed paired conditions. `python -m research.phase3.peft` resumes two 100-training-image, eight-epoch exploratory fits using last model/optimizer/scheduler/RNG/generator state on Phase 2 train/selection only. Full recovery states remain under ignored `runs/phase3_v1/exploratory_peft` with a committed hash registry; back up separately. Compact selected/last trainable tensors can be overlaid on the same pinned encoder/head after `research.phase3.peft.inject`; they have no refitted calibration/rejection deployment bundle and cannot replace the frozen candidate based on confirmation outcomes.
+
+`python -m research.phase3.publish` and `python -m research.phase3.report` regenerate reporting artifacts from completed local measurements. The 37 application/research unit tests and five fresh-benchmark tests are software contracts, not performance evidence. See the [implementation guide](research/phase3/README.md) and [consolidated report](docs/Consolidated_Research_Report.md) for evidence boundaries and remaining limitations.
+
 ## Larger frozen-feature and adaptation development study
 
 This is a separate ten-known-class development study. See [phase-two protocol](docs/Phase2_Protocol.md), [implementation runbook](research/phase2/README.md), and the executed `docs/Phase2_Research_Report.md` when complete. It does not certify a final full-fine-tuning benchmark. The official test split also has historical NutriVision exposure; this phase performs no new test inference, and a newly untouched external confirmation remains necessary.

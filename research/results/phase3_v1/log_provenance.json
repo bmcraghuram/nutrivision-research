@@ -1,0 +1,79 @@
+[
+  {
+    "local_path": "runs/phase3_v1/benchmark_software_execution.log",
+    "local_sha256": "3a95ec352d2b2d8d66ae59ff89e889b40a1af794c137862ba56de59521a88701",
+    "published_path": "research/results/phase3_v1/logs/benchmark_software_execution.log",
+    "published_sha256": "0886ddd1be784d48f90b5c8817a573b9b907aa371ee5ae70ecbd6e93a344210c",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/external_acquisition.log",
+    "local_sha256": "01663a44bf10616e617d4b3968be44875297e2455783c7abc1cc30e2b96c54c5",
+    "published_path": "research/results/phase3_v1/logs/external_acquisition.log",
+    "published_sha256": "e8b7c30abdf4dfcc0905c162b43777b898013df48e4cee1bc317e9d378a411e3",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/external_acquisition_v2.log",
+    "local_sha256": "e2f65d0d3291722e07fbe97ad1caa9e829ecbc00ebfc18985e8c5dc8f3276bea",
+    "published_path": "research/results/phase3_v1/logs/external_acquisition_v2.log",
+    "published_sha256": "1f978080fb7b02f48aa91499fa3bf2ac7fca48727ee38ac03c9e937ec28b4e9a",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/external_execution.log",
+    "local_sha256": "cbf1f548131b8dda827d0a15ae381153536d979e5743d6e9563c039d4f4e7628",
+    "published_path": "research/results/phase3_v1/logs/external_execution.log",
+    "published_sha256": "dee8189233c1d0e8b04b5eb56bce8dbd48a3b675e95980e6faa14e5ea52dc86f",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/http_execution.log",
+    "local_sha256": "53f5d72896ce888f9fbced5fa16d84e06f71dfb6e0f14fe4b19e6c15f5fc4251",
+    "published_path": "research/results/phase3_v1/logs/http_execution.log",
+    "published_sha256": "d5bddbf3f6e66f563d27e4620543492cde40ed5ff9cf7d33c2cf76e3dd96581e",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/http_server.log",
+    "local_sha256": "2c252f4bca6bc45b710cde8747e2b65a2e1feedf653dfebda8a9c40dadc5f261",
+    "published_path": "research/results/phase3_v1/logs/http_server.log",
+    "published_sha256": "d0156e61cee7c437ab0e699fb709633c2c187886383148a02998a45aad368a41",
+    "normalization": "utf-8 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/official_execution.log",
+    "local_sha256": "a6581cd32d98a823f111542f15f28d6d3a2efb2c0299b6c2f8593c0decac2bf1",
+    "published_path": "research/results/phase3_v1/logs/official_execution.log",
+    "published_sha256": "41b2cc5293c32523fab5456f41bb216246159995b2877642cc348dddfd3c0544",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/package_build.log",
+    "local_sha256": "a2e35a35f5b28ed0cf2a93144290878c523a941ee89624dccf6e831fec4651a3",
+    "published_path": "research/results/phase3_v1/logs/package_build.log",
+    "published_sha256": "c04af5f8c6d06ca1f4cc000d30d3465a650b69c6c909e405505d43ea15e55349",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/peft_execution.log",
+    "local_sha256": "0d2e74919161680cb04088e41e0856d00ce5c69de9425188d2f1d305225de648",
+    "published_path": "research/results/phase3_v1/logs/peft_execution.log",
+    "published_sha256": "997dd30b3d8d7c198af01f4cb6002953fbf11b1efdcb624a7df6a94991f6e13b",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/software_execution.log",
+    "local_sha256": "ab2beeee5d19bc21fc20e651a017e510e36bac0b1818b98b11013573bcc0a4c1",
+    "published_path": "research/results/phase3_v1/logs/software_execution.log",
+    "published_sha256": "0063c692a4e2270b45fdc6d6503f2869ea58ffaf444d2dea24bc18d8075044a3",
+    "normalization": "utf-16 to UTF8/LF"
+  },
+  {
+    "local_path": "runs/phase3_v1/stress_execution.log",
+    "local_sha256": "4ec3f4ce0ee39ca97ba23b2706bface8f15f717f1558d264ccaafe26e64bfcf1",
+    "published_path": "research/results/phase3_v1/logs/stress_execution.log",
+    "published_sha256": "ac26b62bd6ce4840f3b0f25919dd79346298aac6726c8bb722994ac659d9cdb0",
+    "normalization": "utf-16 to UTF8/LF"
+  }
+]

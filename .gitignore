@@ -16,3 +16,4 @@ build/
 var/
 !research/results/cpu_pilot/**/*.npz
 !research/results/phase2_v1/**/*.npz
+!research/results/phase3_v1/**/*.npz

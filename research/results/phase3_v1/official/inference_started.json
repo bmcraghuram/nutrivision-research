@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-03T01:42:34.043447+00:00",
+  "configuration": {
+    "manifest_sha256": "b0c3b22fcfdf7cebf1b21be7799adfdfd4099c832215df95de693565aff6e729",
+    "protocol_sha256": "b51aa7ce10d884cc4d7fed2c36ee4dee36e5a858e2967b33b29ec721e4b79e9a",
+    "identity": {
+      "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+      "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+      "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+      "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+      "temperature": 0.5250806451285579,
+      "method": "embedding_distance",
+      "cutoff": 0.5935642667626342,
+      "confidence_cutoff": 0.9749241185140224,
+      "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+      "classes": [
+        "apple_pie",
+        "caesar_salad",
+        "chicken_curry",
+        "french_fries",
+        "hamburger",
+        "ice_cream",
+        "omelette",
+        "pizza",
+        "spaghetti_bolognese",
+        "sushi"
+      ]
+    },
+    "batch_size": 16,
+    "images": 4997
+  }
+}

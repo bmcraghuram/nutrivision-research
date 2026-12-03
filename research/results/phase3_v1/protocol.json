@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "deployment_sha256": "665d9556b3bc73689ba29647910fb565f4285635c383a725039523d11806a98a",
+    "model_sha256": "75d32955460430de19e8577a113d521a0c5d0ea2cd35809a0d94a4ee9e9bda34",
+    "geometry_sha256": "2081f15a9e3215226d94264f7279a1f64232db768649b29eef9c1c9b902a728b",
+    "selection_sha256": "cbe47f9568050b46659d5d0962c9c6788cf95c993d76a79a2d9eb656a733d213",
+    "temperature": 0.5250806451285579,
+    "method": "embedding_distance",
+    "cutoff": 0.5935642667626342,
+    "confidence_cutoff": 0.9749241185140224,
+    "encoder_tensor_sha256": "2ba3a7db564abda592884ce648315a2b7706ce584b6f23aa27476787592f4223",
+    "classes": [
+      "apple_pie",
+      "caesar_salad",
+      "chicken_curry",
+      "french_fries",
+      "hamburger",
+      "ice_cream",
+      "omelette",
+      "pizza",
+      "spaghetti_bolognese",
+      "sushi"
+    ]
+  },
+  "official_manifest_sha256": "b0c3b22fcfdf7cebf1b21be7799adfdfd4099c832215df95de693565aff6e729",
+  "official_images": 4997,
+  "official_known": 2498,
+  "metrics": [
+    "accuracy",
+    "macro_f1",
+    "nll",
+    "brier",
+    "ece_15_bins",
+    "known_coverage",
+    "accepted_known_error",
+    "unknown_acceptance",
+    "ood_auroc",
+    "risk_coverage"
+  ],
+  "bootstrap": {
+    "repetitions": 2000,
+    "seed": 20261213,
+    "unit": "image within source category; external photographer/session groups additionally"
+  },
+  "primary_policy": "Only frozen prototype-cosine rule; no architecture/seed/threshold reselection",
+  "secondary_policy": "Previously frozen confidence cutoff for descriptive comparison only; never eligible for replacement",
+  "external": {
+    "source": "Wikimedia Commons independently sourced real photographs",
+    "capture_year_minimum": 2024,
+    "minimum_dimension": 256,
+    "licenses": [
+      "CC0",
+      "CC BY 4.0",
+      "CC BY-SA 4.0",
+      "CC BY 3.0",
+      "CC BY-SA 3.0"
+    ],
+    "target_known_per_class": 8,
+    "target_unknown_per_class": 4,
+    "target_nonfood_per_class": 4,
+    "sampling": "Fixed queries and upload-time order; metadata/licensing and blinded visual review before inference. Record all exclusions and availability shortfalls.",
+    "independence": "Require own-work and post-2023 capture-date evidence, preferably matching camera EXIF; screen full Food101 audit and within external cohort. Metadata is not cryptographic proof of capture time.",
+    "annotation": "Dataset source label plus blinded visual review; ambiguous primary labels separated from closed-set classification; multi-food evidence recorded separately"
+  },
+  "stress": {
+    "scope": "Exploratory paired transformations of reserved source images, not new independent samples",
+    "known_per_class": 5,
+    "unknown_per_class": 5,
+    "transformations": [
+      "clean",
+      "dark_0.4",
+      "bright_1.6",
+      "warm_light",
+      "blur_radius2",
+      "jpeg_quality20",
+      "downsample56"
+    ],
+    "seed": 20261214
+  },
+  "adaptation": {
+    "scope": "Exploratory ONLY on Phase2 train/select; no official/external confirmation images or results used to tune",
+    "seed": 42,
+    "training_images": 100,
+    "selection_images": 100,
+    "epochs": 8,
+    "methods": [
+      "frozen",
+      "partial",
+      "lora_qkv_rank4_last2",
+      "adapter_rank16_last2"
+    ],
+    "initialization": "Same selected trained head and official frozen encoder; no replacement of confirmation candidate"
+  },
+  "limitations": [
+    "Official test historically inspected in prior NutriVision work; this is a reserved-set evaluation, not newly untouched confirmation",
+    "Food101 source labels do not imply absence of known side foods",
+    "Independent external category/photographer sampling limited by availability",
+    "No claim of a new algorithm or full-budget fine-tuning winner"
+  ]
+}

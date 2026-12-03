@@ -1,0 +1,130 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.6750840878486634,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20148556846658203,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.0,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.5609808564186096,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.0,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.6014394760131836,
+      "head.weight": 0.10794053226709366,
+      "head.bias": 0.12464027106761932
+    },
+    "seconds": 46.324372799979756
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6605713748931885,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20135506482724833,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.029073037207126617,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.21865609288215637,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.03758670389652252,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.21336732804775238,
+      "head.weight": 0.05928284674882889,
+      "head.bias": 0.0593702457845211
+    },
+    "seconds": 45.701079699996626
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6463434076309205,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.2021838636813016,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.06405170261859894,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.16764459013938904,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.09472058713436127,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.2591691017150879,
+      "head.weight": 0.03826701268553734,
+      "head.bias": 0.042998675256967545
+    },
+    "seconds": 48.51625280000735
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6332649803161621,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20275125812573205,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.174667090177536,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.3939926028251648,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.13559643924236298,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.29820626974105835,
+      "head.weight": 0.053485628217458725,
+      "head.bias": 0.025100983679294586
+    },
+    "seconds": 50.39531469999929
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.621727638244629,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20329183263230413,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.03170651197433472,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.0814567506313324,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.027917873114347458,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.06340491026639938,
+      "head.weight": 0.015671037137508392,
+      "head.bias": 0.014817921444773674
+    },
+    "seconds": 49.55250109999906
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.61518221616745,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20368076837381172,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.33080002665519714,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.3803362548351288,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.4983730912208557,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.29626956582069397,
+      "head.weight": 0.06243514269590378,
+      "head.bias": 0.07542931288480759
+    },
+    "seconds": 44.5429627999838
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.6107509565353394,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20389517184816583,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.13833463191986084,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.3519258499145508,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.2544369399547577,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.5647544264793396,
+      "head.weight": 0.0900069996714592,
+      "head.bias": 0.08493849635124207
+    },
+    "seconds": 46.18242699999246
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.6088357257843018,
+    "selection_macro_f1": 1.0,
+    "selection_nll": 0.20393726526200848,
+    "trainable_parameters": 16138,
+    "first_batch_gradient_norms": {
+      "encoder.0.blocks.10.attn.qkv.lora_a": 0.14547611773014069,
+      "encoder.0.blocks.10.attn.qkv.lora_b": 0.3262335956096649,
+      "encoder.0.blocks.11.attn.qkv.lora_a": 0.15745413303375244,
+      "encoder.0.blocks.11.attn.qkv.lora_b": 0.28452712297439575,
+      "head.weight": 0.03853878006339073,
+      "head.bias": 0.022559653967618942
+    },
+    "seconds": 50.379414299997734
+  }
+]

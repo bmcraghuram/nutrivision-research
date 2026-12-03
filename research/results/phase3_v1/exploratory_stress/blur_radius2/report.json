@@ -1,0 +1,864 @@
+{
+  "n": 100,
+  "n_known": 50,
+  "n_unfamiliar_food": 50,
+  "n_nonfood": 0,
+  "classes_present": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "primary": {
+    "macro_f1": 0.9797979797979798,
+    "accuracy": 0.98,
+    "nll": 0.04037885675956292,
+    "brier": 0.014151481427291708,
+    "ece": 0.03217692733596286,
+    "known_coverage": 0.78,
+    "accepted_known_error": 0.0,
+    "unknown_acceptance": 0.06,
+    "ood_auroc": 0.9448
+  },
+  "fixed_confidence_secondary": {
+    "macro_f1": 0.9797979797979798,
+    "accuracy": 0.98,
+    "nll": 0.04037885675956292,
+    "brier": 0.014151481427291708,
+    "ece": 0.03217692733596286,
+    "known_coverage": 0.72,
+    "accepted_known_error": 0.0,
+    "unknown_acceptance": 0.12,
+    "ood_auroc": 0.8996
+  },
+  "calibration_raw": {
+    "macro_f1": 0.9797979797979798,
+    "accuracy": 0.98,
+    "nll": 0.20715900911140475,
+    "brier": 0.06102593965477783,
+    "ece": 0.16610898873433338,
+    "known_coverage": 0.78,
+    "accepted_known_error": 0.0,
+    "unknown_acceptance": 0.06,
+    "ood_auroc": 0.9448
+  },
+  "per_category": [
+    {
+      "category": "apple_pie",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 0.4,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 2,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "baklava",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.2,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 1,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "beef_carpaccio",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.2,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 1,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "caesar_salad",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 0.8,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 4,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "chicken_curry",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 0.0,
+      "accuracy": 0.8,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "clam_chowder",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "edamame",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "french_fries",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 5,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "gyoza",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "hamburger",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 5,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "hummus",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.2,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 1,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "ice_cream",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 0.6,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 3,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "lobster_bisque",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "miso_soup",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "omelette",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 5,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "paella",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "pizza",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 5,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "ramen",
+      "n": 5,
+      "kind": "unfamiliar",
+      "acceptance": 0.0,
+      "accuracy": null,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "spaghetti_bolognese",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 5,
+        "sushi": 0
+      }
+    },
+    {
+      "category": "sushi",
+      "n": 5,
+      "kind": "known",
+      "acceptance": 1.0,
+      "accuracy": 1.0,
+      "accepted_prediction_counts": {
+        "apple_pie": 0,
+        "caesar_salad": 0,
+        "chicken_curry": 0,
+        "french_fries": 0,
+        "hamburger": 0,
+        "ice_cream": 0,
+        "omelette": 0,
+        "pizza": 0,
+        "spaghetti_bolognese": 0,
+        "sushi": 5
+      }
+    }
+  ],
+  "failures": [
+    {
+      "sample_id": "chicken_curry/505734.jpg",
+      "source_class": "chicken_curry",
+      "predicted_class": "spaghetti_bolognese",
+      "kind": "known_error",
+      "accepted": false,
+      "score": 0.541269127235637,
+      "confidence": 0.5036607127846764
+    },
+    {
+      "sample_id": "baklava/295863.jpg",
+      "source_class": "baklava",
+      "predicted_class": "apple_pie",
+      "kind": "accepted_unknown",
+      "accepted": true,
+      "score": 0.6004133701739025,
+      "confidence": 0.9687235120488752
+    },
+    {
+      "sample_id": "hummus/1466561.jpg",
+      "source_class": "hummus",
+      "predicted_class": "omelette",
+      "kind": "accepted_unknown",
+      "accepted": true,
+      "score": 0.6002290625447683,
+      "confidence": 0.6019060157753857
+    },
+    {
+      "sample_id": "beef_carpaccio/1440469.jpg",
+      "source_class": "beef_carpaccio",
+      "predicted_class": "caesar_salad",
+      "kind": "accepted_unknown",
+      "accepted": true,
+      "score": 0.5981226824832482,
+      "confidence": 0.8252431939341938
+    }
+  ],
+  "wilson_reference": {
+    "known_coverage": {
+      "events": 39,
+      "total": 50,
+      "estimate": 0.78,
+      "lower_95": 0.6475845041874634,
+      "upper_95": 0.8724608402978559
+    },
+    "accepted_known_error": {
+      "events": 0,
+      "total": 39,
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.08966685370757144
+    },
+    "unknown_acceptance": {
+      "events": 3,
+      "total": 50,
+      "estimate": 0.06,
+      "lower_95": 0.02061497034897397,
+      "upper_95": 0.16217091688838173
+    }
+  },
+  "unfamiliar_rejection": {
+    "n": 50,
+    "acceptance": 0.06,
+    "auroc_against_known": 0.9448
+  },
+  "nonfood_rejection": {
+    "n": 0,
+    "acceptance": null,
+    "auroc_against_known": null
+  },
+  "image_intervals": {
+    "accuracy": {
+      "estimate": 0.98,
+      "lower_95": 0.94,
+      "upper_95": 1.0
+    },
+    "macro_f1_all10": {
+      "estimate": 0.9797979797979798,
+      "lower_95": 0.9340659340659341,
+      "upper_95": 1.0
+    },
+    "known_coverage": {
+      "estimate": 0.78,
+      "lower_95": 0.7,
+      "upper_95": 0.84
+    },
+    "accepted_known_error": {
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.0
+    },
+    "unknown_acceptance": {
+      "estimate": 0.06,
+      "lower_95": 0.0,
+      "upper_95": 0.12
+    }
+  },
+  "unknown_difference_vs_fixed_confidence": {
+    "estimate": -0.06,
+    "lower_95": -0.16,
+    "upper_95": 0.039999999999999994
+  },
+  "interval_scope": "2000 within-source-category paired image samples, fixed model/policy; no selection, pretraining, capture-group or new-category uncertainty. Wilson supplements zero-event bootstrap.",
+  "risk_coverage": [
+    {
+      "coverage": 0.02,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.04,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.06,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.08,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.1,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.12,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.14,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.16,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.18,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.2,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.22,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.24,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.26,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.28,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.3,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.32,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.34,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.36,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.38,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.4,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.42,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.44,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.46,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.48,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.5,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.52,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.54,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.56,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.58,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.6,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.62,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.64,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.66,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.68,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.7,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.72,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.74,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.76,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.78,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.8,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.82,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.84,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.86,
+      "risk": 0.0
+    },
+    {
+      "coverage": 0.88,
+      "risk": 0.022727272727272728
+    },
+    {
+      "coverage": 0.9,
+      "risk": 0.022222222222222223
+    },
+    {
+      "coverage": 0.92,
+      "risk": 0.021739130434782608
+    },
+    {
+      "coverage": 0.94,
+      "risk": 0.02127659574468085
+    },
+    {
+      "coverage": 0.96,
+      "risk": 0.020833333333333332
+    },
+    {
+      "coverage": 0.98,
+      "risk": 0.02040816326530612
+    },
+    {
+      "coverage": 1.0,
+      "risk": 0.02
+    }
+  ],
+  "known_confusion": [
+    [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "condition": "blur_radius2",
+  "scope": "Exploratory paired perturbations; not independent external samples",
+  "predictions_sha256": "793548976601a4d0df8c626683d19ed02a819f9747927f70fbc65c3efd83df61"
+}

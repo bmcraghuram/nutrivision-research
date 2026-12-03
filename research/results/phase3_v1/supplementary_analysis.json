@@ -1,0 +1,209 @@
+{
+  "official": {
+    "calibration_intervals": {
+      "raw": {
+        "nll": {
+          "estimate": 0.19472309698775525,
+          "lower_95": 0.18246427025314152,
+          "upper_95": 0.20772954692222115
+        },
+        "brier": {
+          "estimate": 0.06210047749340299,
+          "lower_95": 0.055680090818989995,
+          "upper_95": 0.06878751508580354
+        },
+        "ece": {
+          "estimate": 0.11940695017096227,
+          "lower_95": 0.11385718177510613,
+          "upper_95": 0.1259152410990292
+        }
+      },
+      "scaled": {
+        "nll": {
+          "estimate": 0.07824672907310415,
+          "lower_95": 0.06352178606871832,
+          "upper_95": 0.09458661403630275
+        },
+        "brier": {
+          "estimate": 0.03662264367752417,
+          "lower_95": 0.02931517502004597,
+          "upper_95": 0.04425508754791338
+        },
+        "ece": {
+          "estimate": 0.010230968262720415,
+          "lower_95": 0.008584943535054726,
+          "upper_95": 0.016482897245977
+        }
+      }
+    }
+  },
+  "external": {
+    "calibration_intervals": {
+      "raw": {
+        "nll": {
+          "estimate": 0.7099594349682551,
+          "lower_95": 0.559861342927203,
+          "upper_95": 0.8677241594198786
+        },
+        "brier": {
+          "estimate": 0.3266173567834353,
+          "lower_95": 0.24802271578468849,
+          "upper_95": 0.411839450845264
+        },
+        "ece": {
+          "estimate": 0.10696402695581494,
+          "lower_95": 0.10031247089557933,
+          "upper_95": 0.2189300842667239
+        }
+      },
+      "scaled": {
+        "nll": {
+          "estimate": 0.6779662986631854,
+          "lower_95": 0.4316614054966698,
+          "upper_95": 0.9369680886460188
+        },
+        "brier": {
+          "estimate": 0.32093515240558257,
+          "lower_95": 0.20988049259752592,
+          "upper_95": 0.4428792691031669
+        },
+        "ece": {
+          "estimate": 0.11525936830982475,
+          "lower_95": 0.07791704304213425,
+          "upper_95": 0.20879269659116387
+        }
+      }
+    },
+    "subsets": [
+      {
+        "subset": "known_single_food",
+        "n": 29,
+        "accuracy": {
+          "events": 27,
+          "total": 29,
+          "estimate": 0.9310344827586207,
+          "lower_95": 0.7803541984972431,
+          "upper_95": 0.9808787338305667
+        },
+        "acceptance": {
+          "events": 19,
+          "total": 29,
+          "estimate": 0.6551724137931034,
+          "lower_95": 0.47345104090476137,
+          "upper_95": 0.80059281473325
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "known_multiple_food",
+        "n": 34,
+        "accuracy": {
+          "events": 21,
+          "total": 34,
+          "estimate": 0.6176470588235294,
+          "lower_95": 0.450410173444307,
+          "upper_95": 0.7609981667549109
+        },
+        "acceptance": {
+          "events": 10,
+          "total": 34,
+          "estimate": 0.29411764705882354,
+          "lower_95": 0.1683463067042242,
+          "upper_95": 0.4616890979471443
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "unfamiliar_without_visible_known_side_food",
+        "n": 19,
+        "accuracy": null,
+        "acceptance": {
+          "events": 4,
+          "total": 19,
+          "estimate": 0.21052631578947367,
+          "lower_95": 0.08507676632916253,
+          "upper_95": 0.43334278443814167
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "unfamiliar_with_known_side_food",
+        "n": 1,
+        "accuracy": null,
+        "acceptance": {
+          "events": 0,
+          "total": 1,
+          "estimate": 0.0,
+          "lower_95": 0.0,
+          "upper_95": 0.7934506856227626
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "camera_supported_known",
+        "n": 47,
+        "accuracy": {
+          "events": 40,
+          "total": 47,
+          "estimate": 0.851063829787234,
+          "lower_95": 0.7231437757640644,
+          "upper_95": 0.9259328000356828
+        },
+        "acceptance": {
+          "events": 23,
+          "total": 47,
+          "estimate": 0.48936170212765956,
+          "lower_95": 0.3527555503368215,
+          "upper_95": 0.6275754625177314
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "camera_supported_unknown",
+        "n": 29,
+        "accuracy": null,
+        "acceptance": {
+          "events": 4,
+          "total": 29,
+          "estimate": 0.13793103448275862,
+          "lower_95": 0.05497439964111964,
+          "upper_95": 0.30558993720352023
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "page_date_only_known",
+        "n": 16,
+        "accuracy": {
+          "events": 8,
+          "total": 16,
+          "estimate": 0.5,
+          "lower_95": 0.27999563610326017,
+          "upper_95": 0.7200043638967398
+        },
+        "acceptance": {
+          "events": 6,
+          "total": 16,
+          "estimate": 0.375,
+          "lower_95": 0.18481232558863633,
+          "upper_95": 0.6135895945449727
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      },
+      {
+        "subset": "page_date_only_unknown",
+        "n": 6,
+        "accuracy": null,
+        "acceptance": {
+          "events": 0,
+          "total": 6,
+          "estimate": 0.0,
+          "lower_95": 0.0,
+          "upper_95": 0.3903342879021653
+        },
+        "scope": "Descriptive post hoc subgroup; small and correlated; not a causal comparison."
+      }
+    ],
+    "metadata_revalidation": "All included images pass license/own-work/post2023/not-future/conflicting-camera-year checks against cached API responses."
+  }
+}
