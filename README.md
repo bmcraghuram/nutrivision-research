@@ -1,5 +1,17 @@
 # NutriVision | Reliable food recognition under distribution shift
 
+## Faculty review — start here
+
+**Question:** How reliable are pretrained food classifiers when images or categories differ from the development distribution?
+
+- **Method:** Frozen DINOv2 ViT-S/14 features, a learned linear head and a fixed prototype-cosine rejection policy; matched pretrained-system and adaptation comparisons.
+- **Result:** Known-class accuracy was 97.60% on the reserved official evaluation and 76.00% (57/75) on the separate Phase 4 external confirmation cohort. The study covers ten known classes, not the full Food-101 classification task.
+- **Interpretation:** Distribution shift substantially reduced accuracy, calibration and selective prediction reliability. No universal rejection-score or adaptation superiority was established.
+- **Review:** [Technical summary](technical_handoff/PROJECT_SUMMARY.md) · [Validation](technical_handoff/FINAL_VALIDATION_REPORT.md) · [Limitations](technical_handoff/RESEARCH_LIMITATIONS.md) · [Contributions](technical_handoff/CONTRIBUTION_RECORD.md).
+
+Unpublished AI-assisted research. Private access only; no clinical nutrition or algorithmic novelty claim. The phase-by-phase record below is preserved.
+
+
 **Research software and experimental case study** — food recognition, selective prediction, calibration, and unfamiliar-class rejection. Unpublished; not a clinical nutrition tool.
 
 ## CPU technical release and independent external confirmation
