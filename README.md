@@ -1,42 +1,63 @@
-# NutriVision | Reliable visual recognition under distribution shift
+# NutriVision
+### Reliable food recognition when the model does not know the answer
 
-**[Interactive research walkthrough](RESEARCH_WALKTHROUGH.ipynb)** — Start here for the scientific question, experimental design, step-by-step executable cells, result comparisons and interpretation. Open locally in JupyterLab to run the interactive controls. The notebook reanalyzes archived evidence; the original training and validation records remain authoritative.
+A classifier can be accurate on a benchmark and unreliable on an unfamiliar meal. NutriVision studies that gap: when to abstain, how pretrained representations transfer, and whether model adaptation or crop-based inference improves decisions under distribution shift.
 
+The research investigates ten known food categories, unfamiliar food and nonfood rejection. The application demonstrates recognition and nutrition lookup; recognition performance is evaluated separately from nutrition-service functionality.
 
-**Research focus:** Computer vision, pretrained representations, selective prediction and calibration.
+[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed Phase 4 notebook](research/phase4/CPU_Validation.ipynb) · [Technical summary](technical_handoff/PROJECT_SUMMARY.md) · [Repository map](REPOSITORY_MAP.md)
 
-## 1. Research question
-When should a food recognition model abstain, and how does adaptation of pretrained visual representations affect reliability on unfamiliar classes and independently sourced images?
+![Generalization across evaluation cohorts](research/results/phase4_v1/figures/confirmation_generalization.png)
 
-## 2. Experimental design
-The study uses ten known food categories, with unfamiliar food and nonfood images evaluated separately. Frozen EfficientNetV2, ConvNeXt, Swin and DINOv2 representations and bounded adaptation approaches are compared using development data. The selected DINOv2 ViT-S/14 linear head and class-prototype cosine rejection policy are frozen before the separate external confirmation.
+*The reserved official benchmark has historical exposure. Separate external images reveal substantial distribution shift.*
 
-## 3. Methodology
-1. Acquire authorized images and verify provenance, labels, splits and duplicate screening.
-2. Extract pretrained features and train matched lightweight readouts.
-3. Compare validation accuracy, macro-F1, calibration and rejection scores.
-4. Freeze model, calibration and threshold using development evidence.
-5. Evaluate reserved official images, separately sourced photos and paired image degradations.
-6. Analyze errors, coverage, unknown acceptance and adaptation failures; preserve predictions and model artifacts.
-
-## 4. Key results
+## Main results
 
 | Evaluation | Known accuracy | Known coverage | Accepted-known error |
-| --- | ---: | ---: | ---: |
-| Reserved official evaluation (2,498 known) | 97.60% | 82.55% | 1.07% |
+| --- | ---:| ---:| ---:|
+| Reserved official (2,498 known) | 97.60% | 82.55% | 1.07% |
 | Phase 4 external confirmation (75 known) | 76.00% | 58.67% | 13.64% |
 
-Phase 4 confirmation also contains 60 unfamiliar food images and 21 nonfood images: 9/60 and 0/21 were accepted, respectively. The official split has historical exposure; external convenience samples are small and labels lack independent expert adjudication. Adaptation gains did not establish a superior replacement. This is not a clinical nutrition tool.
+On Phase 4 confirmation, the frozen policy accepted 44 known images, of which six were wrong; nine of 60 unfamiliar foods and zero of 21 nonfood images were accepted. The result exposes a real reliability problem rather than a universal rejection guarantee. Small adaptation gains and crop alternatives did not establish a replacement for the selected DINOv2 model.
 
-## 5. Reproduce and inspect
-1. Clone the private repository with authorized access.
-2. Read the [CPU implementation and reproduction guide](research/phase4/README.md) and [reproducibility record](REPRODUCIBILITY.md).
-3. Inspect the [executed notebook](research/phase4/CPU_Validation.ipynb) and [Phase 4 predictions, figures and logs](research/results/phase4_v1) without retraining frozen experiments.
-4. Reconstruct the candidate using the documented official encoder and compact learned tensors; large raw datasets/checkpoints require separate authorized local copies.
-5. Follow the run-specific application instructions; compare outputs with the saved [validation report](technical_handoff/FINAL_VALIDATION_REPORT.md). The recorded local HTTP/browser checks passed; Docker was unavailable.
+![Rejection operating points](research/results/phase4_v1/figures/rejection_operating_points.png)
 
-## 6. Evidence and limitations
-[Technical summary](technical_handoff/PROJECT_SUMMARY.md) · [Research limitations](technical_handoff/RESEARCH_LIMITATIONS.md) · [Release checklist](technical_handoff/RELEASE_CHECKLIST.md) · [Contribution record](technical_handoff/CONTRIBUTION_RECORD.md).
+## How the research developed
 
-Unpublished empirical study; no new architecture or universal robustness claim. Contribution and development assistance are documented in the contribution record. Repository remains private. Detailed historical phases and original documentation remain available in Git history.
+| Study | Method | Entry point |
+| --- | --- | --- |
+| Original implementation | Food classification, barcode lookup, nutrition service and local history | [Training notebook](notebooks/NutriVision_ML_Training.ipynb), [application package](nutrivision/) |
+| CPU pilot | Real Food-101 acquisition, four pretrained architectures, resumable runs | [Fresh benchmark](research/fresh_benchmark/README.md), [benchmark code](research/fresh_benchmark/benchmark.py) |
+| Phase 2 | Frozen features, nested label counts, linear/ridge heads, adaptation and development-only selection | [Phase 2 guide](research/phase2/README.md), [training](research/phase2/train_cached.py), [selection](research/phase2/select.py) |
+| Phase 3 | Freeze the selected candidate, reserved and external evaluation, seven stress conditions, exploratory LoRA/adapter fits | [Phase 3 guide](research/phase3/README.md), [frozen evaluation](research/phase3/evaluate.py), [consolidated report](docs/Consolidated_Research_Report.md) |
+| Phase 4 | Capture-session separation, six fixed rejection rules, region recipes, 18 matched adaptation fits and six exploratory LoRA-rank fits, 23 stress conditions | [Phase 4 guide](research/phase4/README.md), [inference](research/phase4/infer.py), [selection](research/phase4/select.py), [adaptation](research/phase4/adapt.py), [metrics](research/phase4/metrics.py) |
+| Application and verification | Model/geometry integrity, FastAPI, browser and wheel checks, service retries, barcode checks | [API](nutrivision/api.py), [feature inference](nutrivision/feature_inference.py), [validation](technical_handoff/FINAL_VALIDATION_REPORT.md) |
+
+The current model is a frozen DINOv2 ViT-S/14 encoder with a learned linear head, temperature calibration and class-prototype cosine rejection. Selection was based on development evidence; later confirmation did not replace the policy. The external labels are weak source-supported annotations rather than independent expert ground truth.
+
+![Adaptation across seeds](research/results/phase4_v1/figures/adaptation_seeds_and_trajectories.png)
+
+## Reproduce, inspect and run
+
+**Start with the evidence.** Clone with authorized access, install JupyterLab, NumPy, pandas, Matplotlib and ipywidgets, then open the [research walkthrough](RESEARCH_WALKTHROUGH.ipynb). The [executed notebook](research/phase4/CPU_Validation.ipynb) contains historical populated results. Inspect [Phase 4 evidence](research/results/phase4_v1/) without retraining.
+
+**Reanalyze the archived results.** Read the [installation and reconstruction guide](technical_handoff/REPRODUCIBILITY.md). After installing the documented compatible environment, the Phase 4 guide describes the evidence verification and reporting commands:
+
+```sh
+python -m research.phase4.verify_release
+python -m research.phase4.figures
+python -m research.phase4.notebook
+```
+
+The last two commands generate reports/figures; use a disposable copy rather than overwriting the frozen release.
+
+**Train or recover the model.** Follow the relevant phase guides in order, using the authorized Food-101 files, local image manifests, official pretrained encoder and preserved checkpoint/cache directories. New acquisition is a new study, not a reproduction of the original external cohort. Do not use confirmation for fitting thresholds.
+
+**Launch the application.** Use the selected reconstructed author bundle and the [Phase 4 server instructions](research/phase4/README.md), with the trusted policy hash as appropriate. Prior HTTP/browser checks and clean installed-wheel reconstruction are documented in the [validation report](technical_handoff/FINAL_VALIDATION_REPORT.md). The Docker runtime was not available.
+
+## Research documentation
+
+[Data card](docs/Phase4_Dataset_Card.md) · [Model card](docs/Phase4_Model_Card.md) · [Original protocol](docs/Research_Protocol.md) · [Reproduction](REPRODUCIBILITY.md) · [Limitations](technical_handoff/RESEARCH_LIMITATIONS.md) · [Contributions](technical_handoff/CONTRIBUTION_RECORD.md)
+
+Unpublished work; ten-class task, no clinical nutrition claim. Raw external photos and full recovery weights are not distributed. No universal robustness or architecture novelty is established.
 
