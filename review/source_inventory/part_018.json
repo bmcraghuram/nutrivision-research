@@ -1,0 +1,153 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 18,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "nutrivision/train.py",
+      "git_blob_sha": "65a6b25b8ec7f29f50dc0d23f96f14f33b02d0ac",
+      "lines": 148,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "research/audit_rejection.py",
+      "git_blob_sha": "b8378e721bfeefb7dca6e92421d28fc384de088c",
+      "lines": 184,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/__init__.py",
+      "git_blob_sha": "290b95ba5e7717059c74b4ee3f699deba5dde1c0",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/acquire.py",
+      "git_blob_sha": "1e5c240abdd464700bb787201b03877e35991c0c",
+      "lines": 47,
+      "definitions": 1,
+      "review_cues": {
+        "network_io": [
+          22
+        ]
+      }
+    },
+    {
+      "path": "research/fresh_benchmark/analyze_development.py",
+      "git_blob_sha": "0f9b850b237605382de96c1b5d89722b8bf2f7a5",
+      "lines": 107,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/benchmark.py",
+      "git_blob_sha": "582dda9092840f7fffe8887eef8edc95fc43fcd1",
+      "lines": 211,
+      "definitions": 17,
+      "review_cues": {
+        "deserialization": [
+          111,
+          153,
+          207
+        ]
+      }
+    },
+    {
+      "path": "research/fresh_benchmark/export.py",
+      "git_blob_sha": "7208d6eec5396073ab8e8124f9645d7f1a33f58a",
+      "lines": 46,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/failure_contact.py",
+      "git_blob_sha": "cbca8b8bf07c3618833267e693e95ef5cf13d9cc",
+      "lines": 33,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/finish_cpu_study.py",
+      "git_blob_sha": "b40290ea0477be75e923417e3c4168fc5a393218",
+      "lines": 44,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/prefetch.py",
+      "git_blob_sha": "94a70a0f7899806deea299a385d89ee8a46f8240",
+      "lines": 26,
+      "definitions": 1,
+      "review_cues": {
+        "network_io": [
+          16
+        ]
+      }
+    },
+    {
+      "path": "research/fresh_benchmark/render_diagnostics.py",
+      "git_blob_sha": "0d5c3ce0bf7b536b8a2f371949b9f9b579f0feb8",
+      "lines": 33,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/report.py",
+      "git_blob_sha": "cbcdb37542dbd4fe491e31176d0441dc11b46f54",
+      "lines": 44,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/run_cpu_ablations.py",
+      "git_blob_sha": "a82a9cbbaf79ace21c0c4b9d143dd6bb0aa74d24",
+      "lines": 55,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/run_local_pilot.py",
+      "git_blob_sha": "b66e91b1b6302ffda2a8af124a266cb3d6bcf321",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/summarize_pilot.py",
+      "git_blob_sha": "5880127d9e7ddaafbcc9a631cc928b467e6a5af2",
+      "lines": 129,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/test_benchmark.py",
+      "git_blob_sha": "687978b7e2780512a1143a12de3532d505178924",
+      "lines": 68,
+      "definitions": 10,
+      "review_cues": {
+        "deserialization": [
+          39,
+          47
+        ]
+      }
+    },
+    {
+      "path": "research/fresh_benchmark/validate_data.py",
+      "git_blob_sha": "261f81029c1ebf0807e10c6e8cd79ce168107787",
+      "lines": 69,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/fresh_benchmark/verify_pilot_application.py",
+      "git_blob_sha": "8f2f3fb1660293ceb4540031f62258b80c54611f",
+      "lines": 53,
+      "definitions": 1,
+      "review_cues": {}
+    }
+  ]
+}

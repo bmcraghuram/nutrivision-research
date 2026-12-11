@@ -1,0 +1,170 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 72,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "research/phase3/review_external.py",
+      "git_blob_sha": "6afd0c4d7fa5e0d293c7aeb6e1dd45c73d38dbca",
+      "lines": 55,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/serve.py",
+      "git_blob_sha": "f986163f486a783cadaeccd4b7e1ac3f2a336bbf",
+      "lines": 18,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/statistics.py",
+      "git_blob_sha": "535484ba9bd874a213c18fb8f3f47c1a4604afc6",
+      "lines": 61,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/stress.py",
+      "git_blob_sha": "2ad9f56e80a9f22d88be2351d54cce8f0391e5f6",
+      "lines": 61,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/verify_evidence.py",
+      "git_blob_sha": "0b51e767370ae5932f78057730056199aa5e841d",
+      "lines": 36,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/verify_http.py",
+      "git_blob_sha": "47895838fddf4410a8b9f07100650c6725da2140",
+      "lines": 71,
+      "definitions": 1,
+      "review_cues": {
+        "ignored_exception": [
+          27
+        ],
+        "network_io": [
+          21
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/__init__.py",
+      "git_blob_sha": "856122ec8c12518b47659cdbe36c90ee5dceecf6",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/acquire_barcode.py",
+      "git_blob_sha": "876c2a3a3d9086b80522e69f27e77bf13bd35261",
+      "lines": 31,
+      "definitions": 1,
+      "review_cues": {
+        "ignored_exception": [
+          24
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/acquire.py",
+      "git_blob_sha": "9691999344c037fe34c9ccdd8cbc42f167f3d093",
+      "lines": 66,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/adapt.py",
+      "git_blob_sha": "09db7d24fa856ddd49765ae53d3f0129c4d4f7a6",
+      "lines": 111,
+      "definitions": 4,
+      "review_cues": {
+        "deserialization": [
+          17,
+          18,
+          73,
+          104
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/analyze_adaptation.py",
+      "git_blob_sha": "8dbbe699e250ddd2ce6ae67bec36b25babe8ec6e",
+      "lines": 64,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          15,
+          24
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/analyze_rank.py",
+      "git_blob_sha": "2b87035925d223a28cd8e90c17fdb4d500f1e473",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          14,
+          24
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/analyze.py",
+      "git_blob_sha": "792b20edf22fc0bb4313a3a28f573eff0dda61f2",
+      "lines": 111,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/application.py",
+      "git_blob_sha": "ed6f0db69d1677030177369bbf86dffcb15058d0",
+      "lines": 87,
+      "definitions": 4,
+      "review_cues": {
+        "ignored_exception": [
+          29
+        ],
+        "network_io": [
+          23,
+          42
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/audit_data.py",
+      "git_blob_sha": "24cad3894494dd6f66f4dea368a00751ac6b1216",
+      "lines": 67,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/barcode_check.py",
+      "git_blob_sha": "50b55c0d9058f6d260295f56e9b061712ffb8d97",
+      "lines": 19,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/blinded_decisions.py",
+      "git_blob_sha": "92f857f2652bbb5a6818f8e6f4be59e78647c7b5",
+      "lines": 35,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/camera_barcode.py",
+      "git_blob_sha": "0baf9f0b08c3d8c02ad747d3920586454bf1de81",
+      "lines": 30,
+      "definitions": 1,
+      "review_cues": {}
+    }
+  ]
+}

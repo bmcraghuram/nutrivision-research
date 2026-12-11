@@ -1,0 +1,163 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 36,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "research/phase2/__init__.py",
+      "git_blob_sha": "2521f1b2e0899ea942ba5887fb1495850b3b3823",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/adapt.py",
+      "git_blob_sha": "5aa347c73ba1074560506bbf58f6c6f15a96f845",
+      "lines": 144,
+      "definitions": 5,
+      "review_cues": {
+        "deserialization": [
+          74,
+          75,
+          85
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/analyze.py",
+      "git_blob_sha": "4f55b6db127bde1aaf5217bc2031b7605db71881",
+      "lines": 215,
+      "definitions": 11,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/cache_features.py",
+      "git_blob_sha": "6ad39452df5963ea7f6e1f6fa6d90ab2fbfc42db",
+      "lines": 55,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          27
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/common.py",
+      "git_blob_sha": "4620e79144d96c86ae2c4e919b228e35e1069bba",
+      "lines": 113,
+      "definitions": 11,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/data_ablation.py",
+      "git_blob_sha": "0dbda5d72107272a0e391915e510c0e04473f2d6",
+      "lines": 76,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          43,
+          58
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/diagnose_pilot.py",
+      "git_blob_sha": "70bbe0bbbd0b02af04c020d4f9f7863ba80f7cb2",
+      "lines": 80,
+      "definitions": 3,
+      "review_cues": {
+        "deserialization": [
+          45,
+          46
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/export_candidate.py",
+      "git_blob_sha": "15b44ce2aa4aa934c7bd3189979de44bdf2cb760",
+      "lines": 50,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          34,
+          35
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/figures.py",
+      "git_blob_sha": "de6470f45609587cf4d3b774146ecca091123b83",
+      "lines": 112,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/finish.py",
+      "git_blob_sha": "2a833e9f6f8e256ff116f216fc275f45c95318e5",
+      "lines": 40,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/io.py",
+      "git_blob_sha": "73866d3a2f253c83adf24d7d619ad6f49c9c5b22",
+      "lines": 37,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/prepare_audit.py",
+      "git_blob_sha": "8a9015e399cfee9ee07b62747620886502826872",
+      "lines": 34,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/probe_refit.py",
+      "git_blob_sha": "53560873a28cea4292855d7eabec09ce4cc221d1",
+      "lines": 85,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          51
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/publish.py",
+      "git_blob_sha": "e91ffc8e41ae837b28c80d5cdac53972c9e09aa8",
+      "lines": 144,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/reanalyze.py",
+      "git_blob_sha": "9c15e4124c7486156fe05e4f7b2fa72e2efd221d",
+      "lines": 40,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/reconstruct.py",
+      "git_blob_sha": "433da8656781fc18d3de8a55600c48cde9591d0e",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/rejection.py",
+      "git_blob_sha": "cbfc5b5e9ce07a4b841e80edf1bced8561fd0660",
+      "lines": 71,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/report.py",
+      "git_blob_sha": "b70ea71b3e15cc763595b67ed8c4a66b9d476804",
+      "lines": 170,
+      "definitions": 6,
+      "review_cues": {}
+    }
+  ]
+}

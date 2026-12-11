@@ -1,0 +1,154 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 90,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "research/phase4/clean_probe.py",
+      "git_blob_sha": "e230b46f0db9c76215b16432be32b6fa2a97fb30",
+      "lines": 53,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/common.py",
+      "git_blob_sha": "9384e6023b21bcbf226856733bb54f4087e70f14",
+      "lines": 18,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/figures.py",
+      "git_blob_sha": "d353a88f0c2d78509186bd8defde452f738747b5",
+      "lines": 74,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/finalize.py",
+      "git_blob_sha": "f41fca463d7b789d353b1689d720b144ec772a71",
+      "lines": 128,
+      "definitions": 2,
+      "review_cues": {
+        "destructive_io": [
+          28
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/handoff.py",
+      "git_blob_sha": "1c5d3ef4daba07101601632474144ead45769d9b",
+      "lines": 236,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/infer.py",
+      "git_blob_sha": "a118f2c1d6fb9d9eb73fb111b09562a980f847a2",
+      "lines": 78,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/integrate.py",
+      "git_blob_sha": "da62f1b840f1da13d0e7776b26f60711e2d60bb3",
+      "lines": 26,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/metrics.py",
+      "git_blob_sha": "b4fc484e03782129950388376cf79ccbbcff3878",
+      "lines": 56,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/notebook.py",
+      "git_blob_sha": "bd0eeda40488b655f622598899188f50eca17f02",
+      "lines": 21,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/pipeline_parity.py",
+      "git_blob_sha": "377fba75fe48b23a512abac03c2c42b8d0771a84",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {
+        "ignored_exception": [
+          23
+        ],
+        "network_io": [
+          17
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/plan.py",
+      "git_blob_sha": "5f88f38341858fd3974f8f86258c0e25ff2a47de",
+      "lines": 38,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/rank_ablation.py",
+      "git_blob_sha": "2f9d67c164163bb4d050377ba07170271d739e64",
+      "lines": 49,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          30,
+          44
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/record_git_release.py",
+      "git_blob_sha": "f39f99b4d3b0f1241bac3f36e68e99ffabbdd029",
+      "lines": 36,
+      "definitions": 3,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/resources.py",
+      "git_blob_sha": "4f970cb209ed33e6a534dea73f0e84ded70cf876",
+      "lines": 24,
+      "definitions": 1,
+      "review_cues": {
+        "ignored_exception": [
+          17
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/review.py",
+      "git_blob_sha": "f1b33398132e8076b6005367235ccf086f49416c",
+      "lines": 45,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/robustness.py",
+      "git_blob_sha": "513fc72a4defbb8aa2cd5564b282e73d7c513161",
+      "lines": 58,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/select.py",
+      "git_blob_sha": "d047919c47065f1f1f4da76eca10c40aeac8aeb0",
+      "lines": 57,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/server.py",
+      "git_blob_sha": "b35f37256bf0f5c24d1b356ddc79d5259f5a96bb",
+      "lines": 23,
+      "definitions": 1,
+      "review_cues": {}
+    }
+  ]
+}

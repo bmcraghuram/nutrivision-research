@@ -1,0 +1,151 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read and lexical review-cue inventory for this batch; regex cues can include legitimate code, comments or fixtures and are not confirmed bugs or Python compilation.",
+  "start": 0,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "archive/original_streamlit.py",
+      "git_blob_sha": "7a0a760ab5c5cf6dbe0929e90c24e994a2eb6e4c",
+      "lines": 143,
+      "definitions": 7,
+      "review_cues": {
+        "network_io": [
+          67,
+          95
+        ]
+      }
+    },
+    {
+      "path": "nutrivision/__init__.py",
+      "git_blob_sha": "f98828d289fb9d1639ff5b7355ac6511f27abdbb",
+      "lines": 3,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/api.py",
+      "git_blob_sha": "1cc599fdcccebb3b9db6c6ec6fff712a54ac5cd7",
+      "lines": 155,
+      "definitions": 11,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/barcode.py",
+      "git_blob_sha": "b4db4250c6406b9fae13d8051dc68c9ddad9001a",
+      "lines": 31,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/cli.py",
+      "git_blob_sha": "0c1ff420b63c10bd8973e97ead87bbf02b1bbbf2",
+      "lines": 49,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/core.py",
+      "git_blob_sha": "bca861273709ae25395b3fbb498fb763860b4cb6",
+      "lines": 88,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/evaluate_predictions.py",
+      "git_blob_sha": "3cd213fab95bf85360d7f37c86211d4d227fb49b",
+      "lines": 146,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/evaluate.py",
+      "git_blob_sha": "578a1294befab1fec0a149938a9b58d301035901",
+      "lines": 233,
+      "definitions": 8,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/feature_inference.py",
+      "git_blob_sha": "1d01ec0bb34e5b0521369741bb972ecbdf0eefb0",
+      "lines": 93,
+      "definitions": 10,
+      "review_cues": {
+        "deserialization": [
+          55
+        ]
+      }
+    },
+    {
+      "path": "nutrivision/inference.py",
+      "git_blob_sha": "b060629362cf1ad6f88db55d25e2b312102ce791",
+      "lines": 89,
+      "definitions": 6,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/nutrition_api.py",
+      "git_blob_sha": "86637ae2d2b90f737f78e920d6df5b168723b9cb",
+      "lines": 86,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/policy.py",
+      "git_blob_sha": "093d9451e7281fd044f3b93bca7e61a5c558974b",
+      "lines": 114,
+      "definitions": 8,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/prepare_food101.py",
+      "git_blob_sha": "3db429a872a67020715f09c8f18854089fd0e882",
+      "lines": 129,
+      "definitions": 4,
+      "review_cues": {
+        "destructive_io": [
+          36
+        ]
+      }
+    },
+    {
+      "path": "nutrivision/report.py",
+      "git_blob_sha": "3c99350bb596ec5f11a32ee6eb502b0b04e0be9a",
+      "lines": 61,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/research_utils.py",
+      "git_blob_sha": "41f16ec9f5bcd9f19b0a10b33fc32aac9bd6e875",
+      "lines": 92,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/schemas.py",
+      "git_blob_sha": "e83dea66d0ebe8d6fa871365cf3a2ee1a5c0c07f",
+      "lines": 34,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/store.py",
+      "git_blob_sha": "22eb09c52ce98d1887bc0ca6f69e9758afe42ab9",
+      "lines": 29,
+      "definitions": 5,
+      "review_cues": {}
+    },
+    {
+      "path": "nutrivision/torch_inference.py",
+      "git_blob_sha": "627635783856329f7e54baaf0c694fda5389f31b",
+      "lines": 81,
+      "definitions": 9,
+      "review_cues": {
+        "deserialization": [
+          41
+        ]
+      }
+    }
+  ]
+}

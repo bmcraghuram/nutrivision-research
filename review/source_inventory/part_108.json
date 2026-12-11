@@ -1,0 +1,134 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 108,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "research/phase4/services.py",
+      "git_blob_sha": "1580ff69110ea48cab5d86552dd7b5d4e7088cd8",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {
+        "ignored_exception": [
+          24
+        ],
+        "network_io": [
+          19
+        ]
+      }
+    },
+    {
+      "path": "research/phase4/uncertainty.py",
+      "git_blob_sha": "56999958ca6e577eae6dbaec4fae2466a6491028",
+      "lines": 48,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase4/verify_release.py",
+      "git_blob_sha": "922250aeb367581b6f4289c71b2a31f8b3b88340",
+      "lines": 103,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/source_inventory.py",
+      "git_blob_sha": "90d8d80c021d2ed4fb0f717ad1a6ec5808ed4d58",
+      "lines": 29,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/verify_evidence.py",
+      "git_blob_sha": "10e3892fcad3f5bc120a20332e1459a5c0d27cae",
+      "lines": 55,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/verify_published_results.py",
+      "git_blob_sha": "d78edd43efb8d5288fd66ffd5501b07f454a7ae6",
+      "lines": 41,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/verify_software.py",
+      "git_blob_sha": "cf28d297c9dc8e60fa5a229f562783361cf22dab",
+      "lines": 37,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/view_score_study.py",
+      "git_blob_sha": "38c164117ca2590d8b00ec80cf695a48f886dcf1",
+      "lines": 49,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "scripts/audit_research.py",
+      "git_blob_sha": "215cccb4cd20a83b39c14cdfd57114bb18fe54b0",
+      "lines": 144,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/__init__.py",
+      "git_blob_sha": "66173aec46f4872ef3626ad8b9abd0a177334f34",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/smoke_training.py",
+      "git_blob_sha": "1ff29bde9fadac0c939711395de031d309af720b",
+      "lines": 58,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_application.py",
+      "git_blob_sha": "5eefb1a2b900cd877f3168baa1d839ca363dcd6e",
+      "lines": 161,
+      "definitions": 24,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_final_pipeline.py",
+      "git_blob_sha": "19d669ceae5c0638e4c01e6bc8829c3019ebd88f",
+      "lines": 136,
+      "definitions": 15,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "git_blob_sha": "555bc0cd2367d7632fcdaed16d3da15028e782c5",
+      "lines": 114,
+      "definitions": 16,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "git_blob_sha": "4be5acd8b0e2408895fd6929666314a4ca1e5a26",
+      "lines": 43,
+      "definitions": 7,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_phase4.py",
+      "git_blob_sha": "2b2540c675510ee258f5e36f3b0b4fe63205fb2d",
+      "lines": 63,
+      "definitions": 11,
+      "review_cues": {}
+    },
+    {
+      "path": "tests/test_torch_contract.py",
+      "git_blob_sha": "a79f102dc606d26d2b7a784fe018c38903dd5ab3",
+      "lines": 28,
+      "definitions": 3,
+      "review_cues": {}
+    }
+  ]
+}

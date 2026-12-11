@@ -1,0 +1,158 @@
+{
+  "snapshot": "b2d3b2a8093923acdb0212f9b5f2f7d74d26548b",
+  "scope": "Full source text read; lexical cues are review candidates, not confirmed defects or compilation.",
+  "start": 54,
+  "expected_total": 125,
+  "files": [
+    {
+      "path": "research/phase2/review_cases.py",
+      "git_blob_sha": "bfab1a611367c2b05dd25dff10158ff4f2420c54",
+      "lines": 39,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/select.py",
+      "git_blob_sha": "031ea197ca0a40af66fa373b05176717e3ec96b9",
+      "lines": 48,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/status.py",
+      "git_blob_sha": "0d9c027e697d252ab9a89e700504ca3c42395f60",
+      "lines": 30,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/train_cached.py",
+      "git_blob_sha": "f4f45b5cfa1bedde52d1a965cc9fd55de3de45d8",
+      "lines": 107,
+      "definitions": 2,
+      "review_cues": {
+        "deserialization": [
+          51,
+          72
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/verify_candidate.py",
+      "git_blob_sha": "5c0eb139a1be7cad32f56b701138b9912cf7af4c",
+      "lines": 83,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase2/verify_evidence.py",
+      "git_blob_sha": "288a46021f7fcc6d7bb23b1ee1015d553845238c",
+      "lines": 50,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          29,
+          38
+        ]
+      }
+    },
+    {
+      "path": "research/phase2/verify_reconstruction.py",
+      "git_blob_sha": "46733f671396aa4769196fee005d3938ffdb6a94",
+      "lines": 32,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/__init__.py",
+      "git_blob_sha": "fc39e8058edb8331f2dedc7640a89caac9f5ba08",
+      "lines": 2,
+      "definitions": 0,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/acquire_external.py",
+      "git_blob_sha": "e4990777d6f55f705481d5b94c1417053cf35411",
+      "lines": 141,
+      "definitions": 9,
+      "review_cues": {
+        "network_io": [
+          37
+        ]
+      }
+    },
+    {
+      "path": "research/phase3/audit.py",
+      "git_blob_sha": "4e5d992cd635378dbded635575c2c2eb2ec183e6",
+      "lines": 44,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/common.py",
+      "git_blob_sha": "10de7e4143d1eee3eb260e303f9af0c677c8edd4",
+      "lines": 43,
+      "definitions": 4,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/evaluate.py",
+      "git_blob_sha": "249e807e9767d50c03c48f9acdecc3d4dcdac024",
+      "lines": 69,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/export_peft.py",
+      "git_blob_sha": "8cc03220bd6fcff30108ec382ff390c576a797b3",
+      "lines": 31,
+      "definitions": 1,
+      "review_cues": {
+        "deserialization": [
+          11,
+          14
+        ]
+      }
+    },
+    {
+      "path": "research/phase3/freeze.py",
+      "git_blob_sha": "ea524ade406aae4a7cd80837d6856ee75c6925a0",
+      "lines": 69,
+      "definitions": 2,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/label_review_decisions.py",
+      "git_blob_sha": "5d20e6b2b4c4d8a637a4196d990f8353b10cb3e2",
+      "lines": 40,
+      "definitions": 1,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/peft.py",
+      "git_blob_sha": "947bd39614671111484dfd67cda21b53ffd4b930",
+      "lines": 98,
+      "definitions": 9,
+      "review_cues": {
+        "deserialization": [
+          67,
+          73
+        ]
+      }
+    },
+    {
+      "path": "research/phase3/publish.py",
+      "git_blob_sha": "d2d906f08a14c438bc5fa9dbe61d84087e40d8cb",
+      "lines": 187,
+      "definitions": 10,
+      "review_cues": {}
+    },
+    {
+      "path": "research/phase3/report.py",
+      "git_blob_sha": "6b12f5d1881894454343b76193ad9ef4a2c408d4",
+      "lines": 148,
+      "definitions": 4,
+      "review_cues": {}
+    }
+  ]
+}
