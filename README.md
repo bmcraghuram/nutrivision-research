@@ -61,3 +61,6 @@ The last two commands generate reports/figures; use a disposable copy rather tha
 
 Unpublished work; ten-class task, no clinical nutrition claim. Raw external photos and full recovery weights are not distributed. No universal robustness or architecture novelty is established.
 
+## Evidence verification
+
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
