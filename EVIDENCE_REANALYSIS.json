@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-11",
+  "scope": "Independent arithmetic and consistency reanalysis of committed numerical evidence using JavaScript; no model training, raw-source inference, Python notebook execution, or third-party replication is claimed. All rows of the listed text evidence were read; no restricted record-level content is reproduced in this receipt.",
+  "source_blobs": {
+    "research/results/phase4_v1/external_confirmation.json": {
+      "git_blob_sha": "4bf5273e4a12ef02976bbc8b61bdc144190c6b4c",
+      "rows": 156
+    },
+    "research/results/phase4_v1/external_development.json": {
+      "git_blob_sha": "ce89eac2dae2a07883a124f7173f1cfb8809b54d",
+      "rows": 52
+    },
+    "research/results/phase4_v1/external_evaluation.csv": {
+      "git_blob_sha": "d545657f9d259e412be41d6d0e6830e20a6d6115",
+      "rows": 6
+    },
+    "research/results/phase4_v1/adaptation_results.csv": {
+      "git_blob_sha": "01e9c3595f030a29addb6c147635142441fdf314",
+      "rows": 18
+    },
+    "research/results/phase4_v1/adaptation_statistics.json": {
+      "git_blob_sha": "c3779965f21a09cea71624702fcf2df421f07472",
+      "rows": 6
+    }
+  },
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Manifest group and byte-hash separation",
+      "passed": true,
+      "details": {
+        "confirmation_images": 156,
+        "development_images": 52,
+        "group_overlap": 0,
+        "sha256_overlap": 0,
+        "confirmation_kind_counts": {
+          "known": 75,
+          "unfamiliar": 60,
+          "nonfood": 21
+        },
+        "accepted_known": 44,
+        "accepted_errors": 6,
+        "accepted_unknown": 9,
+        "adaptation_rows": 18,
+        "adaptation_methods": 6,
+        "max_adaptation_mean_discrepancy": 0
+      }
+    },
+    {
+      "name": "Frozen operating-point counts",
+      "passed": true,
+      "details": {
+        "accepted": 44,
+        "wrong": 6,
+        "unknown": 9
+      }
+    },
+    {
+      "name": "Adaptation seed means",
+      "passed": true,
+      "details": {
+        "methods": 6,
+        "max_error": 0
+      }
+    }
+  ],
+  "results": {
+    "confirmation_images": 156,
+    "development_images": 52,
+    "group_overlap": 0,
+    "sha256_overlap": 0,
+    "confirmation_kind_counts": {
+      "known": 75,
+      "unfamiliar": 60,
+      "nonfood": 21
+    },
+    "accepted_known": 44,
+    "accepted_errors": 6,
+    "accepted_unknown": 9,
+    "adaptation_rows": 18,
+    "adaptation_methods": 6,
+    "max_adaptation_mean_discrepancy": 0
+  }
+}
