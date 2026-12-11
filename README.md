@@ -63,4 +63,4 @@ Unpublished work; ten-class task, no clinical nutrition claim. Raw external phot
 
 ## Evidence verification
 
-[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
+[Full-table numerical reanalysis](EVIDENCE_REANALYSIS.json) · [Source screening inventory](review/source_inventory/README.md) · [Run the source and notebook validation](RESEARCH_EXECUTION.md). The audit distinguishes recalculation from fresh training and records failure states explicitly.
