@@ -1,0 +1,836 @@
+{
+  "schema_version": 1,
+  "commit": "477cf864cc68f122027c90122bc17c0da8edc2af",
+  "python": "3.12.9",
+  "kernel": "research-audit",
+  "packages": {
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "ipython": "9.19.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2"
+  },
+  "source_notebook_sha256": "b95754af87f930b539c660c4ff42c89bdb3ee1f6fc89c73044dfb8dbd663d219",
+  "source_audit": {
+    "tracked_files": 1294,
+    "python_files": [
+      {
+        "path": "archive/original_streamlit.py",
+        "sha256": "5052ea16b40329a9d4a8238390d6fbe8966c73f14903891e4b665b2ae5a1bc52",
+        "lines": 143,
+        "definitions": 7
+      },
+      {
+        "path": "nutrivision/__init__.py",
+        "sha256": "91cb1809a25e609c218c9a489bea84b7cd01b8fc7132f708036795e0f6797a2f",
+        "lines": 2,
+        "definitions": 0
+      },
+      {
+        "path": "nutrivision/api.py",
+        "sha256": "c5300f6fc402af970c70431272067e1fd64fd32efd5b3674d19e0db01bbbc31a",
+        "lines": 154,
+        "definitions": 11
+      },
+      {
+        "path": "nutrivision/barcode.py",
+        "sha256": "8e71cc22a8e55e4d62f09e8fe29bb276ebb2b3cc176b440862923db3467cac6b",
+        "lines": 30,
+        "definitions": 1
+      },
+      {
+        "path": "nutrivision/cli.py",
+        "sha256": "301282e94afe4c4994df5517aa2d3c6c162caa592c14625e18011990d5bbc6d7",
+        "lines": 48,
+        "definitions": 2
+      },
+      {
+        "path": "nutrivision/core.py",
+        "sha256": "f9b8a1a23b059c55d37f40619c7bfe1c8357264b336a045274551a6266139b20",
+        "lines": 87,
+        "definitions": 7
+      },
+      {
+        "path": "nutrivision/evaluate.py",
+        "sha256": "219f9abb06772e4e4285c1647b6db41c4d088bf1f2df014ab7c6f67edc9a95af",
+        "lines": 232,
+        "definitions": 8
+      },
+      {
+        "path": "nutrivision/evaluate_predictions.py",
+        "sha256": "632a7a557695327877e1c5ce8f757ed1fa1bfe726a662bdb9ab16a2fd9cde623",
+        "lines": 145,
+        "definitions": 4
+      },
+      {
+        "path": "nutrivision/feature_inference.py",
+        "sha256": "ab2ddcdfbf9c4b250043b24dff2019e73be6b3c80fd4553dd80e5f6f868ae7d4",
+        "lines": 92,
+        "definitions": 10
+      },
+      {
+        "path": "nutrivision/inference.py",
+        "sha256": "dceba310b0aa76185e99637008f9117dc3a99f87b2d01c52e169af4f631cd825",
+        "lines": 88,
+        "definitions": 6
+      },
+      {
+        "path": "nutrivision/nutrition_api.py",
+        "sha256": "89dccdd630a9b571a6ea64754f7535053582c6f789f9bbacd2925e4c99543308",
+        "lines": 85,
+        "definitions": 5
+      },
+      {
+        "path": "nutrivision/policy.py",
+        "sha256": "f0a4a637f85061ea2aec9c9956211c9e9525c17452e50c13669699504a38f991",
+        "lines": 113,
+        "definitions": 8
+      },
+      {
+        "path": "nutrivision/prepare_food101.py",
+        "sha256": "dbad0c9a177ac47fb3cb8bf4a3ca68cd4ae465e78e023c8036d7b28b0b398b4f",
+        "lines": 128,
+        "definitions": 4
+      },
+      {
+        "path": "nutrivision/report.py",
+        "sha256": "0c3dbc15f83bf2c41494b2f9cac44fcff62151ba7299a981e1dd375b422eb749",
+        "lines": 60,
+        "definitions": 2
+      },
+      {
+        "path": "nutrivision/research_utils.py",
+        "sha256": "4f0ac487fe141bcdc8b4e6f1f6fa8b94b4b1459219ed524724cf094abf6f61c8",
+        "lines": 91,
+        "definitions": 5
+      },
+      {
+        "path": "nutrivision/schemas.py",
+        "sha256": "fa41b0df0a1f1b655ea8f9e20db23ec121f90cb040fce24581310c681d194517",
+        "lines": 33,
+        "definitions": 2
+      },
+      {
+        "path": "nutrivision/store.py",
+        "sha256": "76efc546db7727b33cc3ac9e29ba3155d73819bea9df9d35f461b5faf9020a6d",
+        "lines": 28,
+        "definitions": 5
+      },
+      {
+        "path": "nutrivision/torch_inference.py",
+        "sha256": "474898773cc9cd4996f76c4f4d46752b5f13de038fb7ea1ca4840538c370bfa4",
+        "lines": 80,
+        "definitions": 9
+      },
+      {
+        "path": "nutrivision/train.py",
+        "sha256": "3ebad0145df99d634c13a3f23891716a0871be3cade6cc06b62a968171ff9091",
+        "lines": 147,
+        "definitions": 7
+      },
+      {
+        "path": "research/audit_rejection.py",
+        "sha256": "ec5b3e1721066b58cc3d20ad3cb9749cd476b054bbad796d92b8d55d6310eb48",
+        "lines": 183,
+        "definitions": 4
+      },
+      {
+        "path": "research/fresh_benchmark/__init__.py",
+        "sha256": "0879d90151dc97bdba1e94fd85114301a41500ed4c8fad7e4e4cf1be2755588c",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "research/fresh_benchmark/acquire.py",
+        "sha256": "c5eea91abc66a164407c5b5589e5a0f5139badcb0583e024a9f2e0803e16c6d0",
+        "lines": 46,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/analyze_development.py",
+        "sha256": "bb8f5a91c794a0f7a56c93aaab619069640f9d2bf55d4d8d474be6e1a41fa2da",
+        "lines": 106,
+        "definitions": 2
+      },
+      {
+        "path": "research/fresh_benchmark/benchmark.py",
+        "sha256": "9590ac42b767bd923b6dce40675ca83ffa1155f084bd67cd00c17fe15b5dded0",
+        "lines": 210,
+        "definitions": 17
+      },
+      {
+        "path": "research/fresh_benchmark/export.py",
+        "sha256": "59f4d2327e2ed889228e1383b61b3e26543a602fa63eb1414ac2469ecc4b1b34",
+        "lines": 45,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/failure_contact.py",
+        "sha256": "e3ce269134398e9d39f579559962927534d114ee7f2f7794481c6aac620c8219",
+        "lines": 32,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/finish_cpu_study.py",
+        "sha256": "eaccd81aa33e17307bc0dc90aad73c8816e14d3207f88a6b75921fb385ae5e14",
+        "lines": 43,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/prefetch.py",
+        "sha256": "18d77a0b322dea24e72b023dcb58476ba497e1bf43c79b9c7bd523816080055a",
+        "lines": 25,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/render_diagnostics.py",
+        "sha256": "084acc79125278f2831985738ed0494c5b71d2796ce18c6049a468ae85d7de71",
+        "lines": 32,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/report.py",
+        "sha256": "8c0a221ad7c75859b4beed9ef5da803d81d42049fe1a4002a2a9ce9374bacee4",
+        "lines": 43,
+        "definitions": 4
+      },
+      {
+        "path": "research/fresh_benchmark/run_cpu_ablations.py",
+        "sha256": "269109fd9a01439c8c36e1bfe0f3d5e66c67c2967d9fae6654928b6e9da660df",
+        "lines": 54,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/run_local_pilot.py",
+        "sha256": "8f50a52e385316effd9fa5dda83fe9e59f3dfedbfd24ab635fc09a3c17ec44e1",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/fresh_benchmark/summarize_pilot.py",
+        "sha256": "8940699c62c4142f88f8340fa8b088a024f223b7a2d3d75c1345f487dd2a8a65",
+        "lines": 128,
+        "definitions": 3
+      },
+      {
+        "path": "research/fresh_benchmark/test_benchmark.py",
+        "sha256": "4dc6a7c42dd611aff5e315969ff4c0dc163a884db2f06845bbb3851b8557002c",
+        "lines": 67,
+        "definitions": 10
+      },
+      {
+        "path": "research/fresh_benchmark/validate_data.py",
+        "sha256": "dff8bb76f9b43844f7a72f1e64e0d307560aff8bc8e2060fcd8313a841a69e09",
+        "lines": 68,
+        "definitions": 2
+      },
+      {
+        "path": "research/fresh_benchmark/verify_pilot_application.py",
+        "sha256": "80b7a31988235399b886bd1fb6983ddd0337cf892935d6c25312d9b8f39185a1",
+        "lines": 52,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/__init__.py",
+        "sha256": "a18ccf650e22db46b39f664f15015fdd1421af7d272b3b81321c3de0d0b8986f",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "research/phase2/adapt.py",
+        "sha256": "dcfa44c054121c5d9aab1a5a3454364db45c11aea5040ea7491042bc52342375",
+        "lines": 143,
+        "definitions": 5
+      },
+      {
+        "path": "research/phase2/analyze.py",
+        "sha256": "8e3a989e923539bf2db01c4e83f5dacc6e61f90d9790e11dadbe92a59d209692",
+        "lines": 214,
+        "definitions": 11
+      },
+      {
+        "path": "research/phase2/cache_features.py",
+        "sha256": "221d824ff914d3630c786ee7b9ae4bfc85939671bf657d449a0cc12fa7094805",
+        "lines": 54,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase2/common.py",
+        "sha256": "ce3b6c39fbd2110cce0b0ef5ad7df50b1d14d9bad3f68a8556d7d77e1fcc449d",
+        "lines": 112,
+        "definitions": 11
+      },
+      {
+        "path": "research/phase2/data_ablation.py",
+        "sha256": "e8ad805315943a02b6ce41266f635888d356bbe69ff3ee59fde0991297a5b3fa",
+        "lines": 75,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/diagnose_pilot.py",
+        "sha256": "d8392e3d58b17976fd99ceba6650d1e862023e014a28257cb108fec85f3d7baf",
+        "lines": 79,
+        "definitions": 3
+      },
+      {
+        "path": "research/phase2/export_candidate.py",
+        "sha256": "a5c489b99a32451293e72da73c337faf31a7993ca019c4b06e5cc94b77525263",
+        "lines": 49,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/figures.py",
+        "sha256": "e7e9f3f69938070f5bd4ede1d077cd221c32e5efe84eb467d0260d6fd7bf2152",
+        "lines": 111,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase2/finish.py",
+        "sha256": "60ccd6a98ff1daecd518a7f6c619d545fb05eb98894b8988a6773c8a40b75813",
+        "lines": 39,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/io.py",
+        "sha256": "a7d0b1f2571cd3ea5e4f72a1af00e331131b39054e390ddb9420882c6ea22efc",
+        "lines": 36,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase2/prepare_audit.py",
+        "sha256": "65fe76fe4100a141ff6b12fa627529fa3d6ba9db3b52382afc295acf8d1e6974",
+        "lines": 33,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/probe_refit.py",
+        "sha256": "15ecbe69e1becaae3de137291214ec0b36878b64c1a10d3dd8dcd392fed6c83b",
+        "lines": 84,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase2/publish.py",
+        "sha256": "427cb1b6f587be87daa21f2a4f780e679e801aed4a756716857a6ebb93c4c1fe",
+        "lines": 143,
+        "definitions": 5
+      },
+      {
+        "path": "research/phase2/reanalyze.py",
+        "sha256": "d95b03876ab156cc00a91f0ad3ad5256e580c94e5d25153d23b174940751aede",
+        "lines": 39,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase2/reconstruct.py",
+        "sha256": "e616311919a7f66775d00142d39435148ec1ce704951bc7ea5628366960025f3",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/rejection.py",
+        "sha256": "6ce93c131824a635e461b6944b829c520f2d63fc54e38d398f746522d6e5dc7b",
+        "lines": 70,
+        "definitions": 6
+      },
+      {
+        "path": "research/phase2/report.py",
+        "sha256": "d98909a85727e4e7f22acd980a5f71e80b32fb1ebd1e1b9bb6fd8f2d76ac3bf2",
+        "lines": 169,
+        "definitions": 6
+      },
+      {
+        "path": "research/phase2/review_cases.py",
+        "sha256": "a7dfc264db0dfdbc51521ed5e32f7293f8ee6a654a79f664867447cfb3df0b9f",
+        "lines": 38,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/select.py",
+        "sha256": "058c034541bcd335c7fd6d397d144a5266ad5cd0d92518f2454b63950b442b20",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/status.py",
+        "sha256": "117d490de1702a1d304ecc182cc80c78230fa4495abe1702f2e532ee5d5abb17",
+        "lines": 29,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/train_cached.py",
+        "sha256": "f6a14c560284146e25e302ddb306389da15e5dc4b421a12c5959ea8a7da78a2d",
+        "lines": 106,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase2/verify_candidate.py",
+        "sha256": "faba566243c722baa6749fd075f5ef55e8fc7714658746ab9c531be73c61046e",
+        "lines": 82,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/verify_evidence.py",
+        "sha256": "3d989db23d5940a417fffda073e390355b3926ae0cd0c0c8dde4eb7e79b2ad14",
+        "lines": 49,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase2/verify_reconstruction.py",
+        "sha256": "d73969c003819e146a3cf4527dc1e63a6f5c36667cb155fd8be4168b719f0ed8",
+        "lines": 31,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/__init__.py",
+        "sha256": "430d4b618dfd388c2d49ed96120f018b19b8887b8c85323f5eb1ea0770537d62",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "research/phase3/acquire_external.py",
+        "sha256": "ae49703f2e833973ae987d4da8fdecafd8ea90a2d9f786fb921551697a6daaaf",
+        "lines": 140,
+        "definitions": 9
+      },
+      {
+        "path": "research/phase3/audit.py",
+        "sha256": "d46b5d6c8a7c534d1d74c01227d80171dd0c82d9a8f06f998ca0102d6d1ad3c7",
+        "lines": 43,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/common.py",
+        "sha256": "1d5dc862231a3e6a8bfc04d13049bc724b6166b21e56c7324aab757e1f2555be",
+        "lines": 42,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase3/evaluate.py",
+        "sha256": "54bf506a8666ff82b2db24b1cab920c03f432e2751abb1509471e38c1df1f589",
+        "lines": 68,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/export_peft.py",
+        "sha256": "0641a6fcaf696e9718eb72d571734c61c031bd7766fccabea0b1d6a9c4c3a3f3",
+        "lines": 30,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/freeze.py",
+        "sha256": "eb837bf037290babecbbe96e620b5a04de1ffab1aef6faa9766ef3033c8594ed",
+        "lines": 68,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase3/label_review_decisions.py",
+        "sha256": "4d0e610398d0f9c85da911525dca1956b13f78d8de15fa908ebbaac46d27aaa2",
+        "lines": 39,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/peft.py",
+        "sha256": "5b05ca01ee36db080c128c469e806eea9035f1ca385f06b275c2516802714c00",
+        "lines": 97,
+        "definitions": 9
+      },
+      {
+        "path": "research/phase3/publish.py",
+        "sha256": "8ca3060bc9eb1eb378715b562423a7f9b5436306ad7b8e9e0f4a2f989e60da09",
+        "lines": 186,
+        "definitions": 10
+      },
+      {
+        "path": "research/phase3/report.py",
+        "sha256": "04bd172773b89d6e5013f58a6738a2927baeffffeb98c1819dd20b6035bbcfc5",
+        "lines": 147,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase3/review_external.py",
+        "sha256": "90ea47ca5693e846586ee8fac54826dead05129bb939f482d5f99de685544b1f",
+        "lines": 54,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase3/serve.py",
+        "sha256": "5ad3de42087f7dc42ce9e82752aecbf07617e843845ce45865506b1342dac9ba",
+        "lines": 17,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/statistics.py",
+        "sha256": "7182dade5310a348535b67355977853a986281546a564072e8cadf510e93465d",
+        "lines": 60,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase3/stress.py",
+        "sha256": "55a238a4f5b0b14a1e03f00bf644186b90c63935bbd317118db4530a339e2a0f",
+        "lines": 60,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase3/verify_evidence.py",
+        "sha256": "7e8d2e7bbd4ae09222fde6fe5e3879a2accf87bab3aba964a1b633ee11915a87",
+        "lines": 35,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase3/verify_http.py",
+        "sha256": "d44c3efd975852356befd5b19ae128d4aefaf515a1efcda28eaa828943490b84",
+        "lines": 70,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/__init__.py",
+        "sha256": "cc6edbeb7e5db055cba2962f95df53afc57beb020465e609f1a2ccf7d87ccc8f",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "research/phase4/acquire.py",
+        "sha256": "0e7525cb0aac44c3c6036abd8d2fe62c4c5102ca407897afcfda069537ce88c0",
+        "lines": 65,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/acquire_barcode.py",
+        "sha256": "a5c7b4f69bb478859aa990a65f394d2aadeaab6cad3e97c0bd452c2cd2217d89",
+        "lines": 30,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/adapt.py",
+        "sha256": "da9443066baad68866aa2a051fe63cb475b383d2b34ebdf111a0ba535022f76d",
+        "lines": 110,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase4/analyze.py",
+        "sha256": "964deedbe9ff315dfd5e5eda07de6b420ce023837a312730eb5b5436eed68888",
+        "lines": 110,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase4/analyze_adaptation.py",
+        "sha256": "fd7c24308f9436c304a293ee22dd2a8b282ffcbac146e32095a7568af0818486",
+        "lines": 63,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/analyze_rank.py",
+        "sha256": "f052154127537409bf8383705140732f939346e85e2ee4c67a23ce81f4acb560",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/application.py",
+        "sha256": "945ab5a3c60200248b2f1f116f0ff88e4a4de29097eedc0ca3748d18451375cf",
+        "lines": 86,
+        "definitions": 4
+      },
+      {
+        "path": "research/phase4/audit_data.py",
+        "sha256": "c45bfa98e527b4c3e82a69c57a13a94a8f2cb39f22fccc537556316eaf68efb3",
+        "lines": 66,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/barcode_check.py",
+        "sha256": "eda16168e472581b5e25c56fc88ea09d0372248e4f516db389d0951188b63f9a",
+        "lines": 18,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/blinded_decisions.py",
+        "sha256": "6de570ecc36e29d45b073feba8ac48c16aef36fe204d71b76d76ffad8d1f928a",
+        "lines": 34,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/camera_barcode.py",
+        "sha256": "70aa6540485a477ecdf2325597be7f7d16a5c446149e6a2e02d3792cefb3837f",
+        "lines": 29,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/clean_probe.py",
+        "sha256": "7fc532dc21f540ba7b1ac6d934f09c5e90352ccf2875d137d941fa8ecc2f2bc8",
+        "lines": 52,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/common.py",
+        "sha256": "60d8528e1f4a6e483620beccd291c5f78139566c932bcd4d91e476846767d0eb",
+        "lines": 17,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/figures.py",
+        "sha256": "dead30b1d42a566c00bc2dca4be26d90ef1e03cc2e8328bd2c6f77cd8c6e8606",
+        "lines": 73,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/finalize.py",
+        "sha256": "c72caa5d6bccac00b0b8a8be16c852e0144c96a45a5a89469bb1b667ae257e20",
+        "lines": 127,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/handoff.py",
+        "sha256": "21b914dae24a5868c922c852a5b5e55d67019661caa541952d7b8138a71fad07",
+        "lines": 235,
+        "definitions": 3
+      },
+      {
+        "path": "research/phase4/infer.py",
+        "sha256": "b00fdd740159f06d294561bba2c2f1e4d0dd7dd9c3836da21c28b6f156ce7e6e",
+        "lines": 77,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/integrate.py",
+        "sha256": "87755742c656e3614be123b9b181c3e31e51b2692237beb7b3cbf0c5c4584802",
+        "lines": 25,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/metrics.py",
+        "sha256": "8124698fd32addb61bdaabccdf63549efae6601c1f9da971da5f7104d383b48c",
+        "lines": 55,
+        "definitions": 6
+      },
+      {
+        "path": "research/phase4/notebook.py",
+        "sha256": "01ed725e7ae8df792842e0f86d674612d0000b9743c7ec3b7386c84ee9eb186e",
+        "lines": 20,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/pipeline_parity.py",
+        "sha256": "12cb9ac60d23ea74b5301a2bc6e61fc59b86722897ff5d442cc60ad3f49f3fc2",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/plan.py",
+        "sha256": "fc9a97a2884ddf87226b6780f275801f8382f87b77912181735b87976faaec6c",
+        "lines": 37,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/rank_ablation.py",
+        "sha256": "92589045a842d49c4b146a3f662b2171de789f3e6726fe3fd12ce01b1056d975",
+        "lines": 48,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/record_git_release.py",
+        "sha256": "8b685d0c1930bdefde2acfdac195f0d5bfc0a66a95ae2edca0075cf5f03a5393",
+        "lines": 35,
+        "definitions": 3
+      },
+      {
+        "path": "research/phase4/resources.py",
+        "sha256": "33fc7cf5aa6fffafbea2aa189576f298b1ea4d02ea2f0a572a7f686c96229932",
+        "lines": 23,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/review.py",
+        "sha256": "46a0f714141187ce5a19cb3b90634aa7d06fa435bca927df5eff2fde1a87023b",
+        "lines": 44,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/robustness.py",
+        "sha256": "122438a74c03d684646b41cf9ce84647873ba1b2e3ecbcaba8686fd03dfb074b",
+        "lines": 57,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/select.py",
+        "sha256": "c7edb7a45c68ebe445a3a6570f421fcc252e668db5ac55a9e57e63ae82639ab0",
+        "lines": 56,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/server.py",
+        "sha256": "fde23f3832a9ee4bb69581ce422c6566cb0c9cee672f14936b25ec332ab04ea6",
+        "lines": 22,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/services.py",
+        "sha256": "b1f25cf87c28d3a11e9222a350e9590c27f7919f37dc8e9fb2e68edac7c65d43",
+        "lines": 47,
+        "definitions": 1
+      },
+      {
+        "path": "research/phase4/uncertainty.py",
+        "sha256": "f10899a7d98c15b6b2dcb46ee77252a5139971eff65f8506f8079b4632b4ab07",
+        "lines": 47,
+        "definitions": 2
+      },
+      {
+        "path": "research/phase4/verify_release.py",
+        "sha256": "a3578b9e5c7c369483712fc682f50299a55eca2e63ca475871b91f86ae9eabe2",
+        "lines": 102,
+        "definitions": 2
+      },
+      {
+        "path": "research/source_inventory.py",
+        "sha256": "71954635a73b86efd4609980f6557eaf53532d746ef229bbe5503c3f729f079e",
+        "lines": 28,
+        "definitions": 1
+      },
+      {
+        "path": "research/verify_evidence.py",
+        "sha256": "2e74c25ec1e6f8add12a365ad0346a9138aa8a09601f6bd042c90675c7d93aca",
+        "lines": 54,
+        "definitions": 2
+      },
+      {
+        "path": "research/verify_published_results.py",
+        "sha256": "d533c236903f321f87078120d745f6e7940419145272a8dde3c157cd23f88c76",
+        "lines": 40,
+        "definitions": 1
+      },
+      {
+        "path": "research/verify_software.py",
+        "sha256": "7f3eabc132279296f23d73cdee4a3e0023540ee4da78567537af6a73738e65fd",
+        "lines": 36,
+        "definitions": 1
+      },
+      {
+        "path": "research/view_score_study.py",
+        "sha256": "1fefe4b1a573b386e305ddf451fd6ac7e34304997664a6ccf644345d9dea25c5",
+        "lines": 48,
+        "definitions": 2
+      },
+      {
+        "path": "scripts/audit_research.py",
+        "sha256": "a777cc759c62140ad1e10b14faab08404a4d866a8213e8656ec5c18670360e41",
+        "lines": 143,
+        "definitions": 4
+      },
+      {
+        "path": "tests/__init__.py",
+        "sha256": "4e9ab7c0339719cc11f59cc365cf6560849472ca2c1b28cbf4239fc45e61b663",
+        "lines": 1,
+        "definitions": 0
+      },
+      {
+        "path": "tests/smoke_training.py",
+        "sha256": "82ca89a8229e82c38063e0b76c9d2c174ac833e39c9d4fdb74b53cdf3de0368c",
+        "lines": 57,
+        "definitions": 1
+      },
+      {
+        "path": "tests/test_application.py",
+        "sha256": "913046581b205c40a9eca34f1c211ba056de881f8b3f1bbaaf148898ff90cef9",
+        "lines": 160,
+        "definitions": 24
+      },
+      {
+        "path": "tests/test_final_pipeline.py",
+        "sha256": "6d0ef4981542eaa88beaf81b2e358d2343aa9c3ecfd5dd21738b28443927803d",
+        "lines": 135,
+        "definitions": 15
+      },
+      {
+        "path": "tests/test_phase2.py",
+        "sha256": "a5aced9daf8f4b9dd895ad0bc4d0c386da431cc00c3c73e275d00eb700d76c39",
+        "lines": 113,
+        "definitions": 16
+      },
+      {
+        "path": "tests/test_phase3.py",
+        "sha256": "3ad51ba3d4819ae4aad768e5794e0d08e6a9422003edeb8ae2de040cfea63715",
+        "lines": 42,
+        "definitions": 7
+      },
+      {
+        "path": "tests/test_phase4.py",
+        "sha256": "af340f3d18fb42b08d45b3a29010953a56b8b68e2e3be90c06cf3205aca75705",
+        "lines": 62,
+        "definitions": 11
+      },
+      {
+        "path": "tests/test_torch_contract.py",
+        "sha256": "8a4d7f422a781d2ea08d31654cb5deea1202d25469c1e4baf275465e0ed9d14c",
+        "lines": 27,
+        "definitions": 3
+      }
+    ],
+    "notebooks": [
+      {
+        "path": "RESEARCH_WALKTHROUGH.ipynb",
+        "sha256": "b95754af87f930b539c660c4ff42c89bdb3ee1f6fc89c73044dfb8dbd663d219",
+        "cells": 24,
+        "code_cells": 11,
+        "compiled_cells": 11
+      },
+      {
+        "path": "notebooks/NutriVision_Final_Project.ipynb",
+        "sha256": "72a8ce490d6aee4fc252e465a856ec06e9aea096b7fc3d9616de363a71093839",
+        "cells": 15,
+        "code_cells": 7,
+        "compiled_cells": 7
+      },
+      {
+        "path": "notebooks/NutriVision_Fresh_Evaluation.ipynb",
+        "sha256": "9ad4429f37b26e060eda3f8c6bc8b1f903b1a0e580a6207b4cb22b858d860125",
+        "cells": 11,
+        "code_cells": 8,
+        "compiled_cells": 8
+      },
+      {
+        "path": "notebooks/NutriVision_ML_Training.ipynb",
+        "sha256": "738164b68521818b5f6922943fee3e27d90b8fa61de68fbdbe8285c8d8abd307",
+        "cells": 34,
+        "code_cells": 18,
+        "compiled_cells": 18
+      },
+      {
+        "path": "notebooks/NutriVision_Rejection_Experiment.ipynb",
+        "sha256": "fb80c7d71232d656e049b05b8e9d87a1bc0a144c448220722447a9002c0ed0a1",
+        "cells": 21,
+        "code_cells": 10,
+        "compiled_cells": 10
+      },
+      {
+        "path": "research/fresh_benchmark/Fresh_Benchmark_Colab.ipynb",
+        "sha256": "fffd3c956b445ba3ee6c878bdff3c79e515fe20e3281f8de149f4cc47da41b1b",
+        "cells": 8,
+        "code_cells": 5,
+        "compiled_cells": 5
+      },
+      {
+        "path": "research/phase4/CPU_Validation.ipynb",
+        "sha256": "f0c4b77467bc6edce52400691a2b15d778177b5cba4c7f5daa7607c30eace86d",
+        "cells": 6,
+        "code_cells": 4,
+        "compiled_cells": 4
+      }
+    ],
+    "issues": [],
+    "scope": "Parse and compile all tracked Python modules and IPython-transformed code cells; not a semantic, security or training audit. Magic bodies may be opaque to the compiler."
+  },
+  "scope": "Fresh evidence-walkthrough execution only; no new training, independent inference or external validation.",
+  "notebook_execution": {
+    "status": "passed",
+    "code_cells": 11,
+    "executed_cells": 11,
+    "outputs": 22,
+    "image_outputs": 2,
+    "sha256": "43c0f121b9b7b38ef9ca4bcf0e25bc5317f16ffb7f653f1e42beacbe6037dc1b"
+  },
+  "tracked_files_unchanged": true,
+  "seconds": 9.984,
+  "status": "passed"
+}

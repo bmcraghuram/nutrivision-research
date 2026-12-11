@@ -5,7 +5,7 @@ A classifier can be accurate on a benchmark and unreliable on an unfamiliar meal
 
 The research investigates ten known food categories, unfamiliar food and nonfood rejection. The application demonstrates recognition and nutrition lookup; recognition performance is evaluated separately from nutrition-service functionality.
 
-[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed Phase 4 notebook](research/phase4/CPU_Validation.ipynb) · [Technical summary](technical_handoff/PROJECT_SUMMARY.md) · [Repository map](REPOSITORY_MAP.md)
+[Research notebook](RESEARCH_WALKTHROUGH.ipynb) · [Executed notebook](RESEARCH_WALKTHROUGH_EXECUTED.ipynb) · [Execution receipt](RESEARCH_EXECUTION_RECEIPT.json) · [Executed Phase 4 notebook](research/phase4/CPU_Validation.ipynb) · [Technical summary](technical_handoff/PROJECT_SUMMARY.md) · [Repository map](REPOSITORY_MAP.md)
 
 ![Generalization across evaluation cohorts](research/results/phase4_v1/figures/confirmation_generalization.png)
 
